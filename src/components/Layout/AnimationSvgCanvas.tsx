@@ -208,6 +208,10 @@ export const AnimationSvgCanvas = React.memo<AnimationSvgCanvasProps>(
     const renderRole = useAnimationRenderRole()
     const isOverlay = renderRole !== 'normal'
     const hasCanvas = !!canvasRef && !isOverlay
+    const hasPointerHandlers = !!(
+      onMouseMove || onMouseUp || onMouseLeave || onMouseDown || onClick ||
+      onTouchStart || onTouchMove || onTouchEnd || onPointerMove || onPointerUp
+    )
     // 叠加对照组/频闪层时剥离容器背景与阴影类名，确保透明叠放在主画布之上而不遮挡底图
     const safeClassName = isOverlay
       ? className
@@ -232,7 +236,7 @@ export const AnimationSvgCanvas = React.memo<AnimationSvgCanvasProps>(
           ref={svgRef}
           role={title && !isOverlay ? 'img' : undefined}
           aria-label={title && !isOverlay ? title : undefined}
-          className={`block select-none w-full h-full${hasCanvas || isOverlay ? ' pointer-events-none' : ''}${hasCanvas ? ' absolute inset-0' : ''}`}
+          className={`block select-none w-full h-full${isOverlay || (hasCanvas && !hasPointerHandlers) ? ' pointer-events-none' : ''}${hasCanvas ? ' absolute inset-0' : ''}`}
           onMouseMove={isOverlay ? undefined : onMouseMove}
           onMouseUp={isOverlay ? undefined : onMouseUp}
           onMouseLeave={isOverlay ? undefined : onMouseLeave}

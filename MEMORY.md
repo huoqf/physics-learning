@@ -6,7 +6,7 @@
 
 ## 动画映射表
 
-> **生成时间**：2026-11-28
+> **生成时间**：2026-11-29
 > **生成命令**：`node scripts/gen-annotations.mjs`
 > **数据来源**：`src/data/registries/*.ts`（与 `src/ANNOTATIONS.md` 同步生成，请勿手动编辑）
 > **更新方式**：修改 `src/data/registries/*.ts` 后运行 `node scripts/gen-annotations.mjs` 重新生成
@@ -143,8 +143,8 @@
 | anim-simple-pendulum | 单摆 | SimplePendulumAnimation | — | oscillation | SimplePendulumCenterExtra |
 | anim-experiment-pendulum | 用单摆测重力加速度 | ExperimentPendulumAnimation | — | oscillation, experimentPendulum | ExperimentPendulumCenterExtra |
 | anim-mechanical-wave | 机械波的形成与传播 | MechanicalWaveAnimation | — | wave | MechanicalWaveCenterExtra |
-| anim-wave-diffraction | 波的衍射 | WaveDiffractionAnimation | — | wave | WaveDiffractionCenterExtra |
-| anim-wave-interference | 波的干涉 | WaveInterferenceAnimation | — | wave | WaveInterferenceCenterExtra |
+| anim-wave-diffraction | 波的衍射 | WaveDiffractionAnimation | WaveDiffractionScene | wave | WaveDiffractionCenterExtra |
+| anim-wave-interference | 波的干涉 | WaveInterferenceAnimation | WaveInterferenceScene | wave | WaveInterferenceCenterExtra |
 | anim-doppler-effect | 多普勒效应 | DopplerAnimation | DopplerWavefrontScene | vibration/doppler | — |
 | anim-forced-resonance | 受迫振动与共振 | ForcedResonanceAnimation | ForcedResonanceScene | vibration/forcedResonance | ForcedResonanceCenterExtra |
 
@@ -184,4 +184,4 @@ node scripts/gen-annotations.mjs
 
 ---
 
-*最后更新：2026-11-28 | 生成命令：`node scripts/gen-annotations.mjs`*
+*最后更新：2026-11-29 | 生成命令：`node scripts/gen-annotations.mjs`*

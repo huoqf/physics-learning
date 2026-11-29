@@ -6,6 +6,7 @@ interface ChartCursorPoint {
   y: number
   label: string
   series?: ChartSeriesVariant
+  color?: string
 }
 
 interface ChartCursorProps {
@@ -134,7 +135,7 @@ export function ChartCursor({
 
       {dataPoints.map((pt, idx) => {
         const py = toSvgY(pt.y)
-        const color = pt.series ? SERIES_MAP[pt.series] : CHART_COLORS.primary
+        const color = pt.color ?? (pt.series ? SERIES_MAP[pt.series] : CHART_COLORS.primary)
         const labelY = clampLabelY(py + (labelOffsets[idx] ?? 0), labelTop, labelBottom)
         return (
           <g key={`cursor-${idx}`}>

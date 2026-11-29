@@ -10,13 +10,19 @@ import {
   generateRealPendulumTrajectory,
   getPendulumStateFromTrajectory
 } from '@/physics/oscillation'
-import { computePendulumExperiment } from '@/physics/experimentPendulum'
+import { computePendulumExperiment } from '@/physics/experimentPendulum'
 import { GRAVITY } from '@/physics/constants'
 import {
   computeWaveDisplacement,
   computeWavelength,
   computeWavePeriod,
   computeSingleSlitIntensity,
+  computeObstacleScreenIntensity,
+  getDiffractionRegime,
+  computeProbeSuperposition,
+  computeLineInterferenceCounts,
+  WAVE_DIFFRACTION_SCENE_DEFAULTS,
+  WAVE_INTERFERENCE_SCENE_DEFAULTS,
   DEFAULT_WAVE_CHAIN_LENGTH,
   DEFAULT_TRACKED_PARTICLE_INDEX,
   type MechanicalWaveMode,
@@ -310,62 +316,210 @@ export function buildVibrationQuantities(
   }
 
   if (animId === 'anim-wave-diffraction') {
+    const mode = (params.mode ?? 0) === 1 ? 1 : 0
     const d_cm = params.d ?? 8
     const lambda_cm = params.lambda ?? 4
     const d = d_cm / 100
     const lambda = lambda_cm / 100
+    const screenDistance = WAVE_DIFFRACTION_SCENE_DEFAULTS.screenDistance
     const ratio = d / Math.max(lambda, 1e-12)
-    const Icenter = computeSingleSlitIntensity(0, d, lambda, 1, 1)
-    const Iside = computeSingleSlitIntensity(0.2, d, lambda, 1, 1)
+    const regime = getDiffractionRegime(d, lambda)
+    const Icenter =
+      mode === 1
+        ? computeObstacleScreenIntensity(0, d, lambda, screenDistance, 1)
+        : computeSingleSlitIntensity(0, d, lambda, screenDistance, 1)
+    const Iside =
+      mode === 1
+        ? computeObstacleScreenIntensity(0.2, d, lambda, screenDistance, 1)
+        : computeSingleSlitIntensity(0.2, d, lambda, screenDistance, 1)
+
+    const warnings =
+      ratio <= 1.2
+        ? [{ text: '当前 d ≤ 1.2λ，衍射现象明显，波显著绕入挡板后方几何阴影区。', level: 'info' as const }]
+        : ratio > 3.0
+          ? [{ text: '当前 d > 3λ，波近似沿直线传播，几何阴影区清晰，衍射不明显。', level: 'warning' as const }]
+          : []
 
     return {
       quantities: [
-        { label: '比值 d/λ', value: ratio.toFixed(2), unit: '' },
+        { label: mode === 1 ? '障碍物宽 d' : '狭缝宽 d', value: d_cm.toFixed(1), unit: 'cm' },
+        { label: '波长 λ', value: lambda_cm.toFixed(1), unit: 'cm', color: PHYSICS_COLORS.wavelength },
+        { label: '尺度比 d/λ', value: ratio.toFixed(2), unit: '' },
+        { label: '衍射程度', value: regime.label, unit: '', color: ratio <= 1.2 ? PHYSICS_COLORS.amplitude : PHYSICS_COLORS.waveform },
+        { label: '衍射后波长 λ′', value: lambda_cm.toFixed(1), unit: 'cm', color: PHYSICS_COLORS.wavelength },
         { label: '中央相对强度', value: Icenter.toFixed(2), unit: '' },
         { label: '旁侧 y=0.2m 强度', value: Iside.toFixed(3), unit: '' },
       ],
       formulas: [
         {
-          name: '单缝衍射强度分布（拓展）',
-          latex: 'I=I_0\\operatorname{sinc}^2\\!\\left(\\dfrac{\\pi d\\sin\\theta}{\\lambda}\\right)',
-          level: 'supplementary',
-          note: '高中定性：d 与 λ 可比或 d ≤ λ 时衍射显著',
+          name: '明显衍射条件',
+          latex: 'd \\lesssim \\lambda',
+          level: 'core',
+          condition: '缝、孔或障碍物尺寸 d 与波长 λ 相差不大或比波长更小时，衍射现象明显',
+          note: '一切波都能发生衍射（衍射是波特有的现象），只是显著程度不同',
         },
+        {
+          name: '衍射前后物理量关系',
+          latex: 'v = \\lambda f, \\quad f_{\\text{衍}} = f, \\quad v_{\\text{衍}} = v, \\quad \\lambda_{\\text{衍}} = \\lambda',
+          level: 'core',
+          condition: '同一均匀介质中传播（不发生折射与介质切换）',
+          note: '衍射只改变波的传播方向，波速、频率和波长均保持不变',
+        },
+        ...(mode === 0
+          ? [
+              {
+                name: '单缝衍射强度分布（拓展）',
+                latex: 'I=I_0\\operatorname{sinc}^2\\!\\left(\\dfrac{\\pi d\\sin\\theta}{\\lambda}\\right)',
+                level: 'supplementary' as const,
+                condition: '远场夫琅禾费单缝衍射，高中仅作定性理解',
+                note: '缝宽 d 越小或波长 λ 越大，中央明区越宽',
+              },
+            ]
+          : []),
       ],
+      warnings,
       gaokaoPoints: [
         {
-          text: '【衍射条件】缝、孔或障碍物的尺寸与波长差不多，甚至比波长更小时，衍射现象明显。',
+          text: '【衍射条件】只有当缝、孔或障碍物的尺寸 d 与波长 λ 差不多，或者比波长更小时，才能观察到明显的衍射现象。',
           importance: 'gaokao',
         },
         {
-          text: '【与直线传播】当 d ≫ λ 时，波近似直线传播，挡板后出现明显“阴影区”。',
+          text: '【频率波速不变】波发生衍射时仍在同一介质中传播，故频率 f、波速 v 与波长 λ 均不改变，仅传播方向绕入阴影区。',
+          importance: 'gaokao',
+        },
+        {
+          text: mode === 1
+            ? '【绕过障碍物】声波波长约为米级，与门墙尺寸相当，因此“闻其声而不见其人”是典型的声波障碍物衍射。'
+            : '【与直线传播】当 d ≫ λ 时，波几乎沿直线传播，狭缝后方出现清晰的几何阴影区，可见光在宽缝下即呈此特点。',
           importance: 'core',
         },
       ],
+      mnemonic: '衍射是波特有；孔障近波长（d ≲ λ）最明显；绕道进阴影，f、v、λ 全不变。',
     }
   }
 
   if (animId === 'anim-wave-interference') {
+    const phaseMode = params.phaseMode ?? 0
+    const a_cm = params.a ?? 12
+    const lambda_cm = params.lambda ?? 5
+    const A1 = params.A1 ?? 1.0
+    const A2 = params.A2 ?? 1.0
+    const freqRatio = params.freqRatio ?? 1.0
+    const {
+      sourceX,
+      waveSpeed,
+      defaultProbeX,
+      defaultProbeY,
+    } = WAVE_INTERFERENCE_SCENE_DEFAULTS
+
+    const a = a_cm / 100
+    const lambda = lambda_cm / 100
+    const phaseDiff = phaseMode === 1 ? Math.PI : 0
+    const probeX = Math.max(0.22, Math.min(1.06, (params.probeX ?? defaultProbeX * 100) / 100))
+    const probeY = Math.max(-0.78, Math.min(0.78, (params.probeY ?? defaultProbeY * 100) / 100))
+
+    const probeRes = computeProbeSuperposition({ x: probeX, y: probeY }, time, {
+      source1: { x: sourceX, y: a / 2 },
+      source2: { x: sourceX, y: -a / 2 },
+      wavelength: lambda,
+      amplitude: A1,
+      amplitude2: A2,
+      waveSpeed,
+      phaseDiff,
+      freqRatio,
+    })
+    const counts = computeLineInterferenceCounts(a, lambda, phaseDiff)
+
+    const condLabel =
+      probeRes.condition === 'constructive'
+        ? '加强点'
+        : probeRes.condition === 'destructive'
+          ? '减弱点'
+          : probeRes.condition === 'incoherent'
+            ? '非相干'
+            : '一般点'
+
+    const warnings = !probeRes.isCoherent
+      ? [{ text: '当前两波源频率不同（f₂ ≠ f₁），不满足相干条件，空间无法形成稳定的加强/减弱图样。', level: 'danger' as const }]
+      : Math.abs(A1 - A2) > 0.05
+        ? [{ text: '两源不等幅（A₁ ≠ A₂）：减弱点合振幅为 |A₁ − A₂| ≠ 0，质点仍在平衡位置附近振动而非完全静止。', level: 'warning' as const }]
+        : phaseMode === 1
+          ? [{ text: '两源步调完全相反（Δφ = π）：加强与减弱条件互换，中垂线（δ = 0）变为振动减弱线。', level: 'info' as const }]
+          : []
+
     return {
-      quantities: [],
+      quantities: [
+        {
+          label: '双源关系',
+          value: probeRes.isCoherent ? (phaseMode === 1 ? '反相相干' : '同相相干') : '非相干',
+          unit: '',
+          color: probeRes.isCoherent ? PHYSICS_COLORS.waveform : PHYSICS_COLORS.waveformB,
+        },
+        { label: '双源间距 a', value: a_cm.toFixed(1), unit: 'cm' },
+        { label: '波长 λ', value: lambda_cm.toFixed(1), unit: 'cm', color: PHYSICS_COLORS.wavelength },
+        { label: '探针程差 |δ|', value: (Math.abs(probeRes.delta) * 100).toFixed(1), unit: 'cm' },
+        { label: '程差比 |δ|/λ', value: (Math.abs(probeRes.delta) / Math.max(lambda, 1e-9)).toFixed(2), unit: '' },
+        {
+          label: '探针 P 性质',
+          value: condLabel,
+          unit: '',
+          color: probeRes.condition === 'constructive' ? PHYSICS_COLORS.antinodePoint : PHYSICS_COLORS.nodePoint,
+        },
+        {
+          label: '探针合振幅 A_合',
+          value: probeRes.isCoherent ? probeRes.resultantAmplitude.toFixed(2) : '周期变化',
+          unit: probeRes.isCoherent ? 'cm' : '',
+          color: PHYSICS_COLORS.amplitude,
+        },
+        {
+          label: '连线强/弱点数',
+          value: probeRes.isCoherent ? `${counts.constructiveCount} 强 / ${counts.destructiveCount} 弱` : '无稳定点',
+          unit: '',
+        },
+      ],
       formulas: [
         {
-          name: '干涉加强/减弱',
+          name: '干涉加强/减弱条件',
           latex: '\\delta=|r_2-r_1|=\\begin{cases}n\\lambda & \\text{加强}\\\\(n+\\tfrac12)\\lambda & \\text{减弱}\\end{cases}',
           level: 'core',
-          condition: '两相干波源振动步调一致（同相），n = 0, 1, 2, ...（若反相则加强与减弱条件互换）',
+          condition: '两相干波源频率相同、振动方向相同且步调一致（同相），n = 0, 1, 2, ...；若两源反相（Δφ = π），加强与减弱条件互换',
+          note: '峰峰相遇或谷谷相遇为加强点；峰谷相遇为减弱点',
+        },
+        {
+          name: '加强点与减弱点合振幅',
+          latex: 'A_{\\text{强}} = A_1 + A_2, \\quad A_{\\text{弱}} = |A_1 - A_2|',
+          level: 'core',
+          condition: '两列同频率、振动方向相同的相干波稳定叠加',
+          note: '加强点只是振幅最大（仍在做简谐振动，并非始终处于波峰）；不等幅时减弱点也不静止',
+        },
+        {
+          name: '双源连线极值点数判据',
+          latex: '|\\delta| = |r_2 - r_1| < a',
+          level: 'important',
+          condition: '统计两波源 S₁、S₂ 连线上（不含波源自身）的加强/减弱点个数，a 为源间距',
+          note: '先求满足 |nλ| < a 或 |(n+1/2)λ| < a 的整数阶数，再统计个数',
         },
       ],
+      warnings,
       gaokaoPoints: [
         {
-          text: '【相干条件】两列波频率相同、相位差恒定且振动方向相同才能产生稳定干涉图样。',
+          text: '【相干条件】两列波产生稳定干涉的必要条件是：频率相同、相位差恒定、振动方向相同；频率不同时图样不断变化。',
           importance: 'gaokao',
         },
         {
-          text: '【程差判据】到两波源的路程差 δ = |r₂ - r₁| = nλ 为振动加强；δ = (n+1/2)λ 为振动减弱（反相时结论对调）。',
+          text: '【加强≠总在波峰】振动加强点只是振幅最大（A₁ + A₂），它仍在周期性振动，任意时刻的位移可以为零、负值或正值；任何时刻都不可能成为减弱点。',
           importance: 'gaokao',
         },
+        {
+          text: '【同相反相速判】先看两源连线中垂线（δ = 0）：两源同相时中垂线必为加强线；两源反相时中垂线必为减弱线。',
+          importance: 'hard',
+        },
+        {
+          text: '【波峰波谷读图】实线（波峰）与实线相交、虚线（波谷）与虚线相交均为加强点；实线与虚线相交为减弱点，且所有加强点连成加强线。',
+          importance: 'core',
+        },
       ],
+      mnemonic: '同相整加强、半减弱，反相恰好反过来；加强只看振幅大，不等幅弱点也照摆。',
     }
   }
 

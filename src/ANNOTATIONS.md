@@ -134,8 +134,8 @@
 | anim-simple-pendulum | 单摆 | SimplePendulumAnimation | — | oscillation | SimplePendulumCenterExtra |
 | anim-experiment-pendulum | 用单摆测重力加速度 | ExperimentPendulumAnimation | — | oscillation, experimentPendulum | ExperimentPendulumCenterExtra |
 | anim-mechanical-wave | 机械波的形成与传播 | MechanicalWaveAnimation | — | wave | MechanicalWaveCenterExtra |
-| anim-wave-diffraction | 波的衍射 | WaveDiffractionAnimation | — | wave | WaveDiffractionCenterExtra |
-| anim-wave-interference | 波的干涉 | WaveInterferenceAnimation | — | wave | WaveInterferenceCenterExtra |
+| anim-wave-diffraction | 波的衍射 | WaveDiffractionAnimation | WaveDiffractionScene | wave | WaveDiffractionCenterExtra |
+| anim-wave-interference | 波的干涉 | WaveInterferenceAnimation | WaveInterferenceScene | wave | WaveInterferenceCenterExtra |
 | anim-doppler-effect | 多普勒效应 | DopplerAnimation | DopplerWavefrontScene | vibration/doppler | — |
 | anim-forced-resonance | 受迫振动与共振 | ForcedResonanceAnimation | ForcedResonanceScene | vibration/forcedResonance | ForcedResonanceCenterExtra |
 

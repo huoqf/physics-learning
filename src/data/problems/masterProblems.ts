@@ -656,8 +656,19 @@ export const masterModelProblems: Problem[] = [
     tags: ['经典模型', '波的干涉', '路程差', '加强点减弱点'],
     targetAnimation: {
       animId: 'anim-wave-interference',
-      presetParams: { lambda: 2 },
-      presetDescription: '载入双波源干涉波长 λ=2m 模型参数',
+      presetParams: {
+        viewMode: 2,
+        phaseMode: 0,
+        chartMode: 0,
+        a: 12,
+        lambda: 5,
+        A1: 1.0,
+        A2: 1.0,
+        freqRatio: 1.0,
+        probeX: 72,
+        probeY: 12.0,
+      },
+      presetDescription: '载入同相等幅减弱点（δ = λ/2，A合 = |A₁−A₂| = 0）对比模型',
     },
     steps: [
       {

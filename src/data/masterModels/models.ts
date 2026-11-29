@@ -287,7 +287,7 @@ export const masterModels: MasterModel[] = [
     knowledgeId: 'wave-1-3',
     animId: 'anim-wave-interference',
     secondaryAnimId: 'anim-mechanical-wave',
-    presetParams: { lambda: 2 },
+    presetParams: { viewMode: 2, phaseMode: 0, a: 12, lambda: 5, A1: 1.0, A2: 1.0, probeX: 72, probeY: 25.8 },
     secondaryPresetParams: { A: 2, f: 0.5, v: 2 },
     quickFormula: {
       title: '波速公式与干涉加强减弱条件',

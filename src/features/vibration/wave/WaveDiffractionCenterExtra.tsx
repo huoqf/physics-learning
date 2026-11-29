@@ -1,28 +1,44 @@
 import { useMemo, useId } from 'react'
 import { useAnimationStore } from '@/stores'
 import { useShallow } from 'zustand/react/shallow'
-import { BasePhysicsChart, useChartContext } from '@/components/Chart'
-import { PHYSICS_COLORS } from '@/theme/physics'
-import { colors } from '@/theme/colors'
-import { hexToRgb } from '@/utils'
-import { computeSingleSlitIntensity } from '@/physics/wave'
+import { BasePhysicsChart, ChartLine, useChartContext } from '@/components/Chart'
+import { Card } from '@/components/UI'
+import { CANVAS_COLORS, PHYSICS_COLORS, SCENE_COLORS, WAVE_COLORS, withAlpha } from '@/theme/physics'
+import {
+  computeObstacleScreenIntensity,
+  computeSingleSlitIntensity,
+  getDiffractionRegime,
+  WAVE_DIFFRACTION_SCENE_DEFAULTS,
+} from '@/physics/wave'
 
-function IntensityPath({ points }: { points: { y: number; I: number }[] }) {
+function GeometricProjectionBand({ d }: { d: number }) {
   const ctx = useChartContext()
-  if (!ctx || points.length < 2) return null
-  const { toSvgX, toSvgY } = ctx
-  const d =
-    'M ' +
-    points.map((p) => `${toSvgX(p.y).toFixed(1)},${toSvgY(p.I).toFixed(1)}`).join(' L ')
-  return <path d={d} fill="none" stroke={PHYSICS_COLORS.waveform} strokeWidth={2.5} strokeLinecap="round" />
+  if (!ctx) return null
+  const { toSvgX, plotOrigin, plotSize } = ctx
+  const xLeft = Math.max(plotOrigin.x, toSvgX(-d / 2))
+  const xRight = Math.min(plotOrigin.x + plotSize.width, toSvgX(d / 2))
+  const width = Math.max(0, xRight - xLeft)
+  if (width <= 0) return null
+
+  return (
+    <rect
+      x={xLeft}
+      y={plotOrigin.y}
+      width={width}
+      height={plotSize.height}
+      fill={withAlpha(CANVAS_COLORS.axis, 0.2)}
+    />
+  )
 }
 
 function DiffractionStrips({
+  mode,
   d,
   lambda,
   screenDistance,
   yMax,
 }: {
+  mode: 0 | 1
   d: number
   lambda: number
   screenDistance: number
@@ -32,25 +48,27 @@ function DiffractionStrips({
   const gradientId = useId()
 
   const stops = useMemo(() => {
-    const black = { r: 0, g: 0, b: 0 }
-    const blue = hexToRgb(colors.primary[500])!
     const list = []
     const nStops = 60
     for (let i = 0; i <= nStops; i++) {
       const pct = (i / nStops) * 100
       const yVal = -yMax + (2 * yMax * i) / nStops
-      const I = computeSingleSlitIntensity(yVal, d, lambda, screenDistance, 1)
-
-      // 插值明暗：从黑色渐变到 primary[500]
-      const r = Math.round(black.r + I * (blue.r - black.r))
-      const g = Math.round(black.g + I * (blue.g - black.g))
-      const b = Math.round(black.b + I * (blue.b - black.b))
+      const I =
+        mode === 1
+          ? computeObstacleScreenIntensity(yVal, d, lambda, screenDistance, 1)
+          : computeSingleSlitIntensity(yVal, d, lambda, screenDistance, 1)
+      const clampedI = Math.max(0, Math.min(1, I))
       list.push(
-        <stop key={i} offset={`${pct}%`} stopColor={`rgb(${r}, ${g}, ${b})`} />
+        <stop
+          key={i}
+          offset={`${pct}%`}
+          stopColor={WAVE_COLORS.waveform}
+          stopOpacity={clampedI}
+        />,
       )
     }
     return list
-  }, [d, lambda, yMax, screenDistance])
+  }, [mode, d, lambda, yMax, screenDistance])
 
   if (!ctx) return null
   const { toSvgX, plotOrigin, plotSize } = ctx
@@ -63,12 +81,20 @@ function DiffractionStrips({
   const yPos = plotOrigin.y + plotSize.height - heightVal
 
   return (
-    <g opacity={0.45}>
+    <g opacity={0.8}>
       <defs>
         <linearGradient id={gradientId} x1="0%" y1="0%" x2="100%" y2="0%">
           {stops}
         </linearGradient>
       </defs>
+      <rect
+        x={xStart}
+        y={yPos}
+        width={stripWidth}
+        height={heightVal}
+        fill={SCENE_COLORS.darkScreen.pitch}
+        rx={1}
+      />
       <rect
         x={xStart}
         y={yPos}
@@ -83,7 +109,7 @@ function DiffractionStrips({
         width={stripWidth}
         height={heightVal}
         fill="none"
-        stroke={colors.neutral[300]}
+        stroke={CANVAS_COLORS.grid}
         strokeWidth={1}
         rx={1}
       />
@@ -98,48 +124,60 @@ export default function WaveDiffractionCenterExtra() {
     })),
   )
 
+  const mode: 0 | 1 = (params.mode ?? 0) === 1 ? 1 : 0
   const d_cm = params.d ?? 8
   const lambda_cm = params.lambda ?? 4
   const d = d_cm / 100
   const lambda = lambda_cm / 100
-  const screenDistance = 0.75 // m (与动画中接收屏到缝的物理距离保持 100% 对齐)
-
-  const yMax = 0.6 // m
+  const screenDistance = WAVE_DIFFRACTION_SCENE_DEFAULTS.screenDistance
+  const yMax = 0.6
 
   const points = useMemo(() => {
-    const pts: { y: number; I: number }[] = []
+    const pts: { x: number; y: number }[] = []
     const steps = 120
     for (let i = 0; i <= steps; i++) {
-      const y = -yMax + (2 * yMax * i) / steps
-      const I = computeSingleSlitIntensity(y, d, lambda, screenDistance, 1)
-      pts.push({ y, I })
+      const yPos = -yMax + (2 * yMax * i) / steps
+      const intensity =
+        mode === 1
+          ? computeObstacleScreenIntensity(yPos, d, lambda, screenDistance, 1)
+          : computeSingleSlitIntensity(yPos, d, lambda, screenDistance, 1)
+      pts.push({ x: yPos, y: intensity })
     }
     return pts
-  }, [d, lambda])
+  }, [mode, d, lambda, screenDistance])
 
   const ratio = d / Math.max(lambda, 1e-12)
+  const regime = getDiffractionRegime(d, lambda)
 
   return (
     <div className="w-full h-full p-3 flex flex-col gap-2 bg-neutral-50/50 min-h-0">
       <div className="flex justify-between items-center px-1">
-        <span className="text-xs font-bold text-neutral-500">单缝衍射强 I(y) & 条纹</span>
-        <span className="text-[10px] text-neutral-400">{`d/λ ≈ ${ratio.toFixed(2)}`}</span>
+        <span className="text-xs font-semibold text-neutral-600">
+          {mode === 1 ? '障碍物屏强 I(y) & 阴影对照' : '单缝屏强 I(y) & 几何投影对照'}
+        </span>
+        <span className="text-[11px] font-medium text-neutral-500">
+          {`d/λ = ${ratio.toFixed(2)} · ${regime.label}`}
+        </span>
       </div>
-      <div className="flex-1 min-h-0 bg-white p-2 rounded-xl border border-neutral-100 shadow-sm">
+      <Card className="flex-1 min-h-0 p-2">
         <BasePhysicsChart
           xDomain={[-yMax, yMax]}
-          yDomain={[0, 1.05]}
+          yDomain={[0, 1.08]}
           xLabel="屏上位置 y (m)"
           yLabel="相对强度 I/I₀"
           variant="mini"
         >
-          <DiffractionStrips d={d} lambda={lambda} screenDistance={screenDistance} yMax={yMax} />
-          <IntensityPath points={points} />
+          <GeometricProjectionBand d={d} />
+          <DiffractionStrips
+            mode={mode}
+            d={d}
+            lambda={lambda}
+            screenDistance={screenDistance}
+            yMax={yMax}
+          />
+          <ChartLine points={points} color={PHYSICS_COLORS.waveform} strokeWidth={2.5} />
         </BasePhysicsChart>
-      </div>
-      <p className="text-[10px] text-neutral-500 px-1 leading-relaxed">
-        单缝衍射：缝宽 d 接近或小于 λ 时曲线展宽，衍射明显。底图彩色带展示屏上仿真衍射条纹。
-      </p>
+      </Card>
     </div>
   )
 }
