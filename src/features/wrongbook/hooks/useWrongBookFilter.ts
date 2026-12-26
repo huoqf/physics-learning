@@ -1,6 +1,6 @@
 import { useState, useMemo } from 'react'
 import { useWrongStore, type WrongRecord, type WrongStatus } from '@/stores'
-import { getProblemById } from '@/data/problems'
+import { getGaokaoProblemById } from '@/data/gaokao'
 import { moduleOf } from '@/utils/moduleHelpers'
 import type { WrongReasonId } from '@/data/wrongReasons'
 
@@ -59,7 +59,7 @@ export function useWrongBookFilter() {
       if (moduleFilter.size > 0 && !moduleFilter.has(moduleOf(r.knowledgeIds))) return false
       if (statusFilter.size > 0 && !statusFilter.has(r.status)) return false
       if (difficultyFilter.size > 0) {
-        const d = getProblemById(r.problemId)?.difficulty
+        const d = getGaokaoProblemById(r.problemId)?.difficulty
         if (d === undefined || !difficultyFilter.has(d)) return false
       }
       if (reasonFilter.size > 0) {
@@ -71,7 +71,7 @@ export function useWrongBookFilter() {
       }
       return true
     })
-    const diffOf = (r: WrongRecord) => getProblemById(r.problemId)?.difficulty ?? 0
+    const diffOf = (r: WrongRecord) => getGaokaoProblemById(r.problemId)?.difficulty ?? 0
     list = [...list].sort((a, b) => {
       switch (sortKey) {
         case 'errors': return b.errorCount - a.errorCount

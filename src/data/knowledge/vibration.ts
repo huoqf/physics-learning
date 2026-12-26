@@ -29,7 +29,7 @@ export const vibrationKnowledge: KnowledgeNode[] = [
     module: 'vibration',
     importance: 'gaokao',
     animationIds: ['anim-forced-resonance'],
-    problemIds: ['prob-2020-beijing-03', 'prob-2021-zhejiang-06'],
+    problemIds: [],
     prerequisites: ['vibration-1-1'],
   },
   {
@@ -59,7 +59,7 @@ export const vibrationKnowledge: KnowledgeNode[] = [
     module: 'vibration',
     importance: 'gaokao',
     animationIds: ['anim-doppler-effect'],
-    problemIds: ['prob-2023-quanguo-14'],
+    problemIds: [],
     prerequisites: ['vibration-2-1'],
   },
 ]

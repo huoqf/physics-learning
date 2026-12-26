@@ -37,7 +37,7 @@ export default function MasterModelsPage() {
           <Trophy className="w-8 h-8" style={{ color: colors.accent[600] }} />
           <div>
             <h1 className="text-3xl font-bold text-neutral-900">{MASTER_MODEL_SERIES_LABEL}专区</h1>
-            <p className="text-neutral-600">击破一个模型，通晓一类真题 — 关联知识树、仿真动画与真题秒杀</p>
+            <p className="text-neutral-600">击破一个模型，通晓一类真题 — 关联知识树、仿真动画与真题底层构造</p>
           </div>
         </div>
 

@@ -1,7 +1,7 @@
 import React from 'react'
 import { useNavigate } from 'react-router-dom'
 import { Trash2, CheckCircle2, StickyNote, Tag } from 'lucide-react'
-import { getProblemById } from '@/data/problems'
+import { getGaokaoProblemById } from '@/data/gaokao'
 import { getKnowledgeNode } from '@/data/knowledgeTree'
 import { colors } from '@/theme/colors'
 import { formatDateShort } from '@/utils/moduleHelpers'
@@ -30,17 +30,17 @@ export const WrongCard = React.memo(function WrongCard({
 }: WrongCardProps) {
   const navigate = useNavigate()
   const r = record
-  const problem = getProblemById(r.problemId)
+  const problem = getGaokaoProblemById(r.problemId)
   const meta = STATUS_META[r.status]
   const manyErrors = r.errorCount >= 3
   const summary = problem
-    ? problem.content.replace(/\$\$?/g, '').replace(/\\n/g, ' ').slice(0, 60)
+    ? problem.stem.replace(/\$\$?/g, '').replace(/\\n/g, ' ').slice(0, 60)
     : ''
   const knowledgeTags = r.knowledgeIds
     .map((k) => getKnowledgeNode(k)?.title)
     .filter(Boolean) as string[]
   const reasons = r.reasons ?? []
-  const goAnalysis = () => navigate(`/analysis/${r.problemId}`)
+  const goAnalysis = () => navigate(`/gaokao?id=${encodeURIComponent(r.problemId)}`)
 
   return (
     <div
@@ -69,19 +69,27 @@ export const WrongCard = React.memo(function WrongCard({
         className="text-left w-full p-5 active:scale-[0.99] cursor-pointer"
       >
         <div className="flex items-center gap-2 mb-2 flex-wrap pr-6">
-          {problem && (
+          {problem ? (
             <>
               <span className="text-xs px-2 py-0.5 rounded bg-primary-50 text-primary-700">{problem.year}</span>
               <span className="text-xs px-2 py-0.5 rounded bg-neutral-100 text-neutral-600">{problem.province}</span>
               <span className="text-xs" style={{ color: colors.accent[400] }}>{'★'.repeat(problem.difficulty)}</span>
             </>
+          ) : (
+            <span className="text-xs px-2 py-0.5 rounded bg-neutral-100 text-neutral-500 border border-neutral-200">
+              旧题库已下线
+            </span>
           )}
           <span className="text-xs px-2 py-0.5 rounded-full" style={{ backgroundColor: `${meta.color}22`, color: meta.color }}>
             {meta.label}
           </span>
         </div>
         <h3 className="font-semibold text-neutral-800 mb-1">{problem?.title ?? r.problemId}</h3>
-        {summary && <p className="text-sm text-neutral-500 mb-2 line-clamp-2">{summary}…</p>}
+        {summary ? (
+          <p className="text-sm text-neutral-500 mb-2 line-clamp-2">{summary}…</p>
+        ) : (
+          <p className="text-xs text-neutral-400 mb-2">该记录来自已清理的旧模型题库，可右键删除。</p>
+        )}
         {knowledgeTags.length > 0 && (
           <div className="flex items-center gap-1 mb-2 flex-wrap">
             {knowledgeTags.slice(0, 2).map((t) => (

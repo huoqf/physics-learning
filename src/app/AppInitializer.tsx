@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react'
 import { useWrongStore, registerBeforeUnload } from '@/stores/useWrongStore'
-import { usePracticeStore } from '@/stores/usePracticeStore'
 
 /**
  * 应用启动初始化器 — 统一执行所有 store 的异步水合，
@@ -16,7 +15,6 @@ export function AppInitializer({ children }: { children: React.ReactNode }) {
 
     Promise.all([
       useWrongStore.getState().hydrate(),
-      usePracticeStore.getState().hydrate(),
     ])
       .catch((err) => console.error('[AppInitializer] 水合异常:', err))
       .finally(() => setReady(true))

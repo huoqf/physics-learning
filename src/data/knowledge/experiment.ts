@@ -19,7 +19,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-experiment-newton-second'],
-    problemIds: ['prob-2024-quanguo-exp-tape'],
+    problemIds: [],
     prerequisites: ['experiment-1-1'],
   },
   {
@@ -39,7 +39,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-experiment-momentum'],
-    problemIds: ['prob-2022-quanguo-exp-momentum'],
+    problemIds: [],
     prerequisites: ['experiment-1-1'],
   },
   {
@@ -71,7 +71,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-experiment-resistivity'],
-    problemIds: ['prob-2023-quanguo-23'],
+    problemIds: [],
     prerequisites: ['experiment-1-2'],
   },
   {
@@ -91,7 +91,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-multimeter'],
-    problemIds: ['prob-2024-quanguo-exp-multimeter'],
+    problemIds: [],
     prerequisites: ['experiment-1-2'],
   },
 
@@ -113,7 +113,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-experiment-double-slit'],
-    problemIds: ['prob-2023-quanguo-exp-doubleslit'],
+    problemIds: [],
     prerequisites: [],
   },
 

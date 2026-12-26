@@ -1,4 +1,4 @@
-import type { Problem } from '../types'
+import type { GaokaoProblem } from '@/types/gaokao'
 import { masterModels } from './models'
 import type { MasterModel } from './types'
 
@@ -25,7 +25,7 @@ export function getModelsByKnowledgeId(knowledgeId: string): MasterModel[] {
  * 1. 优先读取 problem.masterModelId
  * 2. 若无 masterModelId，则根据 problem.knowledgeIds 寻找有知识点交集的模型
  */
-export function getModelsByProblem(problem: Problem): MasterModel[] {
+export function getModelsByProblem(problem: GaokaoProblem): MasterModel[] {
   if (!problem) return []
 
   if (problem.masterModelId) {
@@ -48,7 +48,7 @@ export function getModelsByProblem(problem: Problem): MasterModel[] {
 /**
  * 获取真题主要对应的 Master 模型（单个）
  */
-export function getProblemMasterModel(problem: Problem): MasterModel | undefined {
+export function getProblemMasterModel(problem: GaokaoProblem): MasterModel | undefined {
   const models = getModelsByProblem(problem)
   return models[0]
 }

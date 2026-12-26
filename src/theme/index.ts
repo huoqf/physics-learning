@@ -138,3 +138,7 @@ export {
 // ─── 字体缩放 ───────────────────────────────────────────────────────────────
 export { identityFontScaler }                    from './fontScaler'
 export type { FontScaler }                       from './fontScaler'
+
+// ─── 高考真题阅读字号 ───────────────────────────────────────────────────────
+export { FINALE_FONT_SCALE_OPTIONS }             from './gaokaoFont'
+export type { FinaleFontScale, FinaleFontScaleOption } from './gaokaoFont'

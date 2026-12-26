@@ -62,3 +62,6 @@ release/
 .check-dist/
 
 .check-dist*/
+
+# Local gaokao PDF binaries (22MB+, tracked via archiveCatalog.ts)
+高考真题/

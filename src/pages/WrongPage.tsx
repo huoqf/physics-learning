@@ -7,7 +7,7 @@ import { colors } from '@/theme/colors'
 import { moduleOf, toggle, chip } from '@/utils/moduleHelpers'
 import { MODULE_LABELS } from '@/data/knowledge/modules'
 import { WRONG_REASONS } from '@/data/wrongReasons'
-import { getProblemById } from '@/data/problems'
+import { getGaokaoProblemById } from '@/data/gaokao'
 import {
   WrongCard,
   STATUS_META,
@@ -123,7 +123,7 @@ export default function WrongPage() {
             <BookOpenCheck className="w-14 h-14 text-neutral-200" />
             <h3 className="text-neutral-600 font-semibold">暂无记录</h3>
             <p className="text-sm text-neutral-400">完成练习后，错题将自动归档至此</p>
-            <button onClick={() => navigate('/practice')}
+            <button onClick={() => navigate('/gaokao')}
               className="mt-2 px-5 py-2 bg-primary-600 text-white rounded-lg hover:bg-primary-700 active:scale-[0.97]">去做题</button>
           </div>
         ) : (
@@ -241,7 +241,7 @@ export default function WrongPage() {
       {reasonEditing && (
         <ReasonPickerModal
           key={reasonEditing}
-          problemTitle={editingRecord ? getProblemById(editingRecord.problemId)?.title : undefined}
+          problemTitle={editingRecord ? getGaokaoProblemById(editingRecord.problemId)?.title : undefined}
           initial={editingRecord?.reasons ?? []}
           onClose={() => setReasonEditing(null)}
           onSave={(next) => {

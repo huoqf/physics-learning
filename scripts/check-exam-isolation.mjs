@@ -24,8 +24,7 @@ const REGISTRY_DIR = join(ROOT, 'src', 'data', 'registries')
 const COMMENT_LINE_RE = /^\s*(\/\/|\/?\*|\*|\{\/\*)/
 const SHARED_ANIM_COMPONENT_DIRS = ['Formula', 'Layout', 'UI', 'Physics']
 const EXAM_FEATURE_ALLOW_DIRS = new Set([
-  'analysis',
-  'practice',
+  'gaokao',
   'master-models',
   'wrongbook',
   'knowledge',

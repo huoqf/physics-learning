@@ -18,8 +18,7 @@ const QUANTITIES_DIR = join(ROOT, 'src', 'data', 'quantities')
 const REGISTRIES_DIR = join(ROOT, 'src', 'data', 'registries')
 const FEATURES_DIR = join(ROOT, 'src', 'features')
 const FEATURE_EXEMPT_DIRS = new Set([
-  'analysis',
-  'practice',
+  'gaokao',
   'master-models',
   'wrongbook',
   'knowledge',

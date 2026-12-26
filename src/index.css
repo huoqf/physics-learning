@@ -179,3 +179,28 @@
 .panel-scrollbar::-webkit-scrollbar-thumb:hover {
   background-color: var(--color-neutral-400);
 }
+
+/* ─── 高考真题专题阅读作用域三档字号 ────────────────────────────────── */
+.finale-reading-scope {
+  --finale-body-size: 16px;
+  --finale-sub-size: 15px;
+  --finale-meta-size: 14px;
+}
+.finale-reading-scope[data-finale-font="standard"] {
+  --finale-body-size: 16px;
+  --finale-sub-size: 15px;
+  --finale-meta-size: 14px;
+}
+.finale-reading-scope[data-finale-font="large"] {
+  --finale-body-size: 18px;
+  --finale-sub-size: 17px;
+  --finale-meta-size: 15px;
+}
+.finale-reading-scope[data-finale-font="xlarge"] {
+  --finale-body-size: 20px;
+  --finale-sub-size: 18.5px;
+  --finale-meta-size: 16px;
+}
+.finale-reading-scope .katex {
+  font-size: 1.12em;
+}

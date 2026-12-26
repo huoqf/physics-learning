@@ -4,7 +4,6 @@ import { Solenoid } from '../Solenoid'
 import { SolenoidFieldLines } from '../SolenoidFieldLines'
 import { LCOscillationScene } from '@/features/electromagnetism/em-oscillation/components/LCOscillationScene'
 import { RadioTuningScene } from '@/features/electromagnetism/em-oscillation/components/RadioTuningScene'
-import { ProbLcOscillationModelDiagram } from '../ProblemDiagrams/ProbLcOscillationModelDiagram'
 import type { LCPhysicsResult } from '@/features/electromagnetism/em-oscillation/hooks/useLCPhysics'
 
 const mockLCPhysics: LCPhysicsResult = {
@@ -165,7 +164,7 @@ describe('Solenoid / CoilBase 线圈模型', () => {
     expect(fieldIdx).toBeLessThan(children.length - 1)
   })
 
-  it('LC 振荡相关三大页面组件均应正确渲染规范化线圈模型', () => {
+  it('LC 振荡相关页面组件均应正确渲染规范化线圈模型', () => {
     const { container: c1 } = render(
       <svg>
         <LCOscillationScene physics={mockLCPhysics} font={(n) => n} />
@@ -173,9 +172,6 @@ describe('Solenoid / CoilBase 线圈模型', () => {
     )
     expect(c1.querySelector('.coil-apparatus')).toBeTruthy()
     expect(c1.querySelector('.coil-apparatus .solenoid-field-lines')).toBeTruthy()
-
-    const { container: c2 } = render(<ProbLcOscillationModelDiagram />)
-    expect(c2.querySelector('.coil-apparatus')).toBeTruthy()
 
     const { container: c3 } = render(
       <svg>

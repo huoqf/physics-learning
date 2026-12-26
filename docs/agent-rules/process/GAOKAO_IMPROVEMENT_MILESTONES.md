@@ -1,4 +1,7 @@
-# 高考物理提分优化方案与计划里程碑
+# 高考物理提分优化方案与计划里程碑（已归档）
+
+> **⚠️ 归档声明（2026-12-26）**：本文档记录的是早期基于旧题库（`src/data/problems/`）的规划方案，其中涉及的「动画左屏加真题一键装载」「右屏 `ExamPointSection`」「秒杀公式」等表述**均已废止**，并与现行学练隔离铁律（`check:exam-isolation`）冲突。
+> **现行唯一规范**：请查阅 [`docs/agent-rules/ui/04_ANALYSIS_PAGE_RULES.md`](../ui/04_ANALYSIS_PAGE_RULES.md) 与 `.agents/skills/gaokao-enhancement/SKILL.md`。
 
 > **文档版本**：v1.1.0  
 > **创建时间**：2026-07-29  

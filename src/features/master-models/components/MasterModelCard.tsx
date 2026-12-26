@@ -4,7 +4,7 @@ import { Play, FileText, AlertTriangle, Zap, ArrowRight } from 'lucide-react'
 import type { MasterModel } from '@/data/masterModels'
 import { Button } from '@/components/UI'
 import { KatexFormula } from '@/components/Formula'
-import { getProblemById } from '@/data/problems'
+import { getGaokaoProblemById } from '@/data/gaokao'
 import { colors } from '@/theme/colors'
 
 interface MasterModelCardProps {
@@ -16,8 +16,6 @@ export const MasterModelCard: React.FC<MasterModelCardProps> = ({ model }) => {
 
   const handleGoAnimation = (usePreset = false) => {
     if (usePreset && model.presetParams) {
-      // 必须走 `?params=<JSON>`：动画页只解析该形式，历史上这里写的是顶层键值
-      // （`?m=1&M=3`），导致「一键装载参数」静默失效。
       const query = new URLSearchParams({
         params: JSON.stringify(model.presetParams),
       })
@@ -41,13 +39,13 @@ export const MasterModelCard: React.FC<MasterModelCardProps> = ({ model }) => {
   }
 
   const handleGoAnalysis = (probId: string) => {
-    navigate(`/analysis/${probId}`)
+    navigate(`/gaokao?id=${encodeURIComponent(probId)}`)
   }
 
   return (
     <div className="bg-white rounded-xl shadow-sm border border-neutral-200 p-6 hover:shadow-md transition-all flex flex-col justify-between">
       <div>
-        {/* 头部：勋章与标题 (高考 5 级标签使用 accent 金色系) */}
+        {/* 头部：勋章与标题 */}
         <div className="flex items-center justify-between gap-2 mb-3">
           <span
             className="px-2.5 py-0.5 text-xs font-semibold rounded border flex items-center gap-1"
@@ -66,10 +64,10 @@ export const MasterModelCard: React.FC<MasterModelCardProps> = ({ model }) => {
         <h3 className="text-lg font-semibold text-neutral-800 mb-2">{model.title}</h3>
         <p className="text-sm text-neutral-600 mb-4 leading-relaxed">{model.summary}</p>
 
-        {/* 秒杀速算公式区 (02_UI_RULES.md §7: primary-50 背景, rounded-sm/lg, padding 12px 16px) */}
+        {/* 核心公式区 */}
         <div className="bg-primary-50 rounded-lg p-4 border border-primary-100 mb-4">
           <div className="flex items-center gap-1.5 text-xs font-semibold text-primary-700 mb-2">
-            <span>⚡ 秒杀公式与速算口诀：{model.quickFormula.title}</span>
+            <span>核心公式与底层关系：{model.quickFormula.title}</span>
           </div>
           <div className="text-neutral-800 text-sm mb-2 overflow-x-auto py-1">
             <KatexFormula formula={model.quickFormula.latex} mode="block" />
@@ -77,12 +75,12 @@ export const MasterModelCard: React.FC<MasterModelCardProps> = ({ model }) => {
           <p className="text-xs text-neutral-500 leading-normal">{model.quickFormula.explanation}</p>
         </div>
 
-        {/* 高考易错点 */}
+        {/* 常见易错点 */}
         {model.examTips.length > 0 && (
           <div className="bg-danger-100/50 rounded-lg p-3 border border-danger-100 mb-4">
             <div className="flex items-center gap-1 text-xs font-semibold text-danger-700 mb-1">
               <AlertTriangle className="w-3.5 h-3.5" />
-              <span>高考常考易错避雷：</span>
+              <span>常见易错避坑：</span>
             </div>
             <ul className="list-disc list-inside text-xs text-neutral-600 space-y-1 pl-1">
               {model.examTips.map((tip, idx) => (
@@ -92,16 +90,15 @@ export const MasterModelCard: React.FC<MasterModelCardProps> = ({ model }) => {
           </div>
         )}
 
-        {/* 关联同源试题与示意图 */}
+        {/* 关联同源高考真题 */}
         {model.relatedProblemIds.length > 0 && (
           <div className="mb-5 pt-3 border-t border-neutral-100">
             <span className="text-xs font-semibold text-neutral-500 block mb-2 flex items-center justify-between">
-              <span>🔗 绑定典型试题与示意图：</span>
+              <span>关联已核验高考真题：</span>
             </span>
             <div className="space-y-2">
               {model.relatedProblemIds.map((probId) => {
-                const prob = getProblemById(probId)
-                const isVerified = prob?.verified === true
+                const prob = getGaokaoProblemById(probId)
                 return (
                   <div
                     key={probId}
@@ -113,23 +110,23 @@ export const MasterModelCard: React.FC<MasterModelCardProps> = ({ model }) => {
                         <FileText className="w-3.5 h-3.5 text-primary-600 shrink-0" />
                         <span>{prob ? prob.title : probId}</span>
                       </div>
-                      <span className="text-[11px] px-2 py-0.5 rounded bg-primary-100/60 text-primary-700 shrink-0">
-                        {isVerified ? (prob.source || '已核验真题') : (prob?.province || '模型演练')}
-                      </span>
+                      {prob && (
+                        <span className="text-[11px] px-2 py-0.5 rounded bg-primary-100/60 text-primary-700 shrink-0">
+                          {prob.year} {prob.paper} · 第{prob.questionNumber}题
+                        </span>
+                      )}
                     </div>
 
                     {prob && (
                       <p className="text-xs text-neutral-500 line-clamp-2 leading-relaxed mb-2">
-                        {prob.content.replace(/\$\$[\s\S]*?\$\$|\$[\s\S]*?\$|\\\[[\s\S]*?\\\]/g, ' [公式] ')}
+                        {prob.stem.replace(/\$\$[\s\S]*?\$\$|\$[\s\S]*?\$|\\\[[\s\S]*?\\\]/g, ' [公式] ')}
                       </p>
                     )}
 
                     <div className="flex items-center justify-between text-xs text-primary-600 font-medium">
-                      <span>
-                        {isVerified ? '📄 真题考场模式 (纯净原图·初始无解析)' : '📄 独立思考模式 (纯净示意图·初始无解析)'}
-                      </span>
+                      <span>双向深度拆解 / 苏格拉底教练</span>
                       <div className="flex items-center gap-0.5 group-hover:translate-x-1 transition-transform">
-                        <span>{isVerified ? '真题考场进入' : '模型破题进入'}</span>
+                        <span>进入真题</span>
                         <ArrowRight className="w-3.5 h-3.5" />
                       </div>
                     </div>
@@ -141,7 +138,7 @@ export const MasterModelCard: React.FC<MasterModelCardProps> = ({ model }) => {
         )}
       </div>
 
-      {/* 底部动作按钮 (全量复用 @/components/UI 的 Button 标准变体) */}
+      {/* 底部动作按钮 */}
       <div className="flex flex-col gap-2 pt-3 border-t border-neutral-100">
         <div className="flex items-center gap-2">
           <Button
@@ -151,7 +148,7 @@ export const MasterModelCard: React.FC<MasterModelCardProps> = ({ model }) => {
             onClick={() => handleGoAnimation(true)}
           >
             <Zap className="w-3 h-3" />
-            <span>📋 工况预设</span>
+            <span>工况预设</span>
           </Button>
           <Button
             variant="secondary"
@@ -160,7 +157,7 @@ export const MasterModelCard: React.FC<MasterModelCardProps> = ({ model }) => {
             onClick={() => handleGoAnimation(false)}
           >
             <Play className="w-3 h-3 text-primary-600" />
-            <span>🎥 展开仿真</span>
+            <span>展开仿真</span>
           </Button>
         </div>
 
@@ -173,7 +170,7 @@ export const MasterModelCard: React.FC<MasterModelCardProps> = ({ model }) => {
               onClick={() => handleGoSecondaryAnimation(true)}
             >
               <Zap className="w-3 h-3" />
-              <span>📋 变式预设</span>
+              <span>变式预设</span>
             </Button>
             <Button
               variant="secondary"
@@ -182,7 +179,7 @@ export const MasterModelCard: React.FC<MasterModelCardProps> = ({ model }) => {
               onClick={() => handleGoSecondaryAnimation(false)}
             >
               <Play className="w-3 h-3 text-primary-600" />
-              <span>🚀 变式仿真</span>
+              <span>变式仿真</span>
             </Button>
           </div>
         )}

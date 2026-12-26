@@ -21,7 +21,7 @@ export default function HomePage() {
   const quickActions = [
     {
       title: `高考${MASTER_MODEL_COUNT}大模型`,
-      description: '压轴模型、秒杀公式与仿真',
+      description: '高频压轴模型、底层构造与仿真',
       icon: <Trophy className="w-6 h-6" style={{ color: colors.warning[600] }} />,
       route: '/master-models',
       color: colors.warning[600],
@@ -36,10 +36,10 @@ export default function HomePage() {
       bg: colors.primary[50],
     },
     {
-      title: '真题练习',
-      description: '做题巩固知识',
+      title: '高考真题',
+      description: '2019新课标真题拆解与苏格拉底教练',
       icon: <ClipboardList className="w-6 h-6" />,
-      route: '/practice',
+      route: '/gaokao',
       color: colors.secondary[600],
       bg: colors.secondary[50],
     },

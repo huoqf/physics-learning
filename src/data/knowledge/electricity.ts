@@ -88,7 +88,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-charge-in-efield'],
-    problemIds: [],
+    problemIds: ['prob-2026-guangdong-15'],
     prerequisites: ['electricity-1-6', 'electricity-1-4'],
   },
   {
@@ -188,7 +188,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-charge-in-bfield'],
-    problemIds: [],
+    problemIds: ['prob-2025-hubei-14'],
     prerequisites: ['electricity-3-2'],
   },
   {
@@ -198,7 +198,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-magnetic-circular-geom'],
-    problemIds: [],
+    problemIds: ['prob-2025-hubei-14'],
     prerequisites: ['electricity-3-3'],
   },
   {
@@ -208,7 +208,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'hard',
     animationIds: ['anim-combined-fields'],
-    problemIds: [],
+    problemIds: ['prob-2025-hubei-14'],
     prerequisites: ['electricity-3-2', 'electricity-1-3'],
   },
   {
@@ -258,7 +258,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-induction-single-rod'],
-    problemIds: [],
+    problemIds: ['prob-2024-hubei-15'],
     prerequisites: ['electricity-4-4'],
   },
   {
@@ -268,7 +268,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'hard',
     animationIds: ['anim-induction-dual-rods'],
-    problemIds: [],
+    problemIds: ['prob-2024-hubei-15'],
     prerequisites: ['electricity-4-5'],
   },
   {
@@ -359,7 +359,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-lc-oscillation'],
-    problemIds: ['prob-2020-zhejiang-07-06', 'prob-lc-oscillation-model'],
+    problemIds: [],
     prerequisites: ['electricity-1-4', 'electricity-4-2'],
   },
   {
@@ -369,7 +369,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'core',
     animationIds: ['anim-em-wave'],
-    problemIds: ['prob-maxwell-em-wave-model'],
+    problemIds: [],
     prerequisites: ['electricity-6-1'],
   },
   {
@@ -379,7 +379,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-em-spectrum'],
-    problemIds: ['prob-2023-zhejiang-06-08', 'prob-2024-beijing-02', 'prob-lc-tuning-model'],
+    problemIds: [],
     prerequisites: ['electricity-6-2'],
   },
   // ── 第7章 传感器（人教版选择性必修第二册 第3章）──────────────
@@ -390,7 +390,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-sensors'],
-    problemIds: ['prob-sensor-hall-model'],
+    problemIds: [],
     prerequisites: ['electricity-2-1', 'electricity-3-2'],
   },
   {
@@ -400,7 +400,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-sensors'],
-    problemIds: ['prob-sensor-light-relay-model'],
+    problemIds: [],
     prerequisites: ['electricity-7-1'],
   },
 ]

@@ -1,0 +1,40 @@
+/**
+ * @file src/data/gaokao/index.ts
+ * @description 纯粹的高考物理真题库统一出口（湖北最高优先级）。
+ */
+
+import type { GaokaoProblem } from '@/types/gaokao'
+import { hubei2026_15 } from './hubei-2026-15'
+import { hubei2025_15 } from './hubei-2025-15'
+import { hubei2025_14 } from './hubei-2025-14'
+import { hubei2024_15 } from './hubei-2024-15'
+import { hubei2024_01 } from './hubei-2024-01'
+import { guangdong2026_15 } from './guangdong-2026-15'
+import { sortWithHubeiFirst } from '@/utils/gaokao/gaokaoIndex'
+
+export { PDF_ARCHIVE_CATALOG } from './archiveCatalog'
+
+/** 默认首屏排序：湖北置顶 → 年份倒序 → 题号升序 */
+export const GAOKAO_PROBLEMS: readonly GaokaoProblem[] = [
+  hubei2026_15,
+  hubei2025_15,
+  hubei2025_14,
+  hubei2024_15,
+  hubei2024_01,
+  guangdong2026_15,
+].sort(sortWithHubeiFirst)
+
+export const DEFAULT_GAOKAO_PROBLEM_ID = GAOKAO_PROBLEMS[0].id
+
+export const gaokaoProblemIndex: Readonly<Record<string, GaokaoProblem>> =
+  Object.fromEntries(GAOKAO_PROBLEMS.map((p) => [p.id, p]))
+
+export function getGaokaoProblemById(id: string): GaokaoProblem | undefined {
+  return gaokaoProblemIndex[id]
+}
+
+export function getGaokaoProblemsByKnowledgeId(
+  knowledgeId: string,
+): GaokaoProblem[] {
+  return GAOKAO_PROBLEMS.filter((p) => p.knowledgeIds.includes(knowledgeId))
+}

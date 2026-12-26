@@ -141,7 +141,7 @@ export const DENSITY = {
   canvasMaxLabels:   5,  // Canvas 内文字标注上限
   leftPanelMaxParams:5,  // 左侧面板最多参数数量
   rightPanelMaxRows: 8,  // 右侧看板最多物理量行数
-  stepMaxOpen:       2,  // AnalysisPage 同时展开步骤数
+  stepMaxOpen:       2,  // 分步解析同时展开步骤上限
   wrongCardSummary:  60, // 错题卡片摘要最多字符数
   knowledgeNodeTitle:12, // 知识点链路节点标题最多字符数
 } as const

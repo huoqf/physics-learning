@@ -1,6 +1,5 @@
 import { describe, it, expect } from 'vitest'
 import { experimentKnowledge } from '@/data/knowledge/experiment'
-import { experimentProblems } from '@/data/problems/experiment'
 import { knowledgeIndex } from '@/data/knowledgeTree'
 import { getAnimationConfigAsync, ensureExtendedRegistry } from '@/data/animationRegistry'
 import {
@@ -34,43 +33,6 @@ describe('高考实验专题 · 高中物理规范与知识体系守卫', () => 
       for (const animId of node.animationIds) {
         const config = await getAnimationConfigAsync(animId)
         expect(config, `节点 ${node.id} 绑定的动画 ${animId} 未在注册表中找到`).toBeDefined()
-      }
-    }
-  })
-
-  it('实验专题题目符合 SKILL 规范（显式溯源、无透题、无伪造选项、解析完整）', () => {
-    for (const prob of experimentProblems) {
-      // 1. 显式溯源与元数据核验（真题需 verified: true，改编/演练必须显式 verified: false）
-      expect(typeof prob.verified).toBe('boolean')
-      expect(prob.year).toBeGreaterThanOrEqual(2020)
-      expect(prob.province).toBeTruthy()
-      expect(prob.source).toBeTruthy()
-      expect(prob.questionType).toBe('experiment')
-
-      // 2. 双向关联核验
-      expect(prob.knowledgeIds.length).toBeGreaterThan(0)
-      for (const kId of prob.knowledgeIds) {
-        expect(knowledgeIndex[kId], `题目 ${prob.id} 引用的知识点 ${kId} 不存在`).toBeDefined()
-      }
-
-      // 3. 实验填空/探究题步骤完整且不得伪造选择题 optionExplanations
-      expect(prob.steps.length).toBeGreaterThanOrEqual(2)
-      expect(prob.steps.every((s) => s.formula && s.explanation)).toBe(true)
-      expect(
-        prob.optionExplanations,
-        `实验题 ${prob.id} 不得挂载伪造的 ABCD optionExplanations`,
-      ).toBeUndefined()
-    }
-  })
-
-  it('实验真题的 targetAnimation 均可有效联动', async () => {
-    await ensureExtendedRegistry()
-    for (const prob of experimentProblems) {
-      if (prob.targetAnimation) {
-        const { animId, presetParams } = prob.targetAnimation
-        const config = await getAnimationConfigAsync(animId)
-        expect(config, `题目 ${prob.id} 的联动动画 ${animId} 未注册`).toBeDefined()
-        expect(presetParams).toBeDefined()
       }
     }
   })

@@ -228,7 +228,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'hard',
     animationIds: ['anim-block-board'],
-    problemIds: [],
+    problemIds: ['prob-2025-hubei-15'],
     prerequisites: ['mechanics-4-2', 'mechanics-3-3'],
   },
   {
@@ -309,7 +309,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'hard',
     animationIds: ['anim-vertical-circular'],
-    problemIds: [],
+    problemIds: ['prob-2026-guangdong-15'],
     prerequisites: ['mechanics-5-4', 'mechanics-5-5'],
   },
   {
@@ -329,7 +329,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'gaokao',
     animationIds: ['anim-force-motion-topic'],
-    problemIds: ['prob-m5x-1'],
+    problemIds: [],
     prerequisites: ['mechanics-4-2', 'mechanics-5-5'],
   },
   {
@@ -389,7 +389,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'gaokao',
     animationIds: ['anim-relativity'],
-    problemIds: ['prob-m6-rel-1', 'prob-m6-rel-2', 'prob-m6-rel-3'],
+    problemIds: [],
     prerequisites: ['mechanics-6-1'],
   },
   {
@@ -439,7 +439,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'gaokao',
     animationIds: ['anim-energy-conservation'],
-    problemIds: [],
+    problemIds: ['prob-2026-hubei-15', 'prob-2024-hubei-15', 'prob-2026-guangdong-15'],
     prerequisites: ['mechanics-7-4'],
   },
   {
@@ -521,7 +521,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'hard',
     animationIds: ['anim-collision'],
-    problemIds: [],
+    problemIds: ['prob-2026-hubei-15', 'prob-2025-hubei-15'],
     prerequisites: ['mechanics-8-4'],
   },
   {

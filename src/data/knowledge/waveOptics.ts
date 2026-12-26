@@ -8,7 +8,7 @@ export const waveOpticsKnowledge: KnowledgeNode[] = [
     module: 'wave-optics',
     importance: 'gaokao',
     animationIds: ['anim-double-slit-interference'],
-    problemIds: ['prob-optics-doubleslit-model'],
+    problemIds: [],
     prerequisites: ['optics-1-2'], // 依赖光的折射定律
   },
   {
@@ -28,7 +28,7 @@ export const waveOpticsKnowledge: KnowledgeNode[] = [
     module: 'wave-optics',
     importance: 'gaokao',
     animationIds: ['anim-polarization'],
-    problemIds: ['prob-2022-zhejiang-polarization'],
+    problemIds: [],
     prerequisites: ['wave-optics-1-2'],
   },
   {
@@ -48,7 +48,7 @@ export const waveOpticsKnowledge: KnowledgeNode[] = [
     module: 'wave-optics',
     importance: 'gaokao',
     animationIds: ['anim-thin-film-interference'],
-    problemIds: ['prob-2021-shandong-07'],
+    problemIds: [],
     prerequisites: ['wave-optics-1-1'],
   },
   {
