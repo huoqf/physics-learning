@@ -499,7 +499,7 @@ export function ProblemSidebar({
         >
           <span className="inline-flex items-center gap-1.5">
             <FileText className="h-4 w-4 text-neutral-500" />
-            本地真题 PDF 卷库（{PDF_ARCHIVE_CATALOG.length} 份）
+            本地真题卷库（{PDF_ARCHIVE_CATALOG.length} 套）
           </span>
           {archiveExpanded ? (
             <ChevronUp className="h-4 w-4 text-neutral-500" />

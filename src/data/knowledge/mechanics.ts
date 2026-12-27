@@ -279,7 +279,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'gaokao',
     animationIds: ['anim-oblique-throw'],
-    problemIds: [],
+    problemIds: ['prob-2026-hubei-10'],
     prerequisites: ['mechanics-5-2'],
   },
   {
@@ -309,7 +309,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'hard',
     animationIds: ['anim-vertical-circular'],
-    problemIds: ['prob-2026-guangdong-15'],
+    problemIds: ['prob-2026-guangdong-15', 'prob-2026-hubei-09'],
     prerequisites: ['mechanics-5-4', 'mechanics-5-5'],
   },
   {

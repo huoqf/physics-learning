@@ -17,8 +17,8 @@ export const hubei2024_15: GaokaoProblem = {
   masterModelId: 'model-induction-dual-rods',
   difficulty: 5,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/2024/2024_物理_湖北_解析版.pdf',
-  sourcePages: 'P8',
+  sourcePdf: '高考真题/湖北自主命题·物理/2024年高考物理试卷（湖北）（解析卷）.docx',
+  sourcePages: 'P18–P20',
   diagramId: 'prob-2024-hubei-15',
   stem:
     '如图所示，两足够长平行金属直导轨 $MN$、$PQ$ 的间距为 $L$，固定在同一水平面内，直导轨在左端 $M$、$P$ 点分别与两条竖直固定、半径为 $L$ 的 $\\frac{1}{4}$ 圆弧导轨相切。$MP$ 连线与直导轨垂直，其左侧无磁场，右侧存在磁感应强度大小为 $B$、方向竖直向下的匀强磁场。长为 $L$、质量为 $m$、电阻为 $R$ 的金属棒 $ab$ 跨放在两圆弧导轨的最高点。质量为 $2m$、电阻为 $6R$ 的均匀金属丝制成一个半径为 $L$ 的圆环，水平放置在两直导轨上，其圆心到两直导轨的距离相等。忽略导轨的电阻、所有摩擦以及金属环的可能形变，金属棒、金属环均与导轨始终接触良好，重力加速度大小为 $g$。现将金属棒 $ab$ 由静止释放，求：\n' +
@@ -29,9 +29,9 @@ export const hubei2024_15: GaokaoProblem = {
     '（1）$E = BL\\sqrt{2gL}$；\n' +
     '（2）$a = \\frac{B^2L^2\\sqrt{2gL}}{3mR}$；\n' +
     '（3）$d_{\\min} = \\frac{mR\\sqrt{2gL}}{B^2L^2} + L$。',
-  answerAnchorStatus: 'official_with_pdf_typo_fixed',
+  answerAnchorStatus: 'official_verified',
   answerAnchorNote:
-    '基于本地网络整理版 PDF 核阅 + 公开原卷交叉核对 + 独立物理验算；原 PDF 解析第（2）（3）问中手写将 $m$ 误作 $M$、$L$ 误作 $l$，已统一修正为题干符号 $m$ 与 $L$。',
+    '经文档页面渲染逐页核阅本地 2024 湖北卷解析卷 .docx（P18–P20）+ 公开原卷交叉核对 + 独立物理验算（符号 $m$、$L$ 与原卷完全一致）。',
   targetAnimation: {
     animId: 'anim-induction-dual-rods',
     presetParams: { scenario: 0, massA: 0.2, massB: 0.4, fieldB: 1.0, railL: 0.5, resSum: 1.0, initialV0: 6.0 },

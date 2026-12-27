@@ -16,13 +16,13 @@ export const hubei2024_01: GaokaoProblem = {
   knowledgeIds: ['electricity-4-9'],
   difficulty: 2,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/2024/2024_物理_湖北_解析版.pdf',
-  sourcePages: 'P1',
+  sourcePdf: '高考真题/湖北自主命题·物理/2024年高考物理试卷（湖北）（解析卷）.docx',
+  sourcePages: 'P1–P2',
   stem:
     '《梦溪笔谈》中记录了一次罕见的雷击事件：房屋被雷击后，屋内的银饰、宝刀等金属熔化了，但是漆器、刀鞘等非金属却完好（原文为：“有一木格，其中杂贮诸器，其漆器银扣者，银悉熔流在地，漆器曾不焦灼。有一宝刀，极坚钢，就刀室中熔为汁，而室亦俨然”）。导致金属熔化而非金属完好的原因可能为（ ）\n\nA. 摩擦\nB. 声波\nC. 涡流\nD. 光照',
   officialAnswer: 'C. 涡流',
   answerAnchorStatus: 'official_verified',
-  answerAnchorNote: '2024 年湖北高考物理第 1 题，已基于本地网络整理版 PDF 核阅、公开原卷交叉核对与物理原理验算确认。',
+  answerAnchorNote: '2024 年湖北高考物理第 1 题，经文档页面渲染逐页核阅本地 2024 湖北卷解析卷 .docx（P1–P2）与公开原卷交叉核对确认。',
   targetAnimation: {
     animId: 'anim-self-induction-eddy',
     presetParams: { mode: 2 },

@@ -17,21 +17,21 @@ export const hubei2025_15: GaokaoProblem = {
   masterModelId: 'model-block-board',
   difficulty: 5,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/2025/2025_物理_湖北_试题+答案.pdf',
-  sourcePages: 'P6',
+  sourcePdf: '高考真题/2025/2025年高考湖北卷物理真题（解析版）.docx',
+  sourcePages: 'P18–P21',
   diagramId: 'prob-2025-hubei-15',
   stem:
     '如图，一块足够长的木板放置于水平地面上，木板上有 $3n$ 个滑块（$n$ 为大于 $1$ 的整数），从左向右依次编号为 $1, 2, \\cdots, 3n$，每个滑块质量为 $m$，木板质量为 $nm$，相邻滑块之间距离均为 $L$。木板与地面间的动摩擦因数为 $\\mu$，滑块与木板间的动摩擦因数为 $2\\mu$，最大静摩擦力等于滑动摩擦力。初始时木板和滑块均静止。现给滑块 $1$ 一个水平向右的初速度 $v_0 = \\sqrt{\\beta\\mu gL}$（$\\beta$ 为一足够大的常数）。已知滑块间碰撞时间极短，碰后滑块粘在一起运动，求：\n' +
     '（1）滑块 $1$ 与滑块 $2$ 碰撞前的速度；\n' +
     '（2）记木板滑动前，第 $j$ 个滑块开始滑动时的速度为 $v_j$，第 $j+1$ 个滑块开始滑动时的速度为 $v_{j+1}$，请用已知量及 $v_j$ 表示 $v_{j+1}$；\n' +
-    '（3）若木板开始滑动后，滑块间恰好不再相碰，求 $\\beta$ 的值。（参考公式：$1^2 + 2^2 + 3^2 + \\cdots + n^2 = \\frac{n(n+1)(2n+1)}{6}$）',
+    '（3）若木板开始滑动后，滑块间恰好不再相碰，求 $\\beta$ 的值。（参考公式：$1^2 + 2^2 + \\cdots + k^2 = \\frac{1}{6}k(k+1)(2k+1)$）',
   officialAnswer:
     '（1）$v = \\sqrt{(\\beta - 4)\\mu gL}$；\n' +
     '（2）$v_{j+1} = \\frac{j}{j+1}\\sqrt{v_j^2 - 4\\mu gL}$；\n' +
     '（3）$\\beta = \\frac{4n(2n+1)(8n^2 + 10n + 5)}{3(2n-1)}$（等价于 $\\frac{4}{3}n(2n+1)(4n+1) + \\frac{8n(2n+1)^2}{2n-1}$）。',
-  answerAnchorStatus: 'official_with_pdf_typo_fixed',
+  answerAnchorStatus: 'official_verified',
   answerAnchorNote:
-    '重要勘误：本地网络整理版 PDF 第（3）问被 OCR/排版改坏为“若木板开始滑动时，木板滑块间恰好静止”，且漏算了木板启动后的相对滑动阶段（少加 $\\frac{8n(2n+1)^2}{2n-1}$ 一项）。现已通过多来源公开原卷交叉核对修复设问、补全“最大静摩擦力等于滑动摩擦力 / 初始均静止 / 依次编号 / 木板滑动前”条件，并完成独立物理验算。',
+    '经文档页面渲染逐页核阅本地 2025 湖北卷解析版 .docx（P18–P21）+ 公开原卷交叉核对 + 独立物理验算，完全修复早期网络整理版 PDF 改坏第（3）问设问与漏算木板启动后相对滑动阶段的问题。',
   targetAnimation: {
     animId: 'anim-block-board',
     presetParams: { m: 3, M: 2, mu1: 0.4, mu2: 0.2, v0: 4.5, L: 2.5 },

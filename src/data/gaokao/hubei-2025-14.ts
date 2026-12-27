@@ -17,21 +17,21 @@ export const hubei2025_14: GaokaoProblem = {
   masterModelId: 'model-combined-fields',
   difficulty: 4,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/2025/2025_物理_湖北_试题+答案.pdf',
-  sourcePages: 'P5–P6',
+  sourcePdf: '高考真题/2025/2025年高考湖北卷物理真题（解析版）.docx',
+  sourcePages: 'P16–P18',
   diagramId: 'prob-2025-hubei-14',
   stem:
-    '如图，两平行虚线 $MN$、$PQ$ 之间无磁场；$MN$ 左侧存在垂直纸面向外的匀强磁场，磁感应强度大小为 $B$；$PQ$ 右侧存在垂直纸面向外的匀强磁场，磁感应强度大小为 $2B$。$O$ 点位于 $MN$ 左侧，到 $MN$ 的距离 $d = \\frac{3mv_0}{2qB}$。一质量为 $m$、电荷量为 $q$ 的带正电粒子从 $O$ 点以速度 $v_0$ 竖直向上射出，粒子能回到 $O$ 点，并在纸面内做周期性运动。不计粒子重力，求：\n' +
-    '（1）粒子在左侧磁场中运动的轨道半径 $R$；\n' +
-    '（2）粒子第一、二次经过边界 $PQ$ 两点间的距离 $x$；\n' +
-    '（3）粒子做周期性运动的周期 $T$。',
+    '如图，两平行虚线 $MN$、$PQ$ 之间无磁场；$MN$ 左侧存在垂直纸面向外的匀强磁场，磁感应强度大小为 $B$；$PQ$ 右侧存在垂直纸面向外的匀强磁场，磁感应强度大小为 $2B$。$O$ 点位于 $MN$ 左侧，到 $MN$ 的距离 $d = \\frac{3mv_0}{2qB}$。一质量为 $m$、电荷量为 $q$ 的带正电粒子从 $O$ 点以大小为 $v_0$ 的初速度射出，方向平行于 $MN$ 向上，粒子能回到 $O$ 点，并在纸面内做周期性运动。不计粒子重力，求：\n' +
+    '（1）粒子在 $MN$ 左侧区域中运动轨迹的半径；\n' +
+    '（2）粒子第一次和第二次经过 $PQ$ 时位置的间距；\n' +
+    '（3）粒子的运动周期。',
   officialAnswer:
     '（1）$R = \\frac{mv_0}{qB}$；\n' +
     '（2）$x = \\frac{\\sqrt{3}mv_0}{2qB}$；\n' +
     '（3）$T = \\frac{5\\pi m}{3qB} + \\frac{\\sqrt{3}m}{qB}$。',
-  answerAnchorStatus: 'official_with_pdf_typo_fixed',
+  answerAnchorStatus: 'official_verified',
   answerAnchorNote:
-    '经多来源公开原卷文字交叉核对与独立物理验算；本地网络整理版 PDF 遗漏了“粒子能回到 O 点并做周期性运动”的关键闭环条件并将发射点误印为 A，已按真实原卷恢复为 O 点且不直接给出无磁场区宽度。',
+    '经文档页面渲染逐页核阅本地 2025 湖北卷解析版 .docx（P16–P18）+ 公开原卷交叉核对 + 独立物理验算，完全修复早期网络整理版 PDF 遗漏“能回到 O 点”与误印 A 点的问题。',
   targetAnimation: {
     animId: 'anim-combined-fields',
     presetParams: { mode: 0, electricE: 300, magneticB1: 0.5, magneticB2: 1.0, vParticle: 1500 },

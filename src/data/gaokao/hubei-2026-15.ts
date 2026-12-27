@@ -17,21 +17,21 @@ export const hubei2026_15: GaokaoProblem = {
   masterModelId: 'model-momentum-collision',
   difficulty: 5,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/2026/2026_物理_湖北_解析版.pdf',
-  sourcePages: 'P9–P11',
+  sourcePdf: '高考真题/2026/2026年高考湖北卷物理高考真题（网络 收集版）（原卷版）.docx',
+  sourcePages: 'P8',
   diagramId: 'prob-2026-hubei-15',
   stem:
     '在如图所示的竖直平面内，固定在水平地面上的光滑轨道由两倾角均为 $30^\\circ$ 的足够长倾斜轨道与一水平轨道平滑连接而成，连接点分别为 $A$、$B$。质量为 $m$ 的小物块甲放置在左侧倾斜轨道上高 $h$ 处，质量为 $km$ 的小物块乙静止在水平轨道上，乙到 $A$、$B$ 两点的距离均为 $h$。现静止释放甲，所有碰撞均为弹性正碰，重力加速度大小为 $g$，不计空气阻力。\n' +
     '（1）求甲第一次到达 $A$ 点时的速度大小；\n' +
     '（2）求两物块第一次碰撞过程中，乙所受合外力的冲量大小；\n' +
-    '（3）若两物块在水平轨道上发生第二次碰撞，且第二次碰撞前只有一个物块滑上倾斜轨道，求 $k$ 满足的关系（不求具体数值）。',
+    '（3）若两物块在水平轨道上发生第二次碰撞，且第二次碰撞前只有一个物块滑上倾斜轨道，求 $k$ 满足的关系式（不求具体数值）。',
   officialAnswer:
     '（1）$v_A = \\sqrt{2gh}$；\n' +
     '（2）$I = \\frac{2km\\sqrt{2gh}}{k+1}$；\n' +
     '（3）当 $k=1$ 时满足条件；当 $0<k<1$ 时需满足 $(1+k)^3 > 32(1-k)$；当 $1<k<3$ 时需满足 $(5-3k)(1+k)^2 > 32(k-1)$；当 $k>3$ 时需满足 $(k-7)(1+k)^2 > 16(k-1)^2$（以不等式关系为准，数值约 $0.814 < k < 1.209$ 或 $k > 20.11$）。',
-  answerAnchorStatus: 'official_with_pdf_typo_fixed',
+  answerAnchorStatus: 'official_verified',
   answerAnchorNote:
-    '基于本地网络整理版 PDF 核阅 + 公开原卷交叉核对 + 独立物理验算，并修复了排版错误：原 PDF 题号误编为 12，且存在“水石道→水平轨道”“h块乙→小物块乙”“重力加速小→重力加速度”等 OCR 错字；第（3）问结论区间的缺失符号已按推导与独立验算完整复原。',
+    '经文档页面渲染逐页核阅本地 2026 湖北原卷版 .docx（P8）+ 公开原卷交叉核对 + 独立物理验算；注意网络收集解析版 .docx 第（3）问将结果写成四舍五入区间，本库严格按原卷“求关系式（不求具体数值）”要求保留精确三次不等式。',
   targetAnimation: {
     animId: 'anim-collision',
     presetParams: { m1: 1, v1: 4, m2: 2, v2: 0, isElastic: 1, advancedMode: 0 },

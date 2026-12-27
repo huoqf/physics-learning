@@ -39,7 +39,7 @@ export const masterModels: MasterModel[] = [
       '求解电量 q 必须牢记 q = ΔΦ/R = BLx/R，切勿误用 q = It (由于非匀变速运动 I 随时间变化)',
       '焦耳热 Q 可利用能量守恒 Q = W_外 - ΔE_k 进行求解',
     ],
-    relatedProblemIds: ['prob-2024-hubei-15'],
+    relatedProblemIds: ['prob-2024-hubei-15', 'prob-2026-hubei-07'],
   },
   {
     id: 'model-induction-dual-rods',
@@ -78,7 +78,7 @@ export const masterModels: MasterModel[] = [
       '寻找圆心技巧：两切线垂直线交点，或弦的中垂线与速度垂直线的交点',
       '注意带电粒子的重力是否忽略（微观粒子如电子、质子忽略重力；宏观带电液滴、小球必须计重力）',
     ],
-    relatedProblemIds: ['prob-2025-hubei-14'],
+    relatedProblemIds: ['prob-2025-hubei-14', 'prob-2026-hubei-14'],
   },
   {
     id: 'model-vertical-spring',
@@ -158,7 +158,7 @@ export const masterModels: MasterModel[] = [
       '平抛在斜面上：当速度方向与斜面平行时，小球距离斜面最远；垂直击中斜面时 vy/vx = cotφ。',
       '斜抛最高点：最高点竖直速度为 0，但合速度等于水平分速度 v₀ cosθ ≠ 0。',
     ],
-    relatedProblemIds: [],
+    relatedProblemIds: ['prob-2026-hubei-10'],
   },
   {
     id: 'model-circular-critical',
@@ -177,7 +177,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '轻杆模型最高点速度可以为 0，弹力可为拉力、支持力或零，需根据 v 与 √(gR) 的大小关系判定。',
     ],
-    relatedProblemIds: ['prob-2026-guangdong-15'],
+    relatedProblemIds: ['prob-2026-guangdong-15', 'prob-2026-hubei-09'],
   },
   {
     id: 'model-gravitational-orbit',
@@ -276,7 +276,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '注意有效值与峰值关系：正弦交变电流 E_m = NBSω，有效值 E = E_m / √2。计算功率和电表读数均用有效值！',
     ],
-    relatedProblemIds: [],
+    relatedProblemIds: ['prob-2026-hubei-08'],
   },
   {
     id: 'model-harmonic-wave',
@@ -297,7 +297,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '机械波传播存在空间周期性（Δx = nλ + x0）与时间周期性（Δt = nT + t0），求解波速需注意多解性。',
     ],
-    relatedProblemIds: [],
+    relatedProblemIds: ['prob-2026-hubei-13'],
   },
   {
     id: 'model-optics-refraction',

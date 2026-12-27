@@ -39,7 +39,7 @@ export const vibrationKnowledge: KnowledgeNode[] = [
     module: 'vibration',
     importance: 'gaokao',
     animationIds: ['anim-mechanical-wave'],
-    problemIds: [],
+    problemIds: ['prob-2026-hubei-13'],
     prerequisites: ['vibration-1-1'],
   },
   {

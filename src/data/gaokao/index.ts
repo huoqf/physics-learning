@@ -5,6 +5,12 @@
 
 import type { GaokaoProblem } from '@/types/gaokao'
 import { hubei2026_15 } from './hubei-2026-15'
+import { hubei2026_14 } from './hubei-2026-14'
+import { hubei2026_13 } from './hubei-2026-13'
+import { hubei2026_10 } from './hubei-2026-10'
+import { hubei2026_09 } from './hubei-2026-09'
+import { hubei2026_08 } from './hubei-2026-08'
+import { hubei2026_07 } from './hubei-2026-07'
 import { hubei2025_15 } from './hubei-2025-15'
 import { hubei2025_14 } from './hubei-2025-14'
 import { hubei2024_15 } from './hubei-2024-15'
@@ -17,6 +23,12 @@ export { PDF_ARCHIVE_CATALOG } from './archiveCatalog'
 /** 默认首屏排序：湖北置顶 → 年份倒序 → 题号升序 */
 export const GAOKAO_PROBLEMS: readonly GaokaoProblem[] = [
   hubei2026_15,
+  hubei2026_14,
+  hubei2026_13,
+  hubei2026_10,
+  hubei2026_09,
+  hubei2026_08,
+  hubei2026_07,
   hubei2025_15,
   hubei2025_14,
   hubei2024_15,

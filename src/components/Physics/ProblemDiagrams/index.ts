@@ -1,6 +1,12 @@
 import React from 'react'
 import {
   Prob2026Hubei15Diagram,
+  Prob2026Hubei14Diagram,
+  Prob2026Hubei13Diagram,
+  Prob2026Hubei10Diagram,
+  Prob2026Hubei09Diagram,
+  Prob2026Hubei08Diagram,
+  Prob2026Hubei07Diagram,
   Prob2025Hubei15Diagram,
   Prob2025Hubei14Diagram,
   Prob2024Hubei15Diagram,
@@ -16,6 +22,12 @@ export type { ProblemDiagramProps }
  */
 export const problemDiagramRegistry: Record<string, React.FC<ProblemDiagramProps>> = {
   'prob-2026-hubei-15': Prob2026Hubei15Diagram,
+  'prob-2026-hubei-14': Prob2026Hubei14Diagram,
+  'prob-2026-hubei-13': Prob2026Hubei13Diagram,
+  'prob-2026-hubei-10': Prob2026Hubei10Diagram,
+  'prob-2026-hubei-09': Prob2026Hubei09Diagram,
+  'prob-2026-hubei-08': Prob2026Hubei08Diagram,
+  'prob-2026-hubei-07': Prob2026Hubei07Diagram,
   'prob-2025-hubei-15': Prob2025Hubei15Diagram,
   'prob-2025-hubei-14': Prob2025Hubei14Diagram,
   'prob-2024-hubei-15': Prob2024Hubei15Diagram,

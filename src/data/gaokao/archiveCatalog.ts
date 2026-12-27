@@ -1,50 +1,58 @@
 /**
  * @file src/data/gaokao/archiveCatalog.ts
- * @description 本地 高考真题/ 目录 10 份物理真题 PDF 卷库档案（湖北卷最高优先级置顶）。
+ * @description 本地 高考真题/ 目录 10 套物理真题卷库档案（优先采用 .docx，湖北卷最高优先级置顶）。
  */
 
 import type { PdfArchiveItem } from '@/types/gaokao'
 
 export const PDF_ARCHIVE_CATALOG: readonly PdfArchiveItem[] = [
   {
-    filename: '2026/2026_物理_湖北_解析版.pdf',
+    filename: '2026/2026年高考湖北卷物理高考真题（网络 收集版）（原卷版）.docx',
     year: 2026,
     province: '湖北',
     paper: '湖北卷',
     priority: 'primary',
     status: 'partial',
-    ingestedProblemIds: ['prob-2026-hubei-15'],
-    note: '湖北最高优先级：已录入压轴第 15 题（双斜面弹性碰撞，18 分），已修复 PDF 题号与 OCR 错字。',
+    ingestedProblemIds: [
+      'prob-2026-hubei-07',
+      'prob-2026-hubei-08',
+      'prob-2026-hubei-09',
+      'prob-2026-hubei-10',
+      'prob-2026-hubei-13',
+      'prob-2026-hubei-14',
+      'prob-2026-hubei-15',
+    ],
+    note: '湖北最高优先级：已归档原卷版与解析版 .docx 及 .pdf；已录 7/15 道核心题（全部计算大题第 13–15 题 + 高难选择第 7–10 题，保留第 15 题精确三次不等式），第 1–6、11–12 题待补录。',
   },
   {
-    filename: '2025/2025_物理_湖北_试题+答案.pdf',
+    filename: '2025/2025年高考湖北卷物理真题（解析版）.docx',
     year: 2025,
     province: '湖北',
     paper: '湖北卷',
     priority: 'primary',
     status: 'partial',
     ingestedProblemIds: ['prob-2025-hubei-14', 'prob-2025-hubei-15'],
-    note: '湖北最高优先级：已录入第 14 题（双磁场粒子偏转）与压轴第 15 题（长木板 3n 滑块连续碰撞）。',
+    note: '湖北最高优先级：.docx 与旧 .pdf 归档（.docx 已修复早期 PDF 第 14、15 题失真）；已录第 14、15 题。',
   },
   {
-    filename: '2024/2024_物理_湖北_解析版.pdf',
+    filename: '湖北自主命题·物理/2024年高考物理试卷（湖北）（解析卷）.docx',
     year: 2024,
     province: '湖北',
     paper: '湖北卷',
     priority: 'primary',
     status: 'partial',
     ingestedProblemIds: ['prob-2024-hubei-01', 'prob-2024-hubei-15'],
-    note: '湖北最高优先级：已录入第 1 题（《梦溪笔谈》涡流）与压轴第 15 题（圆弧导轨金属棒+圆环）。',
+    note: '湖北最高优先级：.docx 与 .pdf 归档；已录第 1 题（《梦溪笔谈》涡流）与压轴第 15 题（圆弧导轨金属棒+圆环）。',
   },
   {
-    filename: '2023/2023_物理_湖北_试题+答案.pdf',
+    filename: '2023/2023年高考湖北卷物理真题（解析版）.docx',
     year: 2023,
     province: '湖北',
     paper: '湖北卷',
     priority: 'primary',
     status: 'pending',
     ingestedProblemIds: [],
-    note: '湖北卷待录入（第 14 题竖直圆弧轨道、第 15 题双带电粒子磁场弹性碰撞均为高质量压轴题）。',
+    note: '湖北最高优先级：.docx 与 .pdf 归档；待录入第 14 题（半圆挡板竖直圆弧）与第 15 题（双带电粒子磁场弹性碰撞）。',
   },
   {
     filename: '2026/2026_物理_广东_解析版.pdf',
