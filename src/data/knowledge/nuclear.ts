@@ -41,7 +41,7 @@ export const nuclearKnowledge: KnowledgeNode[] = [
     module: 'nuclear',
     importance: 'gaokao',
     animationIds: ['anim-nuclear-reaction'],
-    problemIds: [],
+    problemIds: ['prob-2026-hubei-01'],
     gaokaoFrequency: '5年8考 / 质能方程与结合能',
     prerequisites: ['nuclear-1-2'],
   },

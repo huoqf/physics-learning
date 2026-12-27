@@ -19,7 +19,7 @@ export const modernPhysicsKnowledge: KnowledgeNode[] = [
     module: 'modern-physics',
     importance: 'gaokao',
     animationIds: ['anim-photoelectric'],
-    problemIds: [],
+    problemIds: ['prob-2026-hubei-02'],
     gaokaoFrequency: '5年10考 / I-U 与 Ekm-ν 双图像判读',
     prerequisites: ['modern-1-1'],
   },

@@ -9,7 +9,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-mechanics-experiment-base'],
-    problemIds: [],
+    problemIds: ['prob-2026-hubei-12'],
     prerequisites: [],
   },
   {
@@ -19,7 +19,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-experiment-newton-second'],
-    problemIds: [],
+    problemIds: ['prob-2026-hubei-12'],
     prerequisites: ['experiment-1-1'],
   },
   {
@@ -71,7 +71,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-experiment-resistivity'],
-    problemIds: [],
+    problemIds: ['prob-2026-hubei-11'],
     prerequisites: ['experiment-1-2'],
   },
   {

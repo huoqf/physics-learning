@@ -19,7 +19,7 @@ description: 高考物理真题专题总控规范：真题库架构、三维度�
 |---|---|---|
 | 类型定义 | `src/types/gaokao.ts` | `GaokaoProblem`、`PROVINCE_PRIORITY`（湖北=0 最高优先）、`PdfArchiveItem` |
 | 纯函数层 | `src/utils/gaokao/` | `gaokaoValidator.ts`（新课标红线校验）、`socraticCoachEngine.ts`（教练 Prompt/净化）、`gaokaoIndex.ts`（三维度分类索引） |
-| 真题数据 | `src/data/gaokao/` | 一题一文件（如 `hubei-2026-15.ts`）+ `archiveCatalog.ts`（10 份本地 PDF 卷库进度）+ `index.ts` |
+| 真题数据 | `src/data/gaokao/` | 一题一文件（如 `hubei-2026-15.ts`）+ `archiveCatalog.ts`（26 套本地真题卷库进度，含 18 套 2021–2026 鄂/粤/湘新高考自主命题卷与 8 套 2008–2015 广东旧课标参考卷）+ `index.ts` |
 | UI 专题 | `src/features/gaokao/` | `ProblemSidebar`、`DeconstructionView`、`SocraticCoachView`、`coachService`、`useGaokaoState` |
 | 页面路由 | `src/pages/GaokaoPage.tsx` | `/gaokao`（`/practice` 与 `/analysis/:id` 自动重定向至 `/gaokao`） |
 | Electron 代理 | `electron/main.ts` / `preload.ts` | `llm:test-connection`、`llm:chat` IPC 代理（免 CORS） |

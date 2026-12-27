@@ -196,7 +196,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '变轨问题：近地点喷火加速切入椭圆轨道（v > v_圆）；远地点喷火加速切入大圆轨道。',
     ],
-    relatedProblemIds: [],
+    relatedProblemIds: ['prob-2026-hubei-06'],
   },
   {
     id: 'model-momentum-collision',
@@ -236,7 +236,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '粒子进入电场的时刻不同，运动轨迹与离开电场时的速度方向截然不同，需分类讨论。',
     ],
-    relatedProblemIds: [],
+    relatedProblemIds: ['prob-2026-hubei-04'],
   },
   {
     id: 'model-cyclotron-magnetic',
@@ -335,7 +335,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '注意正负号规定：外界对系统做功 W>0，系统吸热 Q>0，内能增加 ΔU>0。活塞封闭气体压强需通过受力平衡求解。',
     ],
-    relatedProblemIds: [],
+    relatedProblemIds: ['prob-2026-hubei-03'],
   },
   {
     id: 'model-photoelectric',
@@ -357,7 +357,7 @@ export const masterModels: MasterModel[] = [
       '光子能量 hν 决定能否发生光电效应；入射光强决定饱和光电流 Im 大小。',
       'Ekm-ν 图像斜率为普朗克常数 h，所有金属图像彼此平行；横轴截距为截止频率 ν₀，纵轴截距负值为逸出功 -W₀。',
     ],
-    relatedProblemIds: [],
+    relatedProblemIds: ['prob-2026-hubei-02'],
   },
   {
     id: 'model-bohr-transition',
