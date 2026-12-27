@@ -17,7 +17,7 @@ export const hubei2026_09: GaokaoProblem = {
   masterModelId: 'model-circular-critical',
   difficulty: 4,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/2026/2026年高考湖北卷物理高考真题（网络 收集版）（原卷版）.docx',
+  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（解析卷）.docx',
   sourcePages: 'P4',
   diagramId: 'prob-2026-hubei-09',
   stem:

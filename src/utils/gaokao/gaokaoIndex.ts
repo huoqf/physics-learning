@@ -28,6 +28,9 @@ export const PROVINCE_CATALOG: readonly ProvinceCatalogItem[] = [
   { id: '湖北', label: '湖北卷（最高优先）', isPriority: true },
   { id: '广东', label: '广东卷' },
   { id: '湖南', label: '湖南卷' },
+  { id: '山东', label: '山东卷' },
+  { id: '江苏', label: '江苏卷' },
+  { id: '浙江', label: '浙江卷' },
   { id: '全国', label: '全国卷' },
 ]
 

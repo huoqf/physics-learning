@@ -6,14 +6,24 @@
 export type Subject = 'physics'
 
 /** 真题省份（湖北为最高优先级） */
-export type GaokaoProvince = '湖北' | '广东' | '湖南' | '全国'
+export type GaokaoProvince =
+  | '湖北'
+  | '广东'
+  | '湖南'
+  | '山东'
+  | '江苏'
+  | '浙江'
+  | '全国'
 
 /** 省份展示与排序优先级（数字越小越靠前） */
 export const PROVINCE_PRIORITY: Readonly<Record<GaokaoProvince, number>> = {
   湖北: 0,
   广东: 1,
   湖南: 2,
-  全国: 3,
+  山东: 3,
+  江苏: 4,
+  浙江: 5,
+  全国: 6,
 }
 
 /** 高中物理 8 大专题分类 */

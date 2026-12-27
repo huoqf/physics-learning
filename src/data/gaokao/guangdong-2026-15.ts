@@ -17,7 +17,7 @@ export const guangdong2026_15: GaokaoProblem = {
   masterModelId: 'model-circular-critical',
   difficulty: 5,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/2026/2026_物理_广东_解析版.pdf',
+  sourcePdf: '高考真题/广东/2026年高考物理试卷（广东）（解析版）.pdf',
   sourcePages: 'P10–P12',
   diagramId: 'prob-2026-guangdong-15',
   stem:

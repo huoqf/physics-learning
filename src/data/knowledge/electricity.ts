@@ -188,7 +188,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-charge-in-bfield'],
-    problemIds: ['prob-2025-hubei-14', 'prob-2026-hubei-14'],
+    problemIds: ['prob-2025-hubei-14', 'prob-2026-hubei-14', 'prob-2023-hubei-15'],
     prerequisites: ['electricity-3-2'],
   },
   {

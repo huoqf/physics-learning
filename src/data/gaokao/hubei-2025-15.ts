@@ -17,7 +17,7 @@ export const hubei2025_15: GaokaoProblem = {
   masterModelId: 'model-block-board',
   difficulty: 5,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/2025/2025年高考湖北卷物理真题（解析版）.docx',
+  sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（解析卷）.docx',
   sourcePages: 'P18–P21',
   diagramId: 'prob-2025-hubei-15',
   stem:

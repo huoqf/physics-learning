@@ -17,7 +17,7 @@ export const hubei2026_03: GaokaoProblem = {
   masterModelId: 'model-gas-thermodynamics',
   difficulty: 2,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/2026/2026年高考湖北卷物理高考真题（网络 收集版）（原卷版）.docx',
+  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（解析卷）.docx',
   sourcePages: 'P1',
   stem:
     '容器中封闭一定质量的理想气体，缓慢改变气体状态，使其体积变为初态的一半，压强变为初态的 $3$ 倍。与气体的初态相比，末态（　　）\n\n' +

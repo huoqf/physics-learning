@@ -17,7 +17,7 @@ export const hubei2026_02: GaokaoProblem = {
   masterModelId: 'model-photoelectric',
   difficulty: 2,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/2026/2026年高考湖北卷物理高考真题（网络 收集版）（原卷版）.docx',
+  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（解析卷）.docx',
   sourcePages: 'P1',
   stem:
     '光伏产业已发展成为我国新能源三大名片之一。太阳能电池发电时，材料原子中的电子被光子激发（这也是一种光电效应），激发后的电子向电池负极移动，形成一个持续的电动势。关于太阳能电池，下列说法正确的是（　　）\n\n' +

@@ -935,3 +935,295 @@ export const Prob2026Hubei12Diagram: React.FC<ProblemDiagramProps> = () => {
     </DiagramFrame>
   )
 }
+
+/** 2025 湖北第 13 题：等腰三棱镜与平面镜组合光路 */
+export const Prob2025Hubei13Diagram: React.FC<ProblemDiagramProps> = () => (
+  <DiagramFrame width={520} height={220} title="2025 湖北第 13 题题干示意图">
+    {/* 水平平面镜基线及斜线阴影 */}
+    <line x1={60} y1={180} x2={460} y2={180} stroke={STROKE_MAIN} strokeWidth={2.5} />
+    {Array.from({ length: 24 }, (_, idx) => {
+      const x = 70 + idx * 16
+      return (
+        <line
+          key={`mh-${idx}`}
+          x1={x}
+          y1={180}
+          x2={x - 8}
+          y2={192}
+          stroke={STROKE_SUB}
+          strokeWidth={1.2}
+        />
+      )
+    })}
+
+    {/* 等腰三棱镜 ABC：A(210,180), C(410,180), B(237,81)，∠C=30°, AC=BC */}
+    <polygon
+      points="210,180 410,180 237,81"
+      fill={colors.neutral[50]}
+      fillOpacity={0.7}
+      stroke={STROKE_MAIN}
+      strokeWidth={2.2}
+      strokeLinejoin="round"
+    />
+    <text x={198} y={198} fill={TEXT_DARK} fontSize={13} fontWeight={600}>A</text>
+    <text x={233} y={72} fill={TEXT_DARK} fontSize={13} fontWeight={600}>B</text>
+    <text x={414} y={198} fill={TEXT_DARK} fontSize={13} fontWeight={600}>C</text>
+    {/* ∠C = 30° */}
+    <path d="M 366 180 A 44 44 0 0 1 372 158" fill="none" stroke={STROKE_SUB} strokeWidth={1.2} />
+    <text x={346} y={171} fill={TEXT_MUTED} fontSize={12}>30°</text>
+
+    {/* 入射点 O 与法线 */}
+    <circle cx={165} cy={180} r={2.8} fill={STROKE_MAIN} />
+    <text x={156} y={198} fill={TEXT_DARK} fontSize={13} fontWeight={600}>O</text>
+    <line x1={165} y1={180} x2={165} y2={76} stroke={STROKE_DASH} strokeWidth={1.3} strokeDasharray="5 4" />
+
+    {/* 入射光线及方向箭头 */}
+    <line x1={82} y1={97} x2={165} y2={180} stroke={COLOR_VEL} strokeWidth={2.2} />
+    <polygon points="130,145 120,141 126,135" fill={COLOR_VEL} />
+    {/* 入射角 α */}
+    <path d="M 165 138 A 42 42 0 0 0 135 150" fill="none" stroke={STROKE_SUB} strokeWidth={1.2} />
+    <text x={144} y={131} fill={TEXT_DARK} fontSize={13}>α</text>
+  </DiagramFrame>
+)
+
+/** 2024 湖北第 13 题：竖直汽缸等压膨胀 */
+export const Prob2024Hubei13Diagram: React.FC<ProblemDiagramProps> = () => (
+  <DiagramFrame width={520} height={240} title="2024 湖北第 13 题题干示意图">
+    {/* 底部支承面 */}
+    <line x1={150} y1={210} x2={370} y2={210} stroke={STROKE_MAIN} strokeWidth={2.5} />
+    {Array.from({ length: 13 }, (_, idx) => {
+      const x = 160 + idx * 16
+      return (
+        <line
+          key={`bh-${idx}`}
+          x1={x}
+          y1={210}
+          x2={x - 7}
+          y2={221}
+          stroke={STROKE_SUB}
+          strokeWidth={1.2}
+        />
+      )
+    })}
+
+    {/* 汽缸 U 形外壁（开口向上） */}
+    <polyline
+      points="195,46 195,210 325,210 325,46"
+      fill="none"
+      stroke={STROKE_MAIN}
+      strokeWidth={3.2}
+      strokeLinejoin="round"
+    />
+
+    {/* 封闭气体填充区 */}
+    <rect x={198} y={118} width={124} height={89} fill={FILL_BLOCK} fillOpacity={0.35} />
+
+    {/* 初始活塞 */}
+    <rect x={197} y={102} width={126} height={16} fill={FILL_PLATE} stroke={STROKE_MAIN} strokeWidth={2} />
+    <text x={253} y={114} fill={TEXT_DARK} fontSize={12} fontWeight={600}>m</text>
+
+    {/* 末态上升 1/5 h 虚线位置 */}
+    <line x1={198} y1={84} x2={322} y2={84} stroke={STROKE_DASH} strokeWidth={1.5} strokeDasharray="5 4" />
+
+    {/* 外界大气压 p0 箭头 */}
+    <line x1={260} y1={42} x2={260} y2={76} stroke={STROKE_SUB} strokeWidth={1.5} />
+    <polygon points="260,80 256,71 264,71" fill={STROKE_SUB} />
+    <text x={270} y={56} fill={TEXT_DARK} fontSize={13}>p₀</text>
+
+    {/* 气柱高度 h 与上升量 h/5 标注 */}
+    <line x1={346} y1={118} x2={346} y2={208} stroke={STROKE_SUB} strokeWidth={1.2} />
+    <polygon points="346,118 342,126 350,126" fill={STROKE_SUB} />
+    <polygon points="346,208 342,200 350,200" fill={STROKE_SUB} />
+    <text x={356} y={168} fill={TEXT_DARK} fontSize={13}>h</text>
+
+    <line x1={346} y1={84} x2={346} y2={102} stroke={STROKE_SUB} strokeWidth={1.2} />
+    <line x1={327} y1={84} x2={352} y2={84} stroke={STROKE_DASH} strokeWidth={1} strokeDasharray="3 3" />
+    <line x1={327} y1={102} x2={352} y2={102} stroke={STROKE_DASH} strokeWidth={1} strokeDasharray="3 3" />
+    <text x={356} y={97} fill={TEXT_MUTED} fontSize={12}>h/5</text>
+
+    <text x={246} y={170} fill={TEXT_MUTED} fontSize={12}>理想气体</text>
+  </DiagramFrame>
+)
+
+/** 2024 湖北第 14 题：水平传送带 + 悬点 O 轻绳摆球 + 等高钉子 P */
+export const Prob2024Hubei14Diagram: React.FC<ProblemDiagramProps> = () => (
+  <DiagramFrame width={540} height={220} title="2024 湖北第 14 题题干示意图">
+    {/* 传送带两侧轮子 */}
+    <circle cx={90} cy={176} r={18} fill={colors.neutral[100]} stroke={STROKE_MAIN} strokeWidth={2.2} />
+    <circle cx={90} cy={176} r={3} fill={STROKE_MAIN} />
+    <circle cx={340} cy={176} r={18} fill={colors.neutral[100]} stroke={STROKE_MAIN} strokeWidth={2.2} />
+    <circle cx={340} cy={176} r={3} fill={STROKE_MAIN} />
+    {/* 传送带上下带面 */}
+    <line x1={90} y1={158} x2={340} y2={158} stroke={STROKE_MAIN} strokeWidth={2.5} />
+    <line x1={90} y1={194} x2={340} y2={194} stroke={STROKE_MAIN} strokeWidth={2.5} />
+    {/* 传送带顺时针箭头 */}
+    <line x1={182} y1={174} x2={244} y2={174} stroke={COLOR_VEL} strokeWidth={2} />
+    <polygon points="248,174 239,170 239,178" fill={COLOR_VEL} />
+    <text x={188} y={168} fill={TEXT_DARK} fontSize={12}>5 m/s</text>
+
+    {/* 左端小物块 */}
+    <rect x={80} y={136} width={22} height={22} rx={3} fill={FILL_BLOCK_ALT} stroke={colors.accent[700]} strokeWidth={2} />
+
+    {/* 悬点 O 支架与水平等高参考线 */}
+    <line x1={322} y1={34} x2={360} y2={34} stroke={STROKE_MAIN} strokeWidth={2.8} />
+    <line x1={330} y1={34} x2={324} y2={24} stroke={STROKE_SUB} strokeWidth={1.2} />
+    <line x1={342} y1={34} x2={336} y2={24} stroke={STROKE_SUB} strokeWidth={1.2} />
+    <line x1={354} y1={34} x2={348} y2={24} stroke={STROKE_SUB} strokeWidth={1.2} />
+    <circle cx={340} cy={36} r={3} fill={STROKE_MAIN} />
+    <text x={324} y={50} fill={TEXT_DARK} fontSize={13} fontWeight={600}>O</text>
+
+    {/* 等高虚线与钉子 P */}
+    <line x1={343} y1={36} x2={420} y2={36} stroke={STROKE_DASH} strokeWidth={1.2} strokeDasharray="4 4" />
+    <circle cx={420} cy={36} r={4.5} fill={STROKE_MAIN} />
+    <text x={428} y={40} fill={TEXT_DARK} fontSize={13} fontWeight={600}>P</text>
+
+    {/* 轻绳与小球 */}
+    <line x1={340} y1={38} x2={340} y2={136} stroke={STROKE_MAIN} strokeWidth={1.8} />
+    <circle cx={340} cy={147} r={11} fill={FILL_BLOCK} stroke={colors.primary[600]} strokeWidth={2} />
+    <text x={356} y={150} fill={TEXT_DARK} fontSize={12}>0.2 kg</text>
+    <text x={346} y={96} fill={TEXT_MUTED} fontSize={12}>0.3 m</text>
+
+    {/* 传送带长度标注 */}
+    <line x1={90} y1={206} x2={340} y2={206} stroke={STROKE_SUB} strokeWidth={1.2} />
+    <text x={198} y={218} fill={TEXT_MUTED} fontSize={12}>3.6 m</text>
+  </DiagramFrame>
+)
+
+/** 2023 湖北第 13 题：底部连通双汽缸（S 与 2S）与左侧轻质弹簧 */
+export const Prob2023Hubei13Diagram: React.FC<ProblemDiagramProps> = () => (
+  <DiagramFrame width={520} height={240} title="2023 湖北第 13 题题干示意图">
+    {/* 水平桌面基线 */}
+    <line x1={90} y1={205} x2={430} y2={205} stroke={STROKE_MAIN} strokeWidth={2.5} />
+    {Array.from({ length: 21 }, (_, idx) => {
+      const x = 100 + idx * 16
+      return (
+        <line
+          key={`th-${idx}`}
+          x1={x}
+          y1={205}
+          x2={x - 7}
+          y2={216}
+          stroke={STROKE_SUB}
+          strokeWidth={1.2}
+        />
+      )
+    })}
+
+    {/* 左侧汽缸（宽 60, 表示 S）与右侧汽缸（宽 120, 表示 2S）及底部连通管 */}
+    <rect x={140} y={120} width={56} height={82} fill={FILL_BLOCK} fillOpacity={0.3} />
+    <rect x={260} y={120} width={116} height={82} fill={FILL_BLOCK} fillOpacity={0.3} />
+    <rect x={196} y={192} width={64} height={10} fill={FILL_BLOCK} fillOpacity={0.3} />
+
+    <polyline points="138,52 138,205 378,205 378,52" fill="none" stroke={STROKE_MAIN} strokeWidth={3} strokeLinejoin="round" />
+    <polyline points="198,52 198,192 258,192 258,52" fill="none" stroke={STROKE_MAIN} strokeWidth={3} strokeLinejoin="round" />
+
+    {/* 左侧活塞与弹簧 */}
+    <rect x={139} y={108} width={58} height={12} fill={FILL_PLATE} stroke={STROKE_MAIN} strokeWidth={2} />
+    <polyline
+      points="168,120 168,128 158,134 178,144 158,154 178,164 158,174 178,184 168,190 168,202"
+      fill="none"
+      stroke={STROKE_MAIN}
+      strokeWidth={1.8}
+      strokeLinejoin="round"
+    />
+    <text x={162} y={96} fill={TEXT_DARK} fontSize={13} fontWeight={600}>S</text>
+
+    {/* 右侧活塞 */}
+    <rect x={259} y={108} width={118} height={12} fill={FILL_PLATE} stroke={STROKE_MAIN} strokeWidth={2} />
+    <text x={310} y={96} fill={TEXT_DARK} fontSize={13} fontWeight={600}>2S</text>
+
+    {/* 气柱高度 H 标注 */}
+    <line x1={398} y1={120} x2={398} y2={203} stroke={STROKE_SUB} strokeWidth={1.2} />
+    <polygon points="398,120 394,128 402,128" fill={STROKE_SUB} />
+    <polygon points="398,203 394,195 402,195" fill={STROKE_SUB} />
+    <text x={406} y={166} fill={TEXT_DARK} fontSize={13}>H</text>
+  </DiagramFrame>
+)
+
+/** 2023 湖北第 14 题：水平半圆竖直挡板 + 竖直圆弧轨道 CDE */
+export const Prob2023Hubei14Diagram: React.FC<ProblemDiagramProps> = () => (
+  <DiagramFrame width={540} height={240} title="2023 湖北第 14 题题干示意图">
+    {/* 左侧：水平桌面透视示意图与半圆挡板 A-B */}
+    <polygon
+      points="48,146 218,146 266,68 96,68"
+      fill={colors.neutral[100]}
+      stroke={STROKE_MAIN}
+      strokeWidth={2}
+    />
+    {/* 桌面沿 */}
+    <polyline points="48,146 48,186 218,186 218,146" fill="none" stroke={STROKE_SUB} strokeWidth={1.8} />
+    {/* 半圆形竖直挡板内侧（A、B 落在桌面右缘，挡板向左凸入桌面内，B 切线水平向右） */}
+    <path
+      d="M 258 81 C 145 78, 118 140, 222 140"
+      fill="none"
+      stroke={STROKE_MAIN}
+      strokeWidth={4}
+      strokeLinecap="round"
+    />
+    <circle cx={258} cy={81} r={3.5} fill={colors.accent[600]} />
+    <circle cx={222} cy={140} r={3.5} fill={STROKE_MAIN} />
+    <text x={265} y={84} fill={TEXT_DARK} fontSize={13} fontWeight={600}>A</text>
+    <text x={228} y={156} fill={TEXT_DARK} fontSize={13} fontWeight={600}>B</text>
+    <line x1={240} y1={110} x2={162} y2={109} stroke={STROKE_SUB} strokeWidth={1.2} />
+    <text x={190} y={103} fill={TEXT_MUTED} fontSize={12}>2R</text>
+
+    {/* 右侧：竖直平面光滑圆弧轨道 CDE（圆心 (390, 146), 半径 R=58） */}
+    {/* 从 C（左下60°处: x=390-58*sin60=340, y=146+58*cos60=175）逆时针经底部、右侧至 D(390,88) 再到 E(346,108) */}
+    <path
+      d="M 340 175 A 58 58 0 1 0 346 108"
+      fill="none"
+      stroke={STROKE_MAIN}
+      strokeWidth={3.2}
+      strokeLinecap="round"
+    />
+    <circle cx={390} cy={146} r={2.5} fill={STROKE_MAIN} />
+    <line x1={390} y1={146} x2={390} y2={88} stroke={STROKE_DASH} strokeWidth={1.2} strokeDasharray="4 3" />
+    <line x1={390} y1={146} x2={390} y2={204} stroke={STROKE_DASH} strokeWidth={1.2} strokeDasharray="4 3" />
+    <line x1={390} y1={146} x2={340} y2={175} stroke={STROKE_SUB} strokeWidth={1.3} />
+
+    {/* 60° 夹角标注 */}
+    <path d="M 390 172 A 26 26 0 0 1 368 159" fill="none" stroke={STROKE_SUB} strokeWidth={1.2} />
+    <text x={364} y={182} fill={TEXT_MUTED} fontSize={11}>60°</text>
+
+    <text x={396} y={118} fill={TEXT_MUTED} fontSize={12}>R</text>
+    <text x={324} y={184} fill={TEXT_DARK} fontSize={13} fontWeight={600}>C</text>
+    <text x={386} y={78} fill={TEXT_DARK} fontSize={13} fontWeight={600}>D</text>
+    <text x={332} y={106} fill={TEXT_DARK} fontSize={13} fontWeight={600}>E</text>
+  </DiagramFrame>
+)
+
+/** 2023 湖北第 15 题：匀强磁场 xOy 平面内粒子甲从 P(2a,0) 沿 +y 射入 */
+export const Prob2023Hubei15Diagram: React.FC<ProblemDiagramProps> = () => (
+  <DiagramFrame width={520} height={240} title="2023 湖北第 15 题题干示意图">
+    {/* 垂直纸面向里的匀强磁场 × 阵列 */}
+    {[70, 140, 210, 280, 350, 420].map((cx) =>
+      [42, 92, 142, 192].map((cy) => (
+        <g key={`x-${cx}-${cy}`} stroke={COLOR_FIELD} strokeWidth={1.4} opacity={0.55}>
+          <line x1={cx - 6} y1={cy - 6} x2={cx + 6} y2={cy + 6} />
+          <line x1={cx + 6} y1={cy - 6} x2={cx - 6} y2={cy + 6} />
+        </g>
+      )),
+    )}
+    <text x={438} y={48} fill={COLOR_FIELD} fontSize={15} fontWeight={600}>B</text>
+
+    {/* 坐标轴 x, y */}
+    <line x1={60} y1={132} x2={460} y2={132} stroke={STROKE_MAIN} strokeWidth={2} />
+    <polygon points="464,132 454,127 454,137" fill={STROKE_MAIN} />
+    <text x={468} y={136} fill={TEXT_DARK} fontSize={14} fontWeight={600}>x</text>
+
+    <line x1={220} y1={220} x2={220} y2={24} stroke={STROKE_MAIN} strokeWidth={2} />
+    <polygon points="220,20 215,30 225,30" fill={STROKE_MAIN} />
+    <text x={228} y={28} fill={TEXT_DARK} fontSize={14} fontWeight={600}>y</text>
+
+    {/* 原点 O */}
+    <circle cx={220} cy={132} r={3} fill={STROKE_MAIN} />
+    <text x={202} y={150} fill={TEXT_DARK} fontSize={14} fontWeight={600}>O</text>
+
+    {/* 点 P(2a,0) 及沿 +y 方向的初速度箭头 */}
+    <circle cx={340} cy={132} r={4.5} fill={colors.primary[600]} />
+    <text x={324} y={152} fill={TEXT_DARK} fontSize={13} fontWeight={600}>P(2a,0)</text>
+    <line x1={340} y1={128} x2={340} y2={76} stroke={COLOR_VEL} strokeWidth={2.4} />
+    <polygon points="340,70 335,81 345,81" fill={COLOR_VEL} />
+    <text x={350} y={84} fill={TEXT_DARK} fontSize={12}>甲 (+q, m)</text>
+  </DiagramFrame>
+)
