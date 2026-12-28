@@ -82,9 +82,13 @@ export const PDF_ARCHIVE_CATALOG: readonly PdfArchiveItem[] = [
     province: '湖北',
     paper: '湖北卷',
     priority: 'primary',
-    status: 'pending',
-    ingestedProblemIds: [],
-    note: '湖北最高优先级：已归档解析卷 .docx；待按压轴大题与高频模型优先级录入。',
+    status: 'partial',
+    ingestedProblemIds: [
+      'prob-2022-hubei-14',
+      'prob-2022-hubei-15',
+      'prob-2022-hubei-16',
+    ],
+    note: '湖北最高优先级：已录全部 3 道计算大题（第 14 题海豚平抛+折射、第 15 题斜向恒力线框进磁场、第 16 题双滑轮打桩机总动能极大值）。',
   },
   {
     filename: '湖北/2021年高考物理试卷（湖北）（解析卷）.doc',
@@ -92,9 +96,13 @@ export const PDF_ARCHIVE_CATALOG: readonly PdfArchiveItem[] = [
     province: '湖北',
     paper: '湖北卷',
     priority: 'primary',
-    status: 'pending',
-    ingestedProblemIds: [],
-    note: '湖北最高优先级：已归档解析卷 .doc（Word 97–2003 二进制旧格式，需支持页面渲染的工具读取或转换后核验）；待录入。',
+    status: 'partial',
+    ingestedProblemIds: [
+      'prob-2021-hubei-14',
+      'prob-2021-hubei-15',
+      'prob-2021-hubei-16',
+    ],
+    note: '湖北最高优先级：已录全部 3 道计算大题（第 14 题导热气缸三种姿态、第 15 题等质量正碰半圆轨道、第 16 题竖直导轨单杆串联非线性稳压元件 Z）。',
   },
 
   // ── 广东新高考卷（2021–2026，6 套） ──

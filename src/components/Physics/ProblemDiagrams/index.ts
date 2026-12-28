@@ -20,6 +20,12 @@ import {
   Prob2023Hubei15Diagram,
   Prob2023Hubei14Diagram,
   Prob2023Hubei13Diagram,
+  Prob2022Hubei16Diagram,
+  Prob2022Hubei15Diagram,
+  Prob2022Hubei14Diagram,
+  Prob2021Hubei16Diagram,
+  Prob2021Hubei15Diagram,
+  Prob2021Hubei14Diagram,
   Prob2026Guangdong15Diagram,
   type ProblemDiagramProps,
 } from './GaokaoProblemDiagrams'
@@ -51,6 +57,12 @@ export const problemDiagramRegistry: Record<string, React.FC<ProblemDiagramProps
   'prob-2023-hubei-15': Prob2023Hubei15Diagram,
   'prob-2023-hubei-14': Prob2023Hubei14Diagram,
   'prob-2023-hubei-13': Prob2023Hubei13Diagram,
+  'prob-2022-hubei-16': Prob2022Hubei16Diagram,
+  'prob-2022-hubei-15': Prob2022Hubei15Diagram,
+  'prob-2022-hubei-14': Prob2022Hubei14Diagram,
+  'prob-2021-hubei-16': Prob2021Hubei16Diagram,
+  'prob-2021-hubei-15': Prob2021Hubei15Diagram,
+  'prob-2021-hubei-14': Prob2021Hubei14Diagram,
   'prob-2026-guangdong-15': Prob2026Guangdong15Diagram,
 }
 

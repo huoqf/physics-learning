@@ -138,7 +138,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'core',
     animationIds: ['anim-equilibrium'],
-    problemIds: ['prob-2026-hubei-05', 'prob-2023-hubei-13'],
+    problemIds: ['prob-2026-hubei-05', 'prob-2023-hubei-13', 'prob-2022-hubei-16'],
     prerequisites: ['mechanics-3-4'],
   },
   {
@@ -148,7 +148,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'gaokao',
     animationIds: ['anim-orthogonal-decomposition'],
-    problemIds: [],
+    problemIds: ['prob-2022-hubei-15'],
     prerequisites: ['mechanics-3-5'],
   },
   {
@@ -168,7 +168,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'gaokao',
     animationIds: ['anim-newton-second'],
-    problemIds: ['prob-2026-hubei-12'],
+    problemIds: ['prob-2026-hubei-12', 'prob-2022-hubei-15', 'prob-2021-hubei-16'],
     prerequisites: ['mechanics-4-1'],
   },
   {
@@ -269,7 +269,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'gaokao',
     animationIds: ['anim-projectile'],
-    problemIds: ['prob-2023-hubei-14'],
+    problemIds: ['prob-2023-hubei-14', 'prob-2022-hubei-14', 'prob-2021-hubei-15'],
     prerequisites: ['mechanics-5-1'],
   },
   {
@@ -309,7 +309,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'hard',
     animationIds: ['anim-vertical-circular'],
-    problemIds: ['prob-2026-guangdong-15', 'prob-2026-hubei-09', 'prob-2024-hubei-14', 'prob-2023-hubei-14'],
+    problemIds: ['prob-2026-guangdong-15', 'prob-2026-hubei-09', 'prob-2024-hubei-14', 'prob-2023-hubei-14', 'prob-2021-hubei-15'],
     prerequisites: ['mechanics-5-4', 'mechanics-5-5'],
   },
   {
@@ -409,7 +409,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'core',
     animationIds: ['anim-power'],
-    problemIds: [],
+    problemIds: ['prob-2021-hubei-15'],
     prerequisites: ['mechanics-7-1'],
   },
   {
@@ -439,7 +439,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'gaokao',
     animationIds: ['anim-energy-conservation'],
-    problemIds: ['prob-2026-hubei-15', 'prob-2024-hubei-15', 'prob-2026-guangdong-15', 'prob-2024-hubei-14'],
+    problemIds: ['prob-2026-hubei-15', 'prob-2024-hubei-15', 'prob-2026-guangdong-15', 'prob-2024-hubei-14', 'prob-2022-hubei-16', 'prob-2021-hubei-15'],
     prerequisites: ['mechanics-7-4'],
   },
   {
@@ -470,7 +470,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'hard',
     animationIds: ['anim-light-rod-rope'],
-    problemIds: [],
+    problemIds: ['prob-2022-hubei-16'],
     prerequisites: [],
     parentId: 'mechanics-7-6',
   },
@@ -511,7 +511,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'gaokao',
     animationIds: ['anim-momentum-conservation'],
-    problemIds: ['prob-2023-hubei-15'],
+    problemIds: ['prob-2023-hubei-15', 'prob-2022-hubei-16'],
     prerequisites: ['mechanics-8-3'],
   },
   {
@@ -521,7 +521,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'hard',
     animationIds: ['anim-collision'],
-    problemIds: ['prob-2026-hubei-15', 'prob-2025-hubei-15', 'prob-2024-hubei-14', 'prob-2023-hubei-15'],
+    problemIds: ['prob-2026-hubei-15', 'prob-2025-hubei-15', 'prob-2024-hubei-14', 'prob-2023-hubei-15', 'prob-2021-hubei-15'],
     prerequisites: ['mechanics-8-4'],
   },
   {

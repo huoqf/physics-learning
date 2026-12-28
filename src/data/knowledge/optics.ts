@@ -18,7 +18,7 @@ export const opticsKnowledge: KnowledgeNode[] = [
     module: 'optics',
     importance: 'gaokao',
     animationIds: ['anim-refraction'],
-    problemIds: ['prob-2025-hubei-13'],
+    problemIds: ['prob-2025-hubei-13', 'prob-2022-hubei-14'],
     prerequisites: ['optics-1-1'],
   },
   {

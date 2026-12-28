@@ -29,6 +29,12 @@ import { hubei2024_01 } from './hubei-2024-01'
 import { hubei2023_15 } from './hubei-2023-15'
 import { hubei2023_14 } from './hubei-2023-14'
 import { hubei2023_13 } from './hubei-2023-13'
+import { hubei2022_16 } from './hubei-2022-16'
+import { hubei2022_15 } from './hubei-2022-15'
+import { hubei2022_14 } from './hubei-2022-14'
+import { hubei2021_16 } from './hubei-2021-16'
+import { hubei2021_15 } from './hubei-2021-15'
+import { hubei2021_14 } from './hubei-2021-14'
 import { guangdong2026_15 } from './guangdong-2026-15'
 import { sortWithHubeiFirst } from '@/utils/gaokao/gaokaoIndex'
 
@@ -61,6 +67,12 @@ export const GAOKAO_PROBLEMS: readonly GaokaoProblem[] = [
   hubei2023_15,
   hubei2023_14,
   hubei2023_13,
+  hubei2022_16,
+  hubei2022_15,
+  hubei2022_14,
+  hubei2021_16,
+  hubei2021_15,
+  hubei2021_14,
   guangdong2026_15,
 ].sort(sortWithHubeiFirst)
 
