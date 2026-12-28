@@ -63,5 +63,5 @@ release/
 
 .check-dist*/
 
-# Local gaokao exam binaries (100MB+, .docx/.doc/.pdf, tracked via archiveCatalog.ts)
+# Local gaokao exam binaries (130MB+, .docx/.doc/.pdf, tracked via archiveCatalog.ts)
 高考真题/

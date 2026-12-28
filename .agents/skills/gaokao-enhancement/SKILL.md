@@ -19,7 +19,7 @@ description: 高考物理真题专题总控规范：真题库架构、三维度�
 |---|---|---|
 | 类型定义 | `src/types/gaokao.ts` | `GaokaoProblem`、`PROVINCE_PRIORITY`（湖北=0 最高优先）、`PdfArchiveItem` |
 | 纯函数层 | `src/utils/gaokao/` | `gaokaoValidator.ts`（新课标红线校验）、`socraticCoachEngine.ts`（教练 Prompt/净化）、`gaokaoIndex.ts`（三维度分类索引） |
-| 真题数据 | `src/data/gaokao/` | 一题一文件（如 `hubei-2026-15.ts`）+ `archiveCatalog.ts`（31 套本地新高考自主命题卷库进度：2021–2026 鄂/粤/湘各 6 套 + 2022–2025 鲁 4 套/苏 4 套/浙 5 套）+ `index.ts` |
+| 真题数据 | `src/data/gaokao/` | 一题一文件（如 `hubei-2026-15.ts`）+ `archiveCatalog.ts`（38 套本地新高考自主命题卷库进度：2021–2026 鄂/粤/湘/鲁/苏各 6 套 + 2023–2026 浙 8 套）+ `index.ts` |
 | UI 专题 | `src/features/gaokao/` | `ProblemSidebar`、`DeconstructionView`、`SocraticCoachView`、`coachService`、`useGaokaoState` |
 | 页面路由 | `src/pages/GaokaoPage.tsx` | `/gaokao`（`/practice` 与 `/analysis/:id` 自动重定向至 `/gaokao`） |
 | Electron 代理 | `electron/main.ts` / `preload.ts` | `llm:test-connection`、`llm:chat` IPC 代理（免 CORS） |

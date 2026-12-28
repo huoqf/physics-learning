@@ -1,6 +1,6 @@
 /**
  * @file src/data/gaokao/archiveCatalog.ts
- * @description 本地 高考真题/ 目录 31 套新高考自主命题物理真题卷库档案（6 省：鄂/粤/湘各 6 套 + 鲁 4 套 + 苏 4 套 + 浙 5 套，已去重，统一为“一卷一解析版”，湖北卷最高优先级置顶）。
+ * @description 本地 高考真题/ 目录 38 套新高考自主命题物理真题卷库档案（6 省：鄂/粤/湘/鲁/苏各 6 套 + 浙 8 套，已去重，统一为“一卷一解析版”，湖北卷最高优先级置顶）。
  */
 
 import type { PdfArchiveItem } from '@/types/gaokao'
@@ -169,14 +169,14 @@ export const PDF_ARCHIVE_CATALOG: readonly PdfArchiveItem[] = [
 
   // ── 湖南新高考卷（2021–2026，6 套） ──
   {
-    filename: '湖南/2026年高考物理试卷（湖南）（扫描版含参考答案）.pdf',
+    filename: '湖南/2026年高考物理试卷（湖南）（解析卷）.docx',
     year: 2026,
     province: '湖南',
     paper: '湖南卷',
     priority: 'secondary',
     status: 'pending',
     ingestedProblemIds: [],
-    note: '扫描版含参考答案，待高分辨率逐页视觉转录与联网复核。',
+    note: '已升级为清晰解析卷 .docx（含 15 题完整解析，替代原扫描 PDF）；待按压轴题与高频模型优先级录入。',
   },
   {
     filename: '湖南/2025年高考物理试卷（湖南）（解析卷）.docx',
@@ -229,7 +229,17 @@ export const PDF_ARCHIVE_CATALOG: readonly PdfArchiveItem[] = [
     note: '已归档解析卷 .doc（Word 97–2003 二进制旧格式，需支持页面渲染的工具读取或转换后核验）；待录入。',
   },
 
-  // ── 山东新高考等级考卷（2022–2025，4 套） ──
+  // ── 山东新高考等级考卷（2021–2026，6 套） ──
+  {
+    filename: '山东/2026年高考物理试卷（山东）（解析版）.pdf',
+    year: 2026,
+    province: '山东',
+    paper: '山东卷',
+    priority: 'secondary',
+    status: 'pending',
+    ingestedProblemIds: [],
+    note: '已归档解析版 .pdf（全卷 18 题完整含解析，共 8 页）；待按压轴题与高频模型题优先级录入。',
+  },
   {
     filename: '山东/2025年高考物理试卷（山东）（解析卷）.docx',
     year: 2025,
@@ -270,8 +280,28 @@ export const PDF_ARCHIVE_CATALOG: readonly PdfArchiveItem[] = [
     ingestedProblemIds: [],
     note: '已归档解析卷 .docx（共 18 题完整）；待按压轴题与高频模型题优先级录入。',
   },
+  {
+    filename: '山东/2021年高考物理试卷（山东）（解析卷）.doc',
+    year: 2021,
+    province: '山东',
+    paper: '山东卷',
+    priority: 'secondary',
+    status: 'pending',
+    ingestedProblemIds: [],
+    note: '已归档解析卷 .doc（Word 97–2003 二进制旧格式，共 30 页含解析，需支持页面渲染的工具读取或转换后核验）；待录入。',
+  },
 
-  // ── 江苏新高考选择性考试卷（2022–2025，4 套） ──
+  // ── 江苏新高考选择性考试卷（2021–2026，6 套） ──
+  {
+    filename: '江苏/2026年高考物理试卷（江苏）（解析版）.pdf',
+    year: 2026,
+    province: '江苏',
+    paper: '江苏卷',
+    priority: 'secondary',
+    status: 'pending',
+    ingestedProblemIds: [],
+    note: '已归档解析版 .pdf（回忆版含参考答案与解析，共 22 页）；录入时需多来源交叉核对并独立验算。',
+  },
   {
     filename: '江苏/2025年高考物理试卷（江苏）（解析卷）.docx',
     year: 2025,
@@ -312,8 +342,48 @@ export const PDF_ARCHIVE_CATALOG: readonly PdfArchiveItem[] = [
     ingestedProblemIds: [],
     note: '已归档解析卷 .docx（共 15 题完整）；待按压轴题与高频模型题优先级录入。',
   },
+  {
+    filename: '江苏/2021年高考物理试卷（江苏）（解析卷）.doc',
+    year: 2021,
+    province: '江苏',
+    paper: '江苏卷',
+    priority: 'secondary',
+    status: 'pending',
+    ingestedProblemIds: [],
+    note: '已归档解析卷 .doc（Word 97–2003 二进制旧格式，共 21 页含解析，需支持页面渲染的工具读取或转换后核验）；待录入。',
+  },
 
-  // ── 浙江选考物理卷（2023–2025，5 套） ──
+  // ── 浙江选考物理卷（2023–2026，8 套） ──
+  {
+    filename: '浙江/2026年高考物理试卷（浙江）（6月）（含参考答案）.pdf',
+    year: 2026,
+    province: '浙江',
+    paper: '浙江卷（6月）',
+    priority: 'secondary',
+    status: 'pending',
+    ingestedProblemIds: [],
+    note: '已归档扫描版 .pdf（含参考答案，共 13 页）；待高分辨率逐页视觉转录与独立物理验算。',
+  },
+  {
+    filename: '浙江/2026年高考物理试卷（浙江）（1月）（含参考答案）.pdf',
+    year: 2026,
+    province: '浙江',
+    paper: '浙江卷（1月）',
+    priority: 'secondary',
+    status: 'pending',
+    ingestedProblemIds: [],
+    note: '已归档扫描版 .pdf（含参考答案，共 22 页）；待高分辨率逐页视觉转录与独立物理验算。',
+  },
+  {
+    filename: '浙江/2025年高考物理试卷（浙江）（6月）（扫描版含参考答案）.pdf',
+    year: 2025,
+    province: '浙江',
+    paper: '浙江卷（6月）',
+    priority: 'secondary',
+    status: 'pending',
+    ingestedProblemIds: [],
+    note: '已归档扫描版 .pdf（含参考答案，共 14 页）；待高分辨率逐页视觉转录与独立物理验算。',
+  },
   {
     filename: '浙江/2025年高考物理试卷（浙江）（1月）（解析卷）.docx',
     year: 2025,
