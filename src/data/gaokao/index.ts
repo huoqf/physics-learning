@@ -22,6 +22,18 @@ import { hubei2026_01 } from './hubei-2026-01'
 import { hubei2025_15 } from './hubei-2025-15'
 import { hubei2025_14 } from './hubei-2025-14'
 import { hubei2025_13 } from './hubei-2025-13'
+import { hubei2025_12 } from './hubei-2025-12'
+import { hubei2025_11 } from './hubei-2025-11'
+import { hubei2025_10 } from './hubei-2025-10'
+import { hubei2025_09 } from './hubei-2025-09'
+import { hubei2025_08 } from './hubei-2025-08'
+import { hubei2025_07 } from './hubei-2025-07'
+import { hubei2025_06 } from './hubei-2025-06'
+import { hubei2025_05 } from './hubei-2025-05'
+import { hubei2025_04 } from './hubei-2025-04'
+import { hubei2025_03 } from './hubei-2025-03'
+import { hubei2025_02 } from './hubei-2025-02'
+import { hubei2025_01 } from './hubei-2025-01'
 import { hubei2024_15 } from './hubei-2024-15'
 import { hubei2024_14 } from './hubei-2024-14'
 import { hubei2024_13 } from './hubei-2024-13'
@@ -36,6 +48,11 @@ import { hubei2021_16 } from './hubei-2021-16'
 import { hubei2021_15 } from './hubei-2021-15'
 import { hubei2021_14 } from './hubei-2021-14'
 import { guangdong2026_15 } from './guangdong-2026-15'
+import { guangdong2026_14 } from './guangdong-2026-14'
+import { guangdong2026_13 } from './guangdong-2026-13'
+import { hunan2026_15 } from './hunan-2026-15'
+import { hunan2026_14 } from './hunan-2026-14'
+import { hunan2026_13 } from './hunan-2026-13'
 import { sortWithHubeiFirst } from '@/utils/gaokao/gaokaoIndex'
 
 export { PDF_ARCHIVE_CATALOG } from './archiveCatalog'
@@ -60,6 +77,18 @@ export const GAOKAO_PROBLEMS: readonly GaokaoProblem[] = [
   hubei2025_15,
   hubei2025_14,
   hubei2025_13,
+  hubei2025_12,
+  hubei2025_11,
+  hubei2025_10,
+  hubei2025_09,
+  hubei2025_08,
+  hubei2025_07,
+  hubei2025_06,
+  hubei2025_05,
+  hubei2025_04,
+  hubei2025_03,
+  hubei2025_02,
+  hubei2025_01,
   hubei2024_15,
   hubei2024_14,
   hubei2024_13,
@@ -74,6 +103,11 @@ export const GAOKAO_PROBLEMS: readonly GaokaoProblem[] = [
   hubei2021_15,
   hubei2021_14,
   guangdong2026_15,
+  guangdong2026_14,
+  guangdong2026_13,
+  hunan2026_15,
+  hunan2026_14,
+  hunan2026_13,
 ].sort(sortWithHubeiFirst)
 
 export const DEFAULT_GAOKAO_PROBLEM_ID = GAOKAO_PROBLEMS[0].id

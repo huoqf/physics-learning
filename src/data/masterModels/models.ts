@@ -39,7 +39,7 @@ export const masterModels: MasterModel[] = [
       '求解电量 q 必须牢记 q = ΔΦ/R = BLx/R，切勿误用 q = It (由于非匀变速运动 I 随时间变化)',
       '焦耳热 Q 可利用能量守恒 Q = W_外 - ΔE_k 进行求解',
     ],
-    relatedProblemIds: ['prob-2024-hubei-15', 'prob-2026-hubei-07', 'prob-2022-hubei-15', 'prob-2021-hubei-16'],
+    relatedProblemIds: ['prob-2024-hubei-15', 'prob-2026-hubei-07', 'prob-2022-hubei-15', 'prob-2021-hubei-16', 'prob-2026-hunan-14'],
   },
   {
     id: 'model-induction-dual-rods',
@@ -58,7 +58,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '恒力驱动双杆时，最终两棒加速度相等，速度差恒定 (E_感 恒定，电流恒定)',
     ],
-    relatedProblemIds: ['prob-2024-hubei-15'],
+    relatedProblemIds: ['prob-2024-hubei-15', 'prob-2025-hubei-05'],
   },
   {
     id: 'model-combined-fields',
@@ -97,7 +97,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '切勿误认为“刚接触弹簧时速度最大”或“刚接触弹簧就减速”！平衡位置 kx=mg 才是速度极大值点',
     ],
-    relatedProblemIds: [],
+    relatedProblemIds: ['prob-2025-hubei-09'],
   },
   {
     id: 'model-curved-slot',
@@ -158,7 +158,7 @@ export const masterModels: MasterModel[] = [
       '平抛在斜面上：当速度方向与斜面平行时，小球距离斜面最远；垂直击中斜面时 vy/vx = cotφ。',
       '斜抛最高点：最高点竖直速度为 0，但合速度等于水平分速度 v₀ cosθ ≠ 0。',
     ],
-    relatedProblemIds: ['prob-2026-hubei-10', 'prob-2023-hubei-14', 'prob-2022-hubei-14', 'prob-2021-hubei-15'],
+    relatedProblemIds: ['prob-2026-hubei-10', 'prob-2023-hubei-14', 'prob-2022-hubei-14', 'prob-2021-hubei-15', 'prob-2026-hunan-15', 'prob-2025-hubei-06'],
   },
   {
     id: 'model-circular-critical',
@@ -177,7 +177,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '轻杆模型最高点速度可以为 0，弹力可为拉力、支持力或零，需根据 v 与 √(gR) 的大小关系判定。',
     ],
-    relatedProblemIds: ['prob-2026-guangdong-15', 'prob-2026-hubei-09', 'prob-2024-hubei-14', 'prob-2023-hubei-14', 'prob-2021-hubei-15'],
+    relatedProblemIds: ['prob-2026-guangdong-15', 'prob-2026-hubei-09', 'prob-2024-hubei-14', 'prob-2023-hubei-14', 'prob-2021-hubei-15', 'prob-2026-hunan-15'],
   },
   {
     id: 'model-gravitational-orbit',
@@ -196,7 +196,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '变轨问题：近地点喷火加速切入椭圆轨道（v > v_圆）；远地点喷火加速切入大圆轨道。',
     ],
-    relatedProblemIds: ['prob-2026-hubei-06'],
+    relatedProblemIds: ['prob-2026-hubei-06', 'prob-2025-hubei-02'],
   },
   {
     id: 'model-momentum-collision',
@@ -217,7 +217,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '碰撞三原则：动量守恒原则、动能不增加原则、前后位置关系不穿透原则。',
     ],
-    relatedProblemIds: ['prob-2026-hubei-15', 'prob-2024-hubei-14', 'prob-2023-hubei-15', 'prob-2022-hubei-16', 'prob-2021-hubei-15'],
+    relatedProblemIds: ['prob-2026-hubei-15', 'prob-2024-hubei-14', 'prob-2023-hubei-15', 'prob-2022-hubei-16', 'prob-2021-hubei-15', 'prob-2026-guangdong-14', 'prob-2026-hunan-15'],
   },
   {
     id: 'model-alternating-field',
@@ -276,7 +276,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '注意有效值与峰值关系：正弦交变电流 E_m = NBSω，有效值 E = E_m / √2。计算功率和电表读数均用有效值！',
     ],
-    relatedProblemIds: ['prob-2026-hubei-08'],
+    relatedProblemIds: ['prob-2026-hubei-08', 'prob-2025-hubei-08'],
   },
   {
     id: 'model-harmonic-wave',
@@ -316,7 +316,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '在玻璃砖/三棱镜中，频率更高的紫光折射率 n 更大，临界角 C 更小，传播速度 v 更慢！',
     ],
-    relatedProblemIds: ['prob-2025-hubei-13', 'prob-2022-hubei-14'],
+    relatedProblemIds: ['prob-2025-hubei-13', 'prob-2022-hubei-14', 'prob-2026-hunan-13'],
   },
   {
     id: 'model-gas-thermodynamics',
@@ -335,7 +335,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '注意正负号规定：外界对系统做功 W>0，系统吸热 Q>0，内能增加 ΔU>0。活塞封闭气体压强需通过受力平衡求解。',
     ],
-    relatedProblemIds: ['prob-2026-hubei-03', 'prob-2024-hubei-13', 'prob-2023-hubei-13', 'prob-2021-hubei-14'],
+    relatedProblemIds: ['prob-2026-hubei-03', 'prob-2024-hubei-13', 'prob-2023-hubei-13', 'prob-2021-hubei-14', 'prob-2026-guangdong-13', 'prob-2025-hubei-03'],
   },
   {
     id: 'model-photoelectric',

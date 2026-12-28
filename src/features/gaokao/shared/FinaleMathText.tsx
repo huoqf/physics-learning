@@ -111,6 +111,89 @@ function renderTokens(tokens: readonly Token[]) {
   })
 }
 
+type Block =
+  | { kind: 'spacer' }
+  | { kind: 'paragraph'; line: string }
+  | { kind: 'table'; headers: string[]; rows: string[][] }
+
+function isPipeRow(line: string): boolean {
+  const trimmed = line.trim()
+  return trimmed.startsWith('|') && trimmed.endsWith('|') && trimmed.length >= 3
+}
+
+function splitTableRow(line: string): string[] {
+  const inner = line.trim().slice(1, -1)
+  const cells: string[] = []
+  let current = ''
+  let inMath = false
+  let i = 0
+
+  while (i < inner.length) {
+    const ch = inner[i]
+    if (ch === '\\' && i + 1 < inner.length) {
+      current += inner[i] + inner[i + 1]
+      i += 2
+      continue
+    }
+    if (ch === '$') {
+      inMath = !inMath
+      current += ch
+      i += 1
+      continue
+    }
+    if (ch === '|' && !inMath) {
+      cells.push(current.trim())
+      current = ''
+      i += 1
+      continue
+    }
+    current += ch
+    i += 1
+  }
+  cells.push(current.trim())
+  return cells
+}
+
+function isSeparatorRow(line: string): boolean {
+  if (!isPipeRow(line)) return false
+  const cells = splitTableRow(line)
+  return cells.length > 0 && cells.every((cell) => /^:?-{3,}:?$/.test(cell))
+}
+
+function parseBlocks(text: string): Block[] {
+  const lines = text.split('\n')
+  const blocks: Block[] = []
+  let i = 0
+
+  while (i < lines.length) {
+    const line = lines[i]
+    if (
+      isPipeRow(line) &&
+      i + 1 < lines.length &&
+      isSeparatorRow(lines[i + 1])
+    ) {
+      const headers = splitTableRow(line)
+      const rows: string[][] = []
+      i += 2
+      while (i < lines.length && isPipeRow(lines[i])) {
+        rows.push(splitTableRow(lines[i]))
+        i += 1
+      }
+      blocks.push({ kind: 'table', headers, rows })
+      continue
+    }
+
+    if (line.trim() === '') {
+      blocks.push({ kind: 'spacer' })
+    } else {
+      blocks.push({ kind: 'paragraph', line })
+    }
+    i += 1
+  }
+
+  return blocks
+}
+
 export function FinaleMathText({
   text,
   className,
@@ -120,17 +203,51 @@ export function FinaleMathText({
     return <span className={className}>{renderTokens(tokenize(text))}</span>
   }
 
-  const lines = text.split('\n')
+  const blocks = parseBlocks(text)
 
   return (
     <div className={className}>
-      {lines.map((line, lineIdx) => {
-        if (line.trim() === '') {
-          return <div key={lineIdx} className="h-2" />
+      {blocks.map((block, blockIdx) => {
+        if (block.kind === 'spacer') {
+          return <div key={blockIdx} className="h-2" />
+        }
+        if (block.kind === 'table') {
+          return (
+            <div key={blockIdx} className="my-2.5 overflow-x-auto">
+              <table className="w-full border-collapse text-sm border border-neutral-200">
+                <thead>
+                  <tr className="bg-neutral-50">
+                    {block.headers.map((header, colIdx) => (
+                      <th
+                        key={colIdx}
+                        className="border border-neutral-200 px-3 py-1.5 text-center font-medium text-neutral-800 whitespace-nowrap"
+                      >
+                        {renderTokens(tokenize(header))}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {block.rows.map((row, rowIdx) => (
+                    <tr key={rowIdx}>
+                      {row.map((cell, colIdx) => (
+                        <td
+                          key={colIdx}
+                          className="border border-neutral-200 px-3 py-1.5 text-center text-neutral-700 whitespace-nowrap"
+                        >
+                          {renderTokens(tokenize(cell))}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )
         }
         return (
-          <p key={lineIdx} className="leading-relaxed">
-            {renderTokens(tokenize(line))}
+          <p key={blockIdx} className="leading-relaxed">
+            {renderTokens(tokenize(block.line))}
           </p>
         )
       })}
