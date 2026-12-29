@@ -43,7 +43,7 @@ export const MultimeterCenterExtra: FC = () => {
   const CY = 200
   const R_ohm = 165
   const R_dc = 138
-  const R_ac = 102
+  const R_ac = 96
 
   // 欧姆表中心刻度值（由 E=1.5V, Ig=1mA 决定：R_mid = E/Ig = 1500Ω）
   const OHM_CENTER = 1500
@@ -149,7 +149,7 @@ export const MultimeterCenterExtra: FC = () => {
       let label50 = ''
       let label250 = ''
       if (isMajor && (i / 5) % 2 === 0) {
-        const idx = i / 5
+        const idx = i / 10
         label50 = (idx * 10).toFixed(0) // 0, 10, 20, 30, 40, 50
         label250 = (idx * 50).toFixed(0) // 0, 50, 100, 150, 200, 250
       }
@@ -159,10 +159,10 @@ export const MultimeterCenterExtra: FC = () => {
         y1: CY + R_dc * Math.sin(rad),
         x2: CX + (R_dc - len) * Math.cos(rad),
         y2: CY + (R_dc - len) * Math.sin(rad),
-        t1x: CX + (R_dc - 13) * Math.cos(rad),
-        t1y: CY + (R_dc - 13) * Math.sin(rad),
-        t2x: CX + (R_dc - 22) * Math.cos(rad),
-        t2y: CY + (R_dc - 22) * Math.sin(rad),
+        t1x: CX + (R_dc - 11) * Math.cos(rad),
+        t1y: CY + (R_dc - 11) * Math.sin(rad),
+        t2x: CX + (R_dc - 29) * Math.cos(rad),
+        t2y: CY + (R_dc - 29) * Math.sin(rad),
         label50,
         label250,
         isMajor,

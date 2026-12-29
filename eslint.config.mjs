@@ -7,7 +7,7 @@ import globals from 'globals';
 
 export default [
   // 全局忽略
-  { ignores: ['dist', 'electron-dist', 'coverage', '**/*.tsbuildinfo', 'vite.config.d.ts', '.shots', '.shots/**', '.check-dist*/**'] },
+  { ignores: ['dist', 'dist.prev', 'dist.prev/**', 'electron-dist', 'coverage', '**/*.tsbuildinfo', 'vite.config.d.ts', '.shots', '.shots/**', '.check-dist*/**'] },
 
   js.configs.recommended,
 
