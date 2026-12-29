@@ -78,7 +78,7 @@ export const masterModels: MasterModel[] = [
       '寻找圆心技巧：两切线垂直线交点，或弦的中垂线与速度垂直线的交点',
       '注意带电粒子的重力是否忽略（微观粒子如电子、质子忽略重力；宏观带电液滴、小球必须计重力）',
     ],
-    relatedProblemIds: ['prob-2025-hubei-14', 'prob-2026-hubei-14'],
+    relatedProblemIds: ['prob-2025-hubei-14', 'prob-2026-hubei-14', 'prob-2024-hubei-09'],
   },
   {
     id: 'model-vertical-spring',
@@ -158,7 +158,7 @@ export const masterModels: MasterModel[] = [
       '平抛在斜面上：当速度方向与斜面平行时，小球距离斜面最远；垂直击中斜面时 vy/vx = cotφ。',
       '斜抛最高点：最高点竖直速度为 0，但合速度等于水平分速度 v₀ cosθ ≠ 0。',
     ],
-    relatedProblemIds: ['prob-2026-hubei-10', 'prob-2023-hubei-14', 'prob-2022-hubei-14', 'prob-2021-hubei-15', 'prob-2026-hunan-15', 'prob-2025-hubei-06'],
+    relatedProblemIds: ['prob-2026-hubei-10', 'prob-2024-hubei-03', 'prob-2023-hubei-14', 'prob-2022-hubei-14', 'prob-2021-hubei-15', 'prob-2026-hunan-15', 'prob-2025-hubei-06'],
   },
   {
     id: 'model-circular-critical',
@@ -196,7 +196,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '变轨问题：近地点喷火加速切入椭圆轨道（v > v_圆）；远地点喷火加速切入大圆轨道。',
     ],
-    relatedProblemIds: ['prob-2026-hubei-06', 'prob-2025-hubei-02'],
+    relatedProblemIds: ['prob-2026-hubei-06', 'prob-2025-hubei-02', 'prob-2024-hubei-04'],
   },
   {
     id: 'model-momentum-collision',
@@ -217,7 +217,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '碰撞三原则：动量守恒原则、动能不增加原则、前后位置关系不穿透原则。',
     ],
-    relatedProblemIds: ['prob-2026-hubei-15', 'prob-2024-hubei-14', 'prob-2023-hubei-15', 'prob-2022-hubei-16', 'prob-2021-hubei-15', 'prob-2026-guangdong-14', 'prob-2026-hunan-15'],
+    relatedProblemIds: ['prob-2026-hubei-15', 'prob-2024-hubei-14', 'prob-2024-hubei-10', 'prob-2023-hubei-15', 'prob-2022-hubei-16', 'prob-2021-hubei-15', 'prob-2026-guangdong-14', 'prob-2026-hunan-15'],
   },
   {
     id: 'model-alternating-field',
@@ -257,7 +257,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '交变电场周期必须等于粒子在磁场中运动的圆周周期：T_电 = T_磁 = 2πm / (qB)。',
     ],
-    relatedProblemIds: ['prob-2023-hubei-15'],
+    relatedProblemIds: ['prob-2024-hubei-07', 'prob-2023-hubei-15'],
   },
   {
     id: 'model-transformer-transmission',
@@ -297,7 +297,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '机械波传播存在空间周期性（Δx = nλ + x0）与时间周期性（Δt = nT + t0），求解波速需注意多解性。',
     ],
-    relatedProblemIds: ['prob-2026-hubei-13'],
+    relatedProblemIds: ['prob-2026-hubei-13', 'prob-2024-hubei-12'],
   },
   {
     id: 'model-optics-refraction',
@@ -316,7 +316,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '在玻璃砖/三棱镜中，频率更高的紫光折射率 n 更大，临界角 C 更小，传播速度 v 更慢！',
     ],
-    relatedProblemIds: ['prob-2025-hubei-13', 'prob-2022-hubei-14', 'prob-2026-hunan-13'],
+    relatedProblemIds: ['prob-2025-hubei-13', 'prob-2024-hubei-11', 'prob-2022-hubei-14', 'prob-2026-hunan-13'],
   },
   {
     id: 'model-gas-thermodynamics',

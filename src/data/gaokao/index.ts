@@ -37,6 +37,17 @@ import { hubei2025_01 } from './hubei-2025-01'
 import { hubei2024_15 } from './hubei-2024-15'
 import { hubei2024_14 } from './hubei-2024-14'
 import { hubei2024_13 } from './hubei-2024-13'
+import { hubei2024_12 } from './hubei-2024-12'
+import { hubei2024_11 } from './hubei-2024-11'
+import { hubei2024_10 } from './hubei-2024-10'
+import { hubei2024_09 } from './hubei-2024-09'
+import { hubei2024_08 } from './hubei-2024-08'
+import { hubei2024_07 } from './hubei-2024-07'
+import { hubei2024_06 } from './hubei-2024-06'
+import { hubei2024_05 } from './hubei-2024-05'
+import { hubei2024_04 } from './hubei-2024-04'
+import { hubei2024_03 } from './hubei-2024-03'
+import { hubei2024_02 } from './hubei-2024-02'
 import { hubei2024_01 } from './hubei-2024-01'
 import { hubei2023_15 } from './hubei-2023-15'
 import { hubei2023_14 } from './hubei-2023-14'
@@ -92,6 +103,17 @@ export const GAOKAO_PROBLEMS: readonly GaokaoProblem[] = [
   hubei2024_15,
   hubei2024_14,
   hubei2024_13,
+  hubei2024_12,
+  hubei2024_11,
+  hubei2024_10,
+  hubei2024_09,
+  hubei2024_08,
+  hubei2024_07,
+  hubei2024_06,
+  hubei2024_05,
+  hubei2024_04,
+  hubei2024_03,
+  hubei2024_02,
   hubei2024_01,
   hubei2023_15,
   hubei2023_14,

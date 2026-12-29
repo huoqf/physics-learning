@@ -9,7 +9,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-mechanics-experiment-base'],
-    problemIds: ['prob-2026-hubei-12', 'prob-2025-hubei-12'],
+    problemIds: ['prob-2026-hubei-12', 'prob-2025-hubei-12', 'prob-2024-hubei-12'],
     prerequisites: [],
   },
   {
@@ -103,7 +103,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-experiment-refraction', 'anim-refraction'],
-    problemIds: [],
+    problemIds: ['prob-2024-hubei-11'],
     prerequisites: [],
   },
   {

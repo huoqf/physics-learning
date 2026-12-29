@@ -8,7 +8,7 @@ import type { PdfArchiveItem } from '@/types/gaokao'
 export const PDF_ARCHIVE_CATALOG: readonly PdfArchiveItem[] = [
   // ── 湖北卷（2021–2026，6 套，最高优先级） ──
   {
-    filename: '湖北/2026年高考物理试卷（湖北）（解析卷）.docx',
+    filename: '湖北/2026年高考物理试卷（湖北）（教师版）.pdf',
     year: 2026,
     province: '湖北',
     paper: '湖北卷',
@@ -31,7 +31,7 @@ export const PDF_ARCHIVE_CATALOG: readonly PdfArchiveItem[] = [
       'prob-2026-hubei-14',
       'prob-2026-hubei-15',
     ],
-    note: '湖北最高优先级：已完整录入 15/15 题（单选 1–7 + 多选 8–10 + 实验 11–12 + 计算大题 13–15，保留第 15 题精确三次不等式）。',
+    note: '湖北最高优先级：已升级为纯 LaTeX 矢量排版教师版 .pdf（零水印、含完整矢量图与详解，已清理旧 .docx 与水印扫图）；已完整录入 15/15 题。',
   },
   {
     filename: '湖北/2025年高考物理试卷（湖北）（解析卷）.docx',
@@ -65,14 +65,25 @@ export const PDF_ARCHIVE_CATALOG: readonly PdfArchiveItem[] = [
     province: '湖北',
     paper: '湖北卷',
     priority: 'primary',
-    status: 'partial',
+    status: 'complete',
     ingestedProblemIds: [
       'prob-2024-hubei-01',
+      'prob-2024-hubei-02',
+      'prob-2024-hubei-03',
+      'prob-2024-hubei-04',
+      'prob-2024-hubei-05',
+      'prob-2024-hubei-06',
+      'prob-2024-hubei-07',
+      'prob-2024-hubei-08',
+      'prob-2024-hubei-09',
+      'prob-2024-hubei-10',
+      'prob-2024-hubei-11',
+      'prob-2024-hubei-12',
       'prob-2024-hubei-13',
       'prob-2024-hubei-14',
       'prob-2024-hubei-15',
     ],
-    note: '湖北最高优先级：已录第 1 题（《梦溪笔谈》涡流）及全部 3 道计算大题（第 13 题气体等压膨胀、第 14 题传送带+碰撞+钉子摆球、第 15 题圆弧导轨金属棒+圆环）。',
+    note: '湖北最高优先级：已完整录入 15/15 题（单选 1–7 + 多选 8–10 + 实验 11–12 + 计算大题 13–15）。',
   },
   {
     filename: '湖北/2023年高考物理试卷（湖北）（解析卷）.docx',
@@ -119,7 +130,7 @@ export const PDF_ARCHIVE_CATALOG: readonly PdfArchiveItem[] = [
 
   // ── 广东新高考卷（2021–2026，6 套） ──
   {
-    filename: '广东/2026年高考物理试卷（广东）（解析版）.pdf',
+    filename: '广东/2026年高考物理试卷（广东）（教师版）.pdf',
     year: 2026,
     province: '广东',
     paper: '广东卷',
@@ -130,7 +141,7 @@ export const PDF_ARCHIVE_CATALOG: readonly PdfArchiveItem[] = [
       'prob-2026-guangdong-14',
       'prob-2026-guangdong-15',
     ],
-    note: '已录全部 3 道计算大题（第 13 题空气垫跑道形气室、第 14 题球形机器人跳跃、第 15 题竖直平行板双绳摆球压轴题）。',
+    note: '已升级为纯 LaTeX 矢量排版教师版 .pdf（零水印、含完整详解，已清理旧网页导出与水印扫图）；已录全部 3 道计算大题（第 13–15 题）。',
   },
   {
     filename: '广东/2025年高考物理试卷（广东）（扫描版含参考答案）.pdf',
@@ -185,7 +196,7 @@ export const PDF_ARCHIVE_CATALOG: readonly PdfArchiveItem[] = [
 
   // ── 湖南新高考卷（2021–2026，6 套） ──
   {
-    filename: '湖南/2026年高考物理试卷（湖南）（解析卷）.docx',
+    filename: '湖南/2026年高考物理试卷（湖南）（教师版）.pdf',
     year: 2026,
     province: '湖南',
     paper: '湖南卷',
@@ -196,7 +207,7 @@ export const PDF_ARCHIVE_CATALOG: readonly PdfArchiveItem[] = [
       'prob-2026-hunan-14',
       'prob-2026-hunan-15',
     ],
-    note: '已升级为清晰解析卷 .docx，并已录全部 3 道计算大题（第 13 题车载摄像头扩角、第 14 题单杆储能器切换、第 15 题轻杆脱离三维分裂）。',
+    note: '已升级为纯 LaTeX 矢量排版教师版 .pdf（零水印、含完整矢量图与详解，已清理旧 .docx 与水印扫图）；已录全部 3 道计算大题（第 13–15 题）。',
   },
   {
     filename: '湖南/2025年高考物理试卷（湖南）（解析卷）.docx',
@@ -251,14 +262,14 @@ export const PDF_ARCHIVE_CATALOG: readonly PdfArchiveItem[] = [
 
   // ── 山东新高考等级考卷（2021–2026，6 套） ──
   {
-    filename: '山东/2026年高考物理试卷（山东）（解析版）.pdf',
+    filename: '山东/2026年高考物理试卷（山东）（教师版）.pdf',
     year: 2026,
     province: '山东',
     paper: '山东卷',
     priority: 'secondary',
     status: 'pending',
     ingestedProblemIds: [],
-    note: '已归档解析版 .pdf（全卷 18 题完整含解析，共 8 页）；待按压轴题与高频模型题优先级录入。',
+    note: '已升级为纯 LaTeX 矢量排版教师版 .pdf（零水印、含完整矢量图与详解，已清理旧水印扫图）；待按压轴题与高频模型题优先级录入。',
   },
   {
     filename: '山东/2025年高考物理试卷（山东）（解析卷）.docx',
@@ -313,14 +324,14 @@ export const PDF_ARCHIVE_CATALOG: readonly PdfArchiveItem[] = [
 
   // ── 江苏新高考选择性考试卷（2021–2026，6 套） ──
   {
-    filename: '江苏/2026年高考物理试卷（江苏）（解析版）.pdf',
+    filename: '江苏/2026年高考物理试卷（江苏）（教师版）.pdf',
     year: 2026,
     province: '江苏',
     paper: '江苏卷',
     priority: 'secondary',
     status: 'pending',
     ingestedProblemIds: [],
-    note: '已归档解析版 .pdf（回忆版含参考答案与解析，共 22 页）；录入时需多来源交叉核对并独立验算。',
+    note: '已升级为纯 LaTeX 矢量排版教师版 .pdf（零水印、含完整矢量图与详解，已清理手绘回忆水印版）；待按压轴题与高频模型题优先级录入。',
   },
   {
     filename: '江苏/2025年高考物理试卷（江苏）（解析卷）.docx',
@@ -385,14 +396,14 @@ export const PDF_ARCHIVE_CATALOG: readonly PdfArchiveItem[] = [
     note: '已归档扫描版 .pdf（含参考答案，共 13 页）；待高分辨率逐页视觉转录与独立物理验算。',
   },
   {
-    filename: '浙江/2026年高考物理试卷（浙江）（1月）（含参考答案）.pdf',
+    filename: '浙江/2026年高考物理试卷（浙江）（1月）（教师版）.pdf',
     year: 2026,
     province: '浙江',
     paper: '浙江卷（1月）',
     priority: 'secondary',
     status: 'pending',
     ingestedProblemIds: [],
-    note: '已归档扫描版 .pdf（含参考答案，共 22 页）；待高分辨率逐页视觉转录与独立物理验算。',
+    note: '已升级为纯 LaTeX 矢量排版教师版 .pdf（零水印、含完整矢量图与详解，已清理纯扫描答案版）；待按压轴题与高频模型题优先级录入。',
   },
   {
     filename: '浙江/2025年高考物理试卷（浙江）（6月）（扫描版含参考答案）.pdf',
