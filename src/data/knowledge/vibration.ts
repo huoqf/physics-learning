@@ -19,7 +19,7 @@ export const vibrationKnowledge: KnowledgeNode[] = [
     module: 'vibration',
     importance: 'gaokao',
     animationIds: ['anim-simple-pendulum'],
-    problemIds: [],
+    problemIds: ['prob-2026-hunan-11'],
     prerequisites: ['vibration-1-1'],
   },
   {
@@ -39,7 +39,7 @@ export const vibrationKnowledge: KnowledgeNode[] = [
     module: 'vibration',
     importance: 'gaokao',
     animationIds: ['anim-mechanical-wave'],
-    problemIds: ['prob-2026-hubei-13'],
+    problemIds: ['prob-2026-hubei-13', 'prob-2023-hubei-07', 'prob-2026-hunan-04', 'prob-2026-shandong-09'],
     prerequisites: ['vibration-1-1'],
   },
   {

@@ -16,15 +16,16 @@ describe('高考真题三维度索引与湖北最高优先级排序', () => {
     expect(groups[0].problems[0].year).toBe(2026)
   })
 
-  it('按年份分组时年份倒序，同年份内湖北优先于广东、广东优先于湖南', () => {
+  it('按年份分组时年份倒序，同年份内按省份优先级湖北→广东→湖南→山东→江苏排列', () => {
     const groups = groupProblemsByYear(GAOKAO_PROBLEMS)
     const y2026 = groups.find((g) => g.key === 'year-2026')
     expect(y2026).toBeDefined()
     const provinces = y2026!.problems.map((p) => p.province)
     expect(provinces[0]).toBe('湖北')
-    expect(provinces[provinces.length - 1]).toBe('湖南')
     expect(provinces.lastIndexOf('湖北')).toBeLessThan(provinces.indexOf('广东'))
     expect(provinces.lastIndexOf('广东')).toBeLessThan(provinces.indexOf('湖南'))
+    expect(provinces.lastIndexOf('湖南')).toBeLessThan(provinces.indexOf('山东'))
+    expect(provinces.lastIndexOf('山东')).toBeLessThan(provinces.indexOf('江苏'))
   })
 
   it('按知识点专题分组并支持按省份/题型/知识点组合筛选', () => {

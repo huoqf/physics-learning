@@ -28,7 +28,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-electric-field'],
-    problemIds: ['prob-2025-hubei-10'],
+    problemIds: ['prob-2025-hubei-10', 'prob-2023-hubei-03', 'prob-2026-hunan-06', 'prob-2026-guangdong-02', 'prob-2026-shandong-10'],
     prerequisites: ['electricity-1-1'],
   },
   {
@@ -38,7 +38,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-electrostatic-shielding'],
-    problemIds: [],
+    problemIds: ['prob-2026-guangdong-02'],
     prerequisites: ['electricity-1-2'],
   },
   {
@@ -48,7 +48,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-electric-potential'],
-    problemIds: ['prob-2026-hubei-04', 'prob-2024-hubei-08'],
+    problemIds: ['prob-2026-hubei-04', 'prob-2024-hubei-08', 'prob-2023-hubei-03', 'prob-2026-hunan-06', 'prob-2026-guangdong-02', 'prob-2026-shandong-10', 'prob-2026-jiangsu-06'],
     prerequisites: ['electricity-1-2'],
   },
   {
@@ -58,7 +58,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-field-lines'],
-    problemIds: ['prob-2024-hubei-08'],
+    problemIds: ['prob-2024-hubei-08', 'prob-2026-jiangsu-06'],
     prerequisites: ['electricity-1-6'],
   },
   {
@@ -78,7 +78,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'core',
     animationIds: ['anim-capacitor'],
-    problemIds: ['prob-2026-hunan-14'],
+    problemIds: ['prob-2026-hunan-14', 'prob-2026-guangdong-07', 'prob-2026-shandong-12', 'prob-2026-jiangsu-12'],
     prerequisites: ['electricity-1-6'],
   },
   {
@@ -88,7 +88,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-charge-in-efield'],
-    problemIds: ['prob-2026-guangdong-15', 'prob-2026-hubei-04'],
+    problemIds: ['prob-2026-guangdong-15', 'prob-2026-hubei-04', 'prob-2023-hubei-10'],
     prerequisites: ['electricity-1-6', 'electricity-1-4'],
   },
   {
@@ -108,7 +108,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-circuit-analysis'],
-    problemIds: [],
+    problemIds: ['prob-2026-guangdong-12'],
     prerequisites: ['electricity-2-1'],
   },
   {
@@ -118,7 +118,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-closed-circuit'],
-    problemIds: ['prob-2021-hubei-16', 'prob-2025-hubei-11'],
+    problemIds: ['prob-2021-hubei-16', 'prob-2025-hubei-11', 'prob-2023-hubei-12', 'prob-2026-hunan-05', 'prob-2026-shandong-16'],
     prerequisites: ['electricity-2-1'],
   },
   {
@@ -138,7 +138,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-experiment-er'],
-    problemIds: ['prob-2025-hubei-11'],
+    problemIds: ['prob-2025-hubei-11', 'prob-2023-hubei-12'],
     prerequisites: ['electricity-2-3'],
   },
   {
@@ -168,7 +168,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-ampere-force'],
-    problemIds: [],
+    problemIds: ['prob-2026-shandong-16', 'prob-2026-jiangsu-15'],
     prerequisites: ['electricity-3-0'],
   },
   {
@@ -178,7 +178,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-lorentz-force'],
-    problemIds: ['prob-2024-hubei-09'],
+    problemIds: ['prob-2024-hubei-09', 'prob-2026-hunan-10', 'prob-2026-hunan-12', 'prob-2026-jiangsu-01'],
     prerequisites: ['electricity-3-1'],
   },
   {
@@ -188,7 +188,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-charge-in-bfield'],
-    problemIds: ['prob-2025-hubei-14', 'prob-2026-hubei-14', 'prob-2024-hubei-07', 'prob-2023-hubei-15'],
+    problemIds: ['prob-2025-hubei-14', 'prob-2026-hubei-14', 'prob-2024-hubei-07', 'prob-2023-hubei-15', 'prob-2026-guangdong-10', 'prob-2026-shandong-18', 'prob-2026-jiangsu-01'],
     prerequisites: ['electricity-3-2'],
   },
   {
@@ -198,7 +198,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-magnetic-circular-geom'],
-    problemIds: ['prob-2025-hubei-14', 'prob-2026-hubei-14', 'prob-2024-hubei-07'],
+    problemIds: ['prob-2025-hubei-14', 'prob-2026-hubei-14', 'prob-2024-hubei-07', 'prob-2026-guangdong-10', 'prob-2026-shandong-18'],
     prerequisites: ['electricity-3-3'],
   },
   {
@@ -208,7 +208,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'hard',
     animationIds: ['anim-combined-fields'],
-    problemIds: ['prob-2025-hubei-14', 'prob-2026-hubei-14', 'prob-2024-hubei-09'],
+    problemIds: ['prob-2025-hubei-14', 'prob-2026-hubei-14', 'prob-2024-hubei-09', 'prob-2026-shandong-18'],
     prerequisites: ['electricity-3-2', 'electricity-1-3'],
   },
   {
@@ -218,7 +218,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-electromagnetic-induction'],
-    problemIds: [],
+    problemIds: ['prob-2026-jiangsu-10'],
     prerequisites: ['electricity-3-1'],
   },
   {
@@ -238,7 +238,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-faraday-law'],
-    problemIds: ['prob-2025-hubei-05'],
+    problemIds: ['prob-2025-hubei-05', 'prob-2023-hubei-05', 'prob-2026-shandong-12', 'prob-2026-jiangsu-10'],
     prerequisites: ['electricity-4-2'],
   },
   {
@@ -248,7 +248,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-cutting-emf'],
-    problemIds: [],
+    problemIds: ['prob-2026-shandong-07', 'prob-2026-jiangsu-15'],
     prerequisites: ['electricity-4-3'],
   },
   {
@@ -258,7 +258,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-induction-single-rod'],
-    problemIds: ['prob-2024-hubei-15', 'prob-2026-hubei-07', 'prob-2021-hubei-16', 'prob-2026-hunan-14'],
+    problemIds: ['prob-2024-hubei-15', 'prob-2026-hubei-07', 'prob-2021-hubei-16', 'prob-2026-hunan-14', 'prob-2026-shandong-12'],
     prerequisites: ['electricity-4-4'],
   },
   {
@@ -298,7 +298,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-self-induction-eddy'],
-    problemIds: ['prob-2024-hubei-01'],
+    problemIds: ['prob-2024-hubei-01', 'prob-2026-jiangsu-12'],
     prerequisites: ['electricity-4-8'],
   },
   {
@@ -308,7 +308,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'core',
     animationIds: ['anim-ac-generation'],
-    problemIds: [],
+    problemIds: ['prob-2026-guangdong-03'],
     prerequisites: ['electricity-4-3'],
   },
   {
@@ -318,7 +318,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-ac-values'],
-    problemIds: ['prob-2024-hubei-05'],
+    problemIds: ['prob-2024-hubei-05', 'prob-2026-guangdong-03', 'prob-2026-shandong-07'],
     prerequisites: ['electricity-5-1'],
   },
   {
@@ -338,7 +338,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'core',
     animationIds: ['anim-power-transmission'],
-    problemIds: ['prob-2025-hubei-08'],
+    problemIds: ['prob-2025-hubei-08', 'prob-2026-jiangsu-02'],
     prerequisites: ['electricity-5-3'],
   },
   {
@@ -369,7 +369,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'core',
     animationIds: ['anim-em-wave'],
-    problemIds: [],
+    problemIds: ['prob-2026-jiangsu-10'],
     prerequisites: ['electricity-6-1'],
   },
   {
@@ -390,7 +390,7 @@ export const electricityKnowledge: KnowledgeNode[] = [
     module: 'electricity',
     importance: 'gaokao',
     animationIds: ['anim-sensors'],
-    problemIds: [],
+    problemIds: ['prob-2026-hunan-12'],
     prerequisites: ['electricity-2-1', 'electricity-3-2'],
   },
   {

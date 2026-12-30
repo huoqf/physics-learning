@@ -18,7 +18,7 @@ export const opticsKnowledge: KnowledgeNode[] = [
     module: 'optics',
     importance: 'gaokao',
     animationIds: ['anim-refraction'],
-    problemIds: ['prob-2025-hubei-13', 'prob-2024-hubei-11', 'prob-2022-hubei-14', 'prob-2026-hunan-13'],
+    problemIds: ['prob-2025-hubei-13', 'prob-2024-hubei-11', 'prob-2023-hubei-06', 'prob-2022-hubei-14', 'prob-2026-hunan-13', 'prob-2026-guangdong-09', 'prob-2026-shandong-05'],
     prerequisites: ['optics-1-1'],
   },
   {
@@ -28,7 +28,7 @@ export const opticsKnowledge: KnowledgeNode[] = [
     module: 'optics',
     importance: 'gaokao',
     animationIds: ['anim-total-reflection'],
-    problemIds: ['prob-2025-hubei-13', 'prob-2026-hunan-13'],
+    problemIds: ['prob-2025-hubei-13', 'prob-2023-hubei-06', 'prob-2026-hunan-13', 'prob-2026-guangdong-09'],
     prerequisites: ['optics-1-2'],
   },
   {

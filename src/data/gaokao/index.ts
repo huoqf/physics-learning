@@ -52,6 +52,18 @@ import { hubei2024_01 } from './hubei-2024-01'
 import { hubei2023_15 } from './hubei-2023-15'
 import { hubei2023_14 } from './hubei-2023-14'
 import { hubei2023_13 } from './hubei-2023-13'
+import { hubei2023_12 } from './hubei-2023-12'
+import { hubei2023_11 } from './hubei-2023-11'
+import { hubei2023_10 } from './hubei-2023-10'
+import { hubei2023_09 } from './hubei-2023-09'
+import { hubei2023_08 } from './hubei-2023-08'
+import { hubei2023_07 } from './hubei-2023-07'
+import { hubei2023_06 } from './hubei-2023-06'
+import { hubei2023_05 } from './hubei-2023-05'
+import { hubei2023_04 } from './hubei-2023-04'
+import { hubei2023_03 } from './hubei-2023-03'
+import { hubei2023_02 } from './hubei-2023-02'
+import { hubei2023_01 } from './hubei-2023-01'
 import { hubei2022_16 } from './hubei-2022-16'
 import { hubei2022_15 } from './hubei-2022-15'
 import { hubei2022_14 } from './hubei-2022-14'
@@ -61,9 +73,67 @@ import { hubei2021_14 } from './hubei-2021-14'
 import { guangdong2026_15 } from './guangdong-2026-15'
 import { guangdong2026_14 } from './guangdong-2026-14'
 import { guangdong2026_13 } from './guangdong-2026-13'
+import { guangdong2026_12 } from './guangdong-2026-12'
+import { guangdong2026_11 } from './guangdong-2026-11'
+import { guangdong2026_10 } from './guangdong-2026-10'
+import { guangdong2026_09 } from './guangdong-2026-09'
+import { guangdong2026_08 } from './guangdong-2026-08'
+import { guangdong2026_07 } from './guangdong-2026-07'
+import { guangdong2026_06 } from './guangdong-2026-06'
+import { guangdong2026_05 } from './guangdong-2026-05'
+import { guangdong2026_04 } from './guangdong-2026-04'
+import { guangdong2026_03 } from './guangdong-2026-03'
+import { guangdong2026_02 } from './guangdong-2026-02'
+import { guangdong2026_01 } from './guangdong-2026-01'
 import { hunan2026_15 } from './hunan-2026-15'
 import { hunan2026_14 } from './hunan-2026-14'
 import { hunan2026_13 } from './hunan-2026-13'
+import { hunan2026_12 } from './hunan-2026-12'
+import { hunan2026_11 } from './hunan-2026-11'
+import { hunan2026_10 } from './hunan-2026-10'
+import { hunan2026_09 } from './hunan-2026-09'
+import { hunan2026_08 } from './hunan-2026-08'
+import { hunan2026_07 } from './hunan-2026-07'
+import { hunan2026_06 } from './hunan-2026-06'
+import { hunan2026_05 } from './hunan-2026-05'
+import { hunan2026_04 } from './hunan-2026-04'
+import { hunan2026_03 } from './hunan-2026-03'
+import { hunan2026_02 } from './hunan-2026-02'
+import { hunan2026_01 } from './hunan-2026-01'
+import { shandong2026_18 } from './shandong-2026-18'
+import { shandong2026_17 } from './shandong-2026-17'
+import { shandong2026_16 } from './shandong-2026-16'
+import { shandong2026_15 } from './shandong-2026-15'
+import { shandong2026_14 } from './shandong-2026-14'
+import { shandong2026_13 } from './shandong-2026-13'
+import { shandong2026_12 } from './shandong-2026-12'
+import { shandong2026_11 } from './shandong-2026-11'
+import { shandong2026_10 } from './shandong-2026-10'
+import { shandong2026_09 } from './shandong-2026-09'
+import { shandong2026_08 } from './shandong-2026-08'
+import { shandong2026_07 } from './shandong-2026-07'
+import { shandong2026_06 } from './shandong-2026-06'
+import { shandong2026_05 } from './shandong-2026-05'
+import { shandong2026_04 } from './shandong-2026-04'
+import { shandong2026_03 } from './shandong-2026-03'
+import { shandong2026_02 } from './shandong-2026-02'
+import { shandong2026_01 } from './shandong-2026-01'
+import { jiangsu2026_16 } from './jiangsu-2026-16'
+import { jiangsu2026_15 } from './jiangsu-2026-15'
+import { jiangsu2026_14 } from './jiangsu-2026-14'
+import { jiangsu2026_13 } from './jiangsu-2026-13'
+import { jiangsu2026_12 } from './jiangsu-2026-12'
+import { jiangsu2026_11 } from './jiangsu-2026-11'
+import { jiangsu2026_10 } from './jiangsu-2026-10'
+import { jiangsu2026_09 } from './jiangsu-2026-09'
+import { jiangsu2026_08 } from './jiangsu-2026-08'
+import { jiangsu2026_07 } from './jiangsu-2026-07'
+import { jiangsu2026_06 } from './jiangsu-2026-06'
+import { jiangsu2026_05 } from './jiangsu-2026-05'
+import { jiangsu2026_04 } from './jiangsu-2026-04'
+import { jiangsu2026_03 } from './jiangsu-2026-03'
+import { jiangsu2026_02 } from './jiangsu-2026-02'
+import { jiangsu2026_01 } from './jiangsu-2026-01'
 import { sortWithHubeiFirst } from '@/utils/gaokao/gaokaoIndex'
 
 export { PDF_ARCHIVE_CATALOG } from './archiveCatalog'
@@ -118,6 +188,18 @@ export const GAOKAO_PROBLEMS: readonly GaokaoProblem[] = [
   hubei2023_15,
   hubei2023_14,
   hubei2023_13,
+  hubei2023_12,
+  hubei2023_11,
+  hubei2023_10,
+  hubei2023_09,
+  hubei2023_08,
+  hubei2023_07,
+  hubei2023_06,
+  hubei2023_05,
+  hubei2023_04,
+  hubei2023_03,
+  hubei2023_02,
+  hubei2023_01,
   hubei2022_16,
   hubei2022_15,
   hubei2022_14,
@@ -127,9 +209,67 @@ export const GAOKAO_PROBLEMS: readonly GaokaoProblem[] = [
   guangdong2026_15,
   guangdong2026_14,
   guangdong2026_13,
+  guangdong2026_12,
+  guangdong2026_11,
+  guangdong2026_10,
+  guangdong2026_09,
+  guangdong2026_08,
+  guangdong2026_07,
+  guangdong2026_06,
+  guangdong2026_05,
+  guangdong2026_04,
+  guangdong2026_03,
+  guangdong2026_02,
+  guangdong2026_01,
   hunan2026_15,
   hunan2026_14,
   hunan2026_13,
+  hunan2026_12,
+  hunan2026_11,
+  hunan2026_10,
+  hunan2026_09,
+  hunan2026_08,
+  hunan2026_07,
+  hunan2026_06,
+  hunan2026_05,
+  hunan2026_04,
+  hunan2026_03,
+  hunan2026_02,
+  hunan2026_01,
+  shandong2026_18,
+  shandong2026_17,
+  shandong2026_16,
+  shandong2026_15,
+  shandong2026_14,
+  shandong2026_13,
+  shandong2026_12,
+  shandong2026_11,
+  shandong2026_10,
+  shandong2026_09,
+  shandong2026_08,
+  shandong2026_07,
+  shandong2026_06,
+  shandong2026_05,
+  shandong2026_04,
+  shandong2026_03,
+  shandong2026_02,
+  shandong2026_01,
+  jiangsu2026_16,
+  jiangsu2026_15,
+  jiangsu2026_14,
+  jiangsu2026_13,
+  jiangsu2026_12,
+  jiangsu2026_11,
+  jiangsu2026_10,
+  jiangsu2026_09,
+  jiangsu2026_08,
+  jiangsu2026_07,
+  jiangsu2026_06,
+  jiangsu2026_05,
+  jiangsu2026_04,
+  jiangsu2026_03,
+  jiangsu2026_02,
+  jiangsu2026_01,
 ].sort(sortWithHubeiFirst)
 
 export const DEFAULT_GAOKAO_PROBLEM_ID = GAOKAO_PROBLEMS[0].id
