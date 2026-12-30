@@ -17,7 +17,7 @@ export const hubei2024_07: GaokaoProblem = {
   masterModelId: 'model-cyclotron-magnetic',
   difficulty: 5,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2024年高考物理试卷（湖北）（解析卷）.docx',
+  sourcePdf: '高考真题/湖北/2024年高考物理试卷（湖北）（教师版）.pdf',
   sourcePages: 'P5–P7',
   diagramId: 'prob-2024-hubei-07',
   stem:

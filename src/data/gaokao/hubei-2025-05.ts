@@ -17,7 +17,7 @@ export const hubei2025_05: GaokaoProblem = {
   masterModelId: 'model-induction-dual-rods',
   difficulty: 3,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（解析卷）.docx',
+  sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（教师版）.pdf',
   sourcePages: 'P3–P4',
   diagramId: 'prob-2025-hubei-05',
   stem:

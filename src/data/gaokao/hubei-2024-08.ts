@@ -16,7 +16,7 @@ export const hubei2024_08: GaokaoProblem = {
   knowledgeIds: ['electricity-1-0', 'electricity-1-5', 'electricity-1-6'],
   difficulty: 2,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2024年高考物理试卷（湖北）（解析卷）.docx',
+  sourcePdf: '高考真题/湖北/2024年高考物理试卷（湖北）（教师版）.pdf',
   sourcePages: 'P7–P8',
   stem:
     '关于电荷和静电场，下列说法正确的是（ ）\n\nA. 一个与外界没有电荷交换的系统，电荷的代数和保持不变\nB. 电场线与等势面垂直，且由电势低的等势面指向电势高的等势面\nC. 点电荷仅在电场力作用下从静止释放，该点电荷的电势能将减小\nD. 点电荷仅在电场力作用下从静止释放，将从高电势的地方向低电势的地方运动',

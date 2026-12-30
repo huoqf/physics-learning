@@ -19,7 +19,7 @@ export const masterModels: MasterModel[] = [
       '注意地面是否有摩擦 μ2；若 μ2 ≠ 0，木板受滑动摩擦力向左为 f2 = μ2(m+M)g',
       '共速后必须重新受力分析，判断静摩擦力是否超过最大静摩擦力',
     ],
-    relatedProblemIds: ['prob-2025-hubei-15'],
+    relatedProblemIds: ['prob-2025-hubei-15', 'prob-2025-zhejiang-01-08'],
   },
   {
     id: 'model-induction-single-rod',
@@ -39,7 +39,7 @@ export const masterModels: MasterModel[] = [
       '求解电量 q 必须牢记 q = ΔΦ/R = BLx/R，切勿误用 q = It (由于非匀变速运动 I 随时间变化)',
       '焦耳热 Q 可利用能量守恒 Q = W_外 - ΔE_k 进行求解',
     ],
-    relatedProblemIds: ['prob-2024-hubei-15', 'prob-2026-hubei-07', 'prob-2022-hubei-15', 'prob-2021-hubei-16', 'prob-2026-hunan-14', 'prob-2026-shandong-12'],
+    relatedProblemIds: ['prob-2024-hubei-15', 'prob-2026-hubei-07', 'prob-2022-hubei-15', 'prob-2021-hubei-16', 'prob-2026-hunan-14', 'prob-2026-shandong-12', 'prob-2025-hunan-09', 'prob-2025-shandong-18', 'prob-2025-zhejiang-01-19', 'prob-2025-zhejiang-06-17'],
   },
   {
     id: 'model-induction-dual-rods',
@@ -78,7 +78,7 @@ export const masterModels: MasterModel[] = [
       '寻找圆心技巧：两切线垂直线交点，或弦的中垂线与速度垂直线的交点',
       '注意带电粒子的重力是否忽略（微观粒子如电子、质子忽略重力；宏观带电液滴、小球必须计重力）',
     ],
-    relatedProblemIds: ['prob-2025-hubei-14', 'prob-2026-hubei-14', 'prob-2024-hubei-09', 'prob-2026-shandong-18'],
+    relatedProblemIds: ['prob-2025-hubei-14', 'prob-2026-hubei-14', 'prob-2024-hubei-09', 'prob-2026-shandong-18', 'prob-2025-hunan-14', 'prob-2025-shandong-12'],
   },
   {
     id: 'model-vertical-spring',
@@ -116,7 +116,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '竖直方向受重力和支持力，竖直方向动量不守恒！仅水平方向系统不受外力动量守恒。',
     ],
-    relatedProblemIds: ['prob-2023-hubei-01'],
+    relatedProblemIds: ['prob-2023-hubei-01', 'prob-2025-hunan-15', 'prob-2025-shandong-17'],
   },
   {
     id: 'model-conveyor-belt',
@@ -135,7 +135,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '倾斜传送带需比较 tanθ 与 μ 大小：若 μ < tanθ，共速后仍下滑；若 μ ≥ tanθ，共速后随传送带匀速运动。',
     ],
-    relatedProblemIds: ['prob-2024-hubei-14'],
+    relatedProblemIds: ['prob-2024-hubei-14', 'prob-2025-zhejiang-06-16'],
   },
   {
     id: 'model-projectile-motion',
@@ -158,7 +158,7 @@ export const masterModels: MasterModel[] = [
       '平抛在斜面上：当速度方向与斜面平行时，小球距离斜面最远；垂直击中斜面时 vy/vx = cotφ。',
       '斜抛最高点：最高点竖直速度为 0，但合速度等于水平分速度 v₀ cosθ ≠ 0。',
     ],
-    relatedProblemIds: ['prob-2026-hubei-10', 'prob-2024-hubei-03', 'prob-2023-hubei-14', 'prob-2022-hubei-14', 'prob-2021-hubei-15', 'prob-2026-hunan-15', 'prob-2025-hubei-06', 'prob-2026-guangdong-05', 'prob-2026-shandong-17', 'prob-2026-jiangsu-04'],
+    relatedProblemIds: ['prob-2026-hubei-10', 'prob-2024-hubei-03', 'prob-2023-hubei-14', 'prob-2022-hubei-14', 'prob-2021-hubei-15', 'prob-2026-hunan-15', 'prob-2025-hubei-06', 'prob-2026-guangdong-05', 'prob-2026-shandong-17', 'prob-2026-jiangsu-04', 'prob-2025-shandong-10', 'prob-2025-zhejiang-06-03'],
   },
   {
     id: 'model-circular-critical',
@@ -177,7 +177,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '轻杆模型最高点速度可以为 0，弹力可为拉力、支持力或零，需根据 v 与 √(gR) 的大小关系判定。',
     ],
-    relatedProblemIds: ['prob-2026-guangdong-15', 'prob-2026-hubei-09', 'prob-2024-hubei-14', 'prob-2023-hubei-14', 'prob-2021-hubei-15', 'prob-2026-hunan-15', 'prob-2026-hunan-10', 'prob-2026-jiangsu-14'],
+    relatedProblemIds: ['prob-2026-guangdong-15', 'prob-2026-hubei-09', 'prob-2024-hubei-14', 'prob-2023-hubei-14', 'prob-2021-hubei-15', 'prob-2026-hunan-15', 'prob-2026-hunan-10', 'prob-2026-jiangsu-14', 'prob-2025-guangdong-08'],
   },
   {
     id: 'model-gravitational-orbit',
@@ -196,7 +196,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '变轨问题：近地点喷火加速切入椭圆轨道（v > v_圆）；远地点喷火加速切入大圆轨道。',
     ],
-    relatedProblemIds: ['prob-2023-hubei-02', 'prob-2026-hubei-06', 'prob-2025-hubei-02', 'prob-2024-hubei-04', 'prob-2026-hunan-03', 'prob-2026-guangdong-06', 'prob-2026-shandong-04'],
+    relatedProblemIds: ['prob-2023-hubei-02', 'prob-2026-hubei-06', 'prob-2025-hubei-02', 'prob-2024-hubei-04', 'prob-2026-hunan-03', 'prob-2026-guangdong-06', 'prob-2026-shandong-04', 'prob-2025-hunan-04', 'prob-2025-guangdong-05', 'prob-2025-shandong-06', 'prob-2025-zhejiang-01-06', 'prob-2025-zhejiang-06-13'],
   },
   {
     id: 'model-momentum-collision',
@@ -217,7 +217,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '碰撞三原则：动量守恒原则、动能不增加原则、前后位置关系不穿透原则。',
     ],
-    relatedProblemIds: ['prob-2026-hubei-15', 'prob-2024-hubei-14', 'prob-2024-hubei-10', 'prob-2023-hubei-15', 'prob-2022-hubei-16', 'prob-2021-hubei-15', 'prob-2026-guangdong-14', 'prob-2026-hunan-15', 'prob-2026-shandong-11', 'prob-2026-jiangsu-16'],
+    relatedProblemIds: ['prob-2026-hubei-15', 'prob-2024-hubei-14', 'prob-2024-hubei-10', 'prob-2023-hubei-15', 'prob-2022-hubei-16', 'prob-2021-hubei-15', 'prob-2026-guangdong-14', 'prob-2026-hunan-15', 'prob-2026-shandong-11', 'prob-2026-jiangsu-16', 'prob-2025-hunan-10', 'prob-2025-guangdong-07', 'prob-2025-zhejiang-01-18'],
   },
   {
     id: 'model-alternating-field',
@@ -236,7 +236,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '粒子进入电场的时刻不同，运动轨迹与离开电场时的速度方向截然不同，需分类讨论。',
     ],
-    relatedProblemIds: ['prob-2023-hubei-10', 'prob-2026-hubei-04'],
+    relatedProblemIds: ['prob-2023-hubei-10', 'prob-2026-hubei-04', 'prob-2025-guangdong-15'],
   },
   {
     id: 'model-cyclotron-magnetic',
@@ -257,7 +257,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '交变电场周期必须等于粒子在磁场中运动的圆周周期：T_电 = T_磁 = 2πm / (qB)。',
     ],
-    relatedProblemIds: ['prob-2024-hubei-07', 'prob-2023-hubei-15', 'prob-2026-guangdong-10'],
+    relatedProblemIds: ['prob-2024-hubei-07', 'prob-2023-hubei-15', 'prob-2026-guangdong-10', 'prob-2025-guangdong-06', 'prob-2025-zhejiang-01-20', 'prob-2025-zhejiang-06-18'],
   },
   {
     id: 'model-transformer-transmission',
@@ -276,7 +276,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '注意有效值与峰值关系：正弦交变电流 E_m = NBSω，有效值 E = E_m / √2。计算功率和电表读数均用有效值！',
     ],
-    relatedProblemIds: ['prob-2026-hubei-08', 'prob-2025-hubei-08', 'prob-2026-guangdong-03', 'prob-2026-shandong-07', 'prob-2026-jiangsu-02'],
+    relatedProblemIds: ['prob-2026-hubei-08', 'prob-2025-hubei-08', 'prob-2026-guangdong-03', 'prob-2026-shandong-07', 'prob-2026-jiangsu-02', 'prob-2025-hunan-06', 'prob-2025-guangdong-02', 'prob-2025-shandong-14'],
   },
   {
     id: 'model-harmonic-wave',
@@ -297,7 +297,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '机械波传播存在空间周期性（Δx = nλ + x0）与时间周期性（Δt = nT + t0），求解波速需注意多解性。',
     ],
-    relatedProblemIds: ['prob-2023-hubei-07', 'prob-2026-hubei-13', 'prob-2024-hubei-12', 'prob-2026-hunan-04', 'prob-2026-shandong-09'],
+    relatedProblemIds: ['prob-2023-hubei-07', 'prob-2026-hubei-13', 'prob-2024-hubei-12', 'prob-2026-hunan-04', 'prob-2026-shandong-09', 'prob-2025-hunan-07', 'prob-2025-shandong-09', 'prob-2025-zhejiang-01-12'],
   },
   {
     id: 'model-optics-refraction',
@@ -316,7 +316,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '在玻璃砖/三棱镜中，频率更高的紫光折射率 n 更大，临界角 C 更小，传播速度 v 更慢！',
     ],
-    relatedProblemIds: ['prob-2023-hubei-06', 'prob-2025-hubei-13', 'prob-2024-hubei-11', 'prob-2022-hubei-14', 'prob-2026-hunan-13', 'prob-2026-guangdong-09', 'prob-2026-shandong-05'],
+    relatedProblemIds: ['prob-2023-hubei-06', 'prob-2025-hubei-13', 'prob-2024-hubei-11', 'prob-2022-hubei-14', 'prob-2026-hunan-13', 'prob-2026-guangdong-09', 'prob-2026-shandong-05', 'prob-2025-hunan-03', 'prob-2025-guangdong-04', 'prob-2025-shandong-15', 'prob-2025-zhejiang-01-10'],
   },
   {
     id: 'model-gas-thermodynamics',
@@ -335,7 +335,7 @@ export const masterModels: MasterModel[] = [
     examTips: [
       '注意正负号规定：外界对系统做功 W>0，系统吸热 Q>0，内能增加 ΔU>0。活塞封闭气体压强需通过受力平衡求解。',
     ],
-    relatedProblemIds: ['prob-2026-hubei-03', 'prob-2024-hubei-13', 'prob-2023-hubei-13', 'prob-2021-hubei-14', 'prob-2026-guangdong-13', 'prob-2025-hubei-03', 'prob-2026-hunan-07', 'prob-2026-shandong-15', 'prob-2026-jiangsu-13'],
+    relatedProblemIds: ['prob-2026-hubei-03', 'prob-2024-hubei-13', 'prob-2023-hubei-13', 'prob-2021-hubei-14', 'prob-2026-guangdong-13', 'prob-2025-hubei-03', 'prob-2026-hunan-07', 'prob-2026-shandong-15', 'prob-2026-jiangsu-13', 'prob-2025-hunan-13', 'prob-2025-guangdong-13', 'prob-2025-shandong-16', 'prob-2025-zhejiang-01-17', 'prob-2025-zhejiang-06-15'],
   },
   {
     id: 'model-photoelectric',
@@ -357,7 +357,7 @@ export const masterModels: MasterModel[] = [
       '光子能量 hν 决定能否发生光电效应；入射光强决定饱和光电流 Im 大小。',
       'Ekm-ν 图像斜率为普朗克常数 h，所有金属图像彼此平行；横轴截距为截止频率 ν₀，纵轴截距负值为逸出功 -W₀。',
     ],
-    relatedProblemIds: ['prob-2026-hubei-02'],
+    relatedProblemIds: ['prob-2026-hubei-02', 'prob-2025-guangdong-03', 'prob-2025-shandong-01', 'prob-2025-zhejiang-01-11'],
   },
   {
     id: 'model-bohr-transition',
@@ -402,6 +402,6 @@ export const masterModels: MasterModel[] = [
       '接近过程中库仑斥力增大 → 加速度增大、动能减小、电势能增大；最近距离处沿径向速度减为零。',
       '核式结构结论：原子核体积极小，集中了原子的几乎全部质量与全部正电荷，从而否定了汤姆孙枣糕模型。',
     ],
-    relatedProblemIds: ['prob-2023-hubei-01'],
+    relatedProblemIds: ['prob-2023-hubei-01', 'prob-2025-zhejiang-06-08'],
   },
 ]

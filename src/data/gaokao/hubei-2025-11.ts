@@ -16,7 +16,7 @@ export const hubei2025_11: GaokaoProblem = {
   knowledgeIds: ['experiment-1-2', 'electricity-2-3', 'electricity-2-5'],
   difficulty: 3,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（解析卷）.docx',
+  sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（教师版）.pdf',
   sourcePages: 'P10–P12',
   diagramId: 'prob-2025-hubei-11',
   stem:

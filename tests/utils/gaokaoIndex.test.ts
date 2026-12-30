@@ -28,6 +28,20 @@ describe('高考真题三维度索引与湖北最高优先级排序', () => {
     expect(provinces.lastIndexOf('山东')).toBeLessThan(provinces.indexOf('江苏'))
   })
 
+  it('同年同省双卷按卷别倒序（6月→1月），卷内题号升序', () => {
+    const groups = groupProblemsByYear(GAOKAO_PROBLEMS)
+    const y2025 = groups.find((g) => g.key === 'year-2025')
+    expect(y2025).toBeDefined()
+    const zhejiang = y2025!.problems.filter((p) => p.province === '浙江')
+    expect(zhejiang).toHaveLength(38)
+    const papers = zhejiang.map((p) => p.paper)
+    expect(papers.lastIndexOf('浙江卷（6月）')).toBeLessThan(papers.indexOf('浙江卷（1月）'))
+    for (const paper of ['浙江卷（6月）', '浙江卷（1月）']) {
+      const nums = zhejiang.filter((p) => p.paper === paper).map((p) => p.questionNumber)
+      expect(nums).toEqual([...nums].sort((a, b) => a - b))
+    }
+  })
+
   it('按知识点专题分组并支持按省份/题型/知识点组合筛选', () => {
     const groups = groupProblemsByTopic(GAOKAO_PROBLEMS)
     expect(groups.length).toBeGreaterThanOrEqual(3)

@@ -17,7 +17,7 @@ export const hubei2024_12: GaokaoProblem = {
   masterModelId: 'model-harmonic-wave',
   difficulty: 3,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2024年高考物理试卷（湖北）（解析卷）.docx',
+  sourcePdf: '高考真题/湖北/2024年高考物理试卷（湖北）（教师版）.pdf',
   sourcePages: 'P12–P14',
   diagramId: 'prob-2024-hubei-12',
   stem:

@@ -180,11 +180,12 @@ export function getTopicSummaries(
   })).filter((item) => item.count > 0)
 }
 
-/** 通用排序：湖北永远置顶 → 年份倒序 → 题号升序 */
+/** 通用排序：湖北永远置顶 → 年份倒序 → 同年双卷倒序（如 6月 → 1月） → 题号升序 */
 export function sortWithHubeiFirst(a: GaokaoProblem, b: GaokaoProblem): number {
   const provDiff = PROVINCE_PRIORITY[a.province] - PROVINCE_PRIORITY[b.province]
   if (provDiff !== 0) return provDiff
   if (a.year !== b.year) return b.year - a.year
+  if (a.paper !== b.paper) return b.paper.localeCompare(a.paper, 'zh-CN')
   return a.questionNumber - b.questionNumber
 }
 

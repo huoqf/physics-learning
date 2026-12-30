@@ -16,7 +16,7 @@ export const hubei2024_06: GaokaoProblem = {
   knowledgeIds: ['mechanics-3-5', 'mechanics-3-method-1', 'mechanics-4-method-1'],
   difficulty: 3,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2024年高考物理试卷（湖北）（解析卷）.docx',
+  sourcePdf: '高考真题/湖北/2024年高考物理试卷（湖北）（教师版）.pdf',
   sourcePages: 'P4–P5',
   diagramId: 'prob-2024-hubei-06',
   stem:

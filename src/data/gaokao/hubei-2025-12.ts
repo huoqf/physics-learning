@@ -16,7 +16,7 @@ export const hubei2025_12: GaokaoProblem = {
   knowledgeIds: ['experiment-1-1', 'experiment-2-2', 'mechanics-7-5'],
   difficulty: 4,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（解析卷）.docx',
+  sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（教师版）.pdf',
   sourcePages: 'P12–P14',
   diagramId: 'prob-2025-hubei-12',
   stem:

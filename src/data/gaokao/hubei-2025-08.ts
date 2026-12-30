@@ -17,7 +17,7 @@ export const hubei2025_08: GaokaoProblem = {
   masterModelId: 'model-transformer-transmission',
   difficulty: 3,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（解析卷）.docx',
+  sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（教师版）.pdf',
   sourcePages: 'P6–P8',
   diagramId: 'prob-2025-hubei-08',
   stem:

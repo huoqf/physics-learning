@@ -9,7 +9,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-mechanics-experiment-base'],
-    problemIds: ['prob-2026-hubei-12', 'prob-2025-hubei-12', 'prob-2024-hubei-12', 'prob-2023-hubei-11', 'prob-2026-guangdong-11', 'prob-2026-shandong-13'],
+    problemIds: ['prob-2026-hubei-12', 'prob-2025-hubei-12', 'prob-2024-hubei-12', 'prob-2023-hubei-11', 'prob-2026-guangdong-11', 'prob-2026-shandong-13', 'prob-2025-guangdong-11', 'prob-2025-hunan-11', 'prob-2025-zhejiang-01-14'],
     prerequisites: [],
   },
   {
@@ -19,7 +19,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-experiment-newton-second'],
-    problemIds: ['prob-2026-hubei-12'],
+    problemIds: ['prob-2026-hubei-12', 'prob-2025-shandong-13', 'prob-2025-zhejiang-01-14'],
     prerequisites: ['experiment-1-1'],
   },
   {
@@ -39,7 +39,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-experiment-momentum'],
-    problemIds: [],
+    problemIds: ['prob-2025-guangdong-11'],
     prerequisites: ['experiment-1-1'],
   },
   {
@@ -49,7 +49,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-experiment-pendulum'],
-    problemIds: ['prob-2026-hunan-11'],
+    problemIds: ['prob-2026-hunan-11', 'prob-2025-zhejiang-06-14'],
     prerequisites: ['experiment-1-1'],
   },
 
@@ -61,7 +61,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-experiment-er'],
-    problemIds: ['prob-2025-hubei-11', 'prob-2023-hubei-12'],
+    problemIds: ['prob-2025-hubei-11', 'prob-2023-hubei-12', 'prob-2025-zhejiang-06-14'],
     prerequisites: [],
   },
   {
@@ -71,7 +71,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-experiment-resistivity'],
-    problemIds: ['prob-2026-hubei-11', 'prob-2026-guangdong-12'],
+    problemIds: ['prob-2026-hubei-11', 'prob-2026-guangdong-12', 'prob-2025-hunan-12'],
     prerequisites: ['experiment-1-2'],
   },
   {
@@ -91,7 +91,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-multimeter'],
-    problemIds: [],
+    problemIds: ['prob-2025-hunan-12'],
     prerequisites: ['experiment-1-2'],
   },
 

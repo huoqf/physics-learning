@@ -85,6 +85,21 @@ import { guangdong2026_04 } from './guangdong-2026-04'
 import { guangdong2026_03 } from './guangdong-2026-03'
 import { guangdong2026_02 } from './guangdong-2026-02'
 import { guangdong2026_01 } from './guangdong-2026-01'
+import { guangdong2025_15 } from './guangdong-2025-15'
+import { guangdong2025_14 } from './guangdong-2025-14'
+import { guangdong2025_13 } from './guangdong-2025-13'
+import { guangdong2025_12 } from './guangdong-2025-12'
+import { guangdong2025_11 } from './guangdong-2025-11'
+import { guangdong2025_10 } from './guangdong-2025-10'
+import { guangdong2025_09 } from './guangdong-2025-09'
+import { guangdong2025_08 } from './guangdong-2025-08'
+import { guangdong2025_07 } from './guangdong-2025-07'
+import { guangdong2025_06 } from './guangdong-2025-06'
+import { guangdong2025_05 } from './guangdong-2025-05'
+import { guangdong2025_04 } from './guangdong-2025-04'
+import { guangdong2025_03 } from './guangdong-2025-03'
+import { guangdong2025_02 } from './guangdong-2025-02'
+import { guangdong2025_01 } from './guangdong-2025-01'
 import { hunan2026_15 } from './hunan-2026-15'
 import { hunan2026_14 } from './hunan-2026-14'
 import { hunan2026_13 } from './hunan-2026-13'
@@ -100,6 +115,21 @@ import { hunan2026_04 } from './hunan-2026-04'
 import { hunan2026_03 } from './hunan-2026-03'
 import { hunan2026_02 } from './hunan-2026-02'
 import { hunan2026_01 } from './hunan-2026-01'
+import { hunan2025_15 } from './hunan-2025-15'
+import { hunan2025_14 } from './hunan-2025-14'
+import { hunan2025_13 } from './hunan-2025-13'
+import { hunan2025_12 } from './hunan-2025-12'
+import { hunan2025_11 } from './hunan-2025-11'
+import { hunan2025_10 } from './hunan-2025-10'
+import { hunan2025_09 } from './hunan-2025-09'
+import { hunan2025_08 } from './hunan-2025-08'
+import { hunan2025_07 } from './hunan-2025-07'
+import { hunan2025_06 } from './hunan-2025-06'
+import { hunan2025_05 } from './hunan-2025-05'
+import { hunan2025_04 } from './hunan-2025-04'
+import { hunan2025_03 } from './hunan-2025-03'
+import { hunan2025_02 } from './hunan-2025-02'
+import { hunan2025_01 } from './hunan-2025-01'
 import { shandong2026_18 } from './shandong-2026-18'
 import { shandong2026_17 } from './shandong-2026-17'
 import { shandong2026_16 } from './shandong-2026-16'
@@ -118,6 +148,62 @@ import { shandong2026_04 } from './shandong-2026-04'
 import { shandong2026_03 } from './shandong-2026-03'
 import { shandong2026_02 } from './shandong-2026-02'
 import { shandong2026_01 } from './shandong-2026-01'
+import { shandong2025_18 } from './shandong-2025-18'
+import { shandong2025_17 } from './shandong-2025-17'
+import { shandong2025_16 } from './shandong-2025-16'
+import { shandong2025_15 } from './shandong-2025-15'
+import { shandong2025_14 } from './shandong-2025-14'
+import { shandong2025_13 } from './shandong-2025-13'
+import { shandong2025_12 } from './shandong-2025-12'
+import { shandong2025_11 } from './shandong-2025-11'
+import { shandong2025_10 } from './shandong-2025-10'
+import { shandong2025_09 } from './shandong-2025-09'
+import { shandong2025_08 } from './shandong-2025-08'
+import { shandong2025_07 } from './shandong-2025-07'
+import { shandong2025_06 } from './shandong-2025-06'
+import { shandong2025_05 } from './shandong-2025-05'
+import { shandong2025_04 } from './shandong-2025-04'
+import { shandong2025_03 } from './shandong-2025-03'
+import { shandong2025_02 } from './shandong-2025-02'
+import { shandong2025_01 } from './shandong-2025-01'
+import { zhejiang2025_06_18 } from './zhejiang-2025-06-18'
+import { zhejiang2025_06_17 } from './zhejiang-2025-06-17'
+import { zhejiang2025_06_16 } from './zhejiang-2025-06-16'
+import { zhejiang2025_06_15 } from './zhejiang-2025-06-15'
+import { zhejiang2025_06_14 } from './zhejiang-2025-06-14'
+import { zhejiang2025_06_13 } from './zhejiang-2025-06-13'
+import { zhejiang2025_06_12 } from './zhejiang-2025-06-12'
+import { zhejiang2025_06_11 } from './zhejiang-2025-06-11'
+import { zhejiang2025_06_10 } from './zhejiang-2025-06-10'
+import { zhejiang2025_06_09 } from './zhejiang-2025-06-09'
+import { zhejiang2025_06_08 } from './zhejiang-2025-06-08'
+import { zhejiang2025_06_07 } from './zhejiang-2025-06-07'
+import { zhejiang2025_06_06 } from './zhejiang-2025-06-06'
+import { zhejiang2025_06_05 } from './zhejiang-2025-06-05'
+import { zhejiang2025_06_04 } from './zhejiang-2025-06-04'
+import { zhejiang2025_06_03 } from './zhejiang-2025-06-03'
+import { zhejiang2025_06_02 } from './zhejiang-2025-06-02'
+import { zhejiang2025_06_01 } from './zhejiang-2025-06-01'
+import { zhejiang2025_01_20 } from './zhejiang-2025-01-20'
+import { zhejiang2025_01_19 } from './zhejiang-2025-01-19'
+import { zhejiang2025_01_18 } from './zhejiang-2025-01-18'
+import { zhejiang2025_01_17 } from './zhejiang-2025-01-17'
+import { zhejiang2025_01_16 } from './zhejiang-2025-01-16'
+import { zhejiang2025_01_15 } from './zhejiang-2025-01-15'
+import { zhejiang2025_01_14 } from './zhejiang-2025-01-14'
+import { zhejiang2025_01_13 } from './zhejiang-2025-01-13'
+import { zhejiang2025_01_12 } from './zhejiang-2025-01-12'
+import { zhejiang2025_01_11 } from './zhejiang-2025-01-11'
+import { zhejiang2025_01_10 } from './zhejiang-2025-01-10'
+import { zhejiang2025_01_09 } from './zhejiang-2025-01-09'
+import { zhejiang2025_01_08 } from './zhejiang-2025-01-08'
+import { zhejiang2025_01_07 } from './zhejiang-2025-01-07'
+import { zhejiang2025_01_06 } from './zhejiang-2025-01-06'
+import { zhejiang2025_01_05 } from './zhejiang-2025-01-05'
+import { zhejiang2025_01_04 } from './zhejiang-2025-01-04'
+import { zhejiang2025_01_03 } from './zhejiang-2025-01-03'
+import { zhejiang2025_01_02 } from './zhejiang-2025-01-02'
+import { zhejiang2025_01_01 } from './zhejiang-2025-01-01'
 import { jiangsu2026_16 } from './jiangsu-2026-16'
 import { jiangsu2026_15 } from './jiangsu-2026-15'
 import { jiangsu2026_14 } from './jiangsu-2026-14'
@@ -221,6 +307,21 @@ export const GAOKAO_PROBLEMS: readonly GaokaoProblem[] = [
   guangdong2026_03,
   guangdong2026_02,
   guangdong2026_01,
+  guangdong2025_15,
+  guangdong2025_14,
+  guangdong2025_13,
+  guangdong2025_12,
+  guangdong2025_11,
+  guangdong2025_10,
+  guangdong2025_09,
+  guangdong2025_08,
+  guangdong2025_07,
+  guangdong2025_06,
+  guangdong2025_05,
+  guangdong2025_04,
+  guangdong2025_03,
+  guangdong2025_02,
+  guangdong2025_01,
   hunan2026_15,
   hunan2026_14,
   hunan2026_13,
@@ -236,6 +337,21 @@ export const GAOKAO_PROBLEMS: readonly GaokaoProblem[] = [
   hunan2026_03,
   hunan2026_02,
   hunan2026_01,
+  hunan2025_15,
+  hunan2025_14,
+  hunan2025_13,
+  hunan2025_12,
+  hunan2025_11,
+  hunan2025_10,
+  hunan2025_09,
+  hunan2025_08,
+  hunan2025_07,
+  hunan2025_06,
+  hunan2025_05,
+  hunan2025_04,
+  hunan2025_03,
+  hunan2025_02,
+  hunan2025_01,
   shandong2026_18,
   shandong2026_17,
   shandong2026_16,
@@ -254,6 +370,62 @@ export const GAOKAO_PROBLEMS: readonly GaokaoProblem[] = [
   shandong2026_03,
   shandong2026_02,
   shandong2026_01,
+  shandong2025_18,
+  shandong2025_17,
+  shandong2025_16,
+  shandong2025_15,
+  shandong2025_14,
+  shandong2025_13,
+  shandong2025_12,
+  shandong2025_11,
+  shandong2025_10,
+  shandong2025_09,
+  shandong2025_08,
+  shandong2025_07,
+  shandong2025_06,
+  shandong2025_05,
+  shandong2025_04,
+  shandong2025_03,
+  shandong2025_02,
+  shandong2025_01,
+  zhejiang2025_06_18,
+  zhejiang2025_06_17,
+  zhejiang2025_06_16,
+  zhejiang2025_06_15,
+  zhejiang2025_06_14,
+  zhejiang2025_06_13,
+  zhejiang2025_06_12,
+  zhejiang2025_06_11,
+  zhejiang2025_06_10,
+  zhejiang2025_06_09,
+  zhejiang2025_06_08,
+  zhejiang2025_06_07,
+  zhejiang2025_06_06,
+  zhejiang2025_06_05,
+  zhejiang2025_06_04,
+  zhejiang2025_06_03,
+  zhejiang2025_06_02,
+  zhejiang2025_06_01,
+  zhejiang2025_01_20,
+  zhejiang2025_01_19,
+  zhejiang2025_01_18,
+  zhejiang2025_01_17,
+  zhejiang2025_01_16,
+  zhejiang2025_01_15,
+  zhejiang2025_01_14,
+  zhejiang2025_01_13,
+  zhejiang2025_01_12,
+  zhejiang2025_01_11,
+  zhejiang2025_01_10,
+  zhejiang2025_01_09,
+  zhejiang2025_01_08,
+  zhejiang2025_01_07,
+  zhejiang2025_01_06,
+  zhejiang2025_01_05,
+  zhejiang2025_01_04,
+  zhejiang2025_01_03,
+  zhejiang2025_01_02,
+  zhejiang2025_01_01,
   jiangsu2026_16,
   jiangsu2026_15,
   jiangsu2026_14,

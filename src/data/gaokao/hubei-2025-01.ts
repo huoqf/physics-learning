@@ -16,7 +16,7 @@ export const hubei2025_01: GaokaoProblem = {
   knowledgeIds: ['nuclear-1-2', 'nuclear-1-4'],
   difficulty: 1,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（解析卷）.docx',
+  sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（教师版）.pdf',
   sourcePages: 'P1',
   stem:
     'PET（正电子发射断层成像）是核医学科重要的影像学诊断工具，其检查原理是将含放射性同位素（如 ${}_{9}^{18}\\text{F}$）的物质注入人体参与人体代谢，从而达到诊断的目的。${}_{9}^{18}\\text{F}$ 的衰变方程为 ${}_{9}^{18}\\text{F} \\to \\text{X} + {}_{+1}^{0}\\text{e} + {}_{0}^{0}\\nu$，其中 ${}_{0}^{0}\\nu$ 是中微子。已知 ${}_{9}^{18}\\text{F}$ 的半衰期是 $110\\text{ min}$。下列说法正确的是（　　）\n\n' +

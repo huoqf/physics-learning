@@ -17,7 +17,7 @@ export const hubei2025_02: GaokaoProblem = {
   masterModelId: 'model-gravitational-orbit',
   difficulty: 1,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（解析卷）.docx',
+  sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（教师版）.pdf',
   sourcePages: 'P2',
   stem:
     '甲、乙两行星绕某恒星做圆周运动，甲的轨道半径比乙的小。忽略两行星之间的万有引力作用，下列说法正确的是（　　）\n\n' +
