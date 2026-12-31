@@ -197,6 +197,21 @@ import {
   Prob2025Zhejiang0617Diagram,
   Prob2025Zhejiang0618Diagram,
 } from './Gaokao2025ZhejiangJunDiagrams'
+import {
+  Prob2025Jiangsu02Diagram,
+  Prob2025Jiangsu03Diagram,
+  Prob2025Jiangsu04Diagram,
+  Prob2025Jiangsu05Diagram,
+  Prob2025Jiangsu06Diagram,
+  Prob2025Jiangsu07Diagram,
+  Prob2025Jiangsu08Diagram,
+  Prob2025Jiangsu09Diagram,
+  Prob2025Jiangsu10Diagram,
+  Prob2025Jiangsu11Diagram,
+  Prob2025Jiangsu13Diagram,
+  Prob2025Jiangsu14Diagram,
+  Prob2025Jiangsu15Diagram,
+} from './Gaokao2025JiangsuDiagrams'
 
 export type { ProblemDiagramProps }
 
@@ -386,6 +401,19 @@ export const problemDiagramRegistry: Record<string, React.FC<ProblemDiagramProps
   'prob-2025-zhejiang-06-16': Prob2025Zhejiang0616Diagram,
   'prob-2025-zhejiang-06-17': Prob2025Zhejiang0617Diagram,
   'prob-2025-zhejiang-06-18': Prob2025Zhejiang0618Diagram,
+  'prob-2025-jiangsu-02': Prob2025Jiangsu02Diagram,
+  'prob-2025-jiangsu-03': Prob2025Jiangsu03Diagram,
+  'prob-2025-jiangsu-04': Prob2025Jiangsu04Diagram,
+  'prob-2025-jiangsu-05': Prob2025Jiangsu05Diagram,
+  'prob-2025-jiangsu-06': Prob2025Jiangsu06Diagram,
+  'prob-2025-jiangsu-07': Prob2025Jiangsu07Diagram,
+  'prob-2025-jiangsu-08': Prob2025Jiangsu08Diagram,
+  'prob-2025-jiangsu-09': Prob2025Jiangsu09Diagram,
+  'prob-2025-jiangsu-10': Prob2025Jiangsu10Diagram,
+  'prob-2025-jiangsu-11': Prob2025Jiangsu11Diagram,
+  'prob-2025-jiangsu-13': Prob2025Jiangsu13Diagram,
+  'prob-2025-jiangsu-14': Prob2025Jiangsu14Diagram,
+  'prob-2025-jiangsu-15': Prob2025Jiangsu15Diagram,
 }
 
 export function getProblemDiagram(

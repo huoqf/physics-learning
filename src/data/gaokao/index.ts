@@ -220,6 +220,21 @@ import { jiangsu2026_04 } from './jiangsu-2026-04'
 import { jiangsu2026_03 } from './jiangsu-2026-03'
 import { jiangsu2026_02 } from './jiangsu-2026-02'
 import { jiangsu2026_01 } from './jiangsu-2026-01'
+import { jiangsu2025_15 } from './jiangsu-2025-15'
+import { jiangsu2025_14 } from './jiangsu-2025-14'
+import { jiangsu2025_13 } from './jiangsu-2025-13'
+import { jiangsu2025_12 } from './jiangsu-2025-12'
+import { jiangsu2025_11 } from './jiangsu-2025-11'
+import { jiangsu2025_10 } from './jiangsu-2025-10'
+import { jiangsu2025_09 } from './jiangsu-2025-09'
+import { jiangsu2025_08 } from './jiangsu-2025-08'
+import { jiangsu2025_07 } from './jiangsu-2025-07'
+import { jiangsu2025_06 } from './jiangsu-2025-06'
+import { jiangsu2025_05 } from './jiangsu-2025-05'
+import { jiangsu2025_04 } from './jiangsu-2025-04'
+import { jiangsu2025_03 } from './jiangsu-2025-03'
+import { jiangsu2025_02 } from './jiangsu-2025-02'
+import { jiangsu2025_01 } from './jiangsu-2025-01'
 import { sortWithHubeiFirst } from '@/utils/gaokao/gaokaoIndex'
 
 export { PDF_ARCHIVE_CATALOG } from './archiveCatalog'
@@ -442,6 +457,21 @@ export const GAOKAO_PROBLEMS: readonly GaokaoProblem[] = [
   jiangsu2026_03,
   jiangsu2026_02,
   jiangsu2026_01,
+  jiangsu2025_15,
+  jiangsu2025_14,
+  jiangsu2025_13,
+  jiangsu2025_12,
+  jiangsu2025_11,
+  jiangsu2025_10,
+  jiangsu2025_09,
+  jiangsu2025_08,
+  jiangsu2025_07,
+  jiangsu2025_06,
+  jiangsu2025_05,
+  jiangsu2025_04,
+  jiangsu2025_03,
+  jiangsu2025_02,
+  jiangsu2025_01,
 ].sort(sortWithHubeiFirst)
 
 export const DEFAULT_GAOKAO_PROBLEM_ID = GAOKAO_PROBLEMS[0].id
