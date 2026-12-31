@@ -38,7 +38,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'core',
     animationIds: ['anim-acceleration'],
-    problemIds: ['prob-2026-hubei-04', 'prob-2026-hunan-01'],
+    problemIds: ['prob-2026-hubei-04', 'prob-2026-hunan-01', 'prob-2025-jiangsu-01', 'prob-2023-hubei-08'],
     prerequisites: ['mechanics-1-3'],
   },
   {
@@ -48,7 +48,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'gaokao',
     animationIds: ['anim-uniform-acceleration'],
-    problemIds: ['prob-2025-hubei-07', 'prob-2026-guangdong-04'],
+    problemIds: ['prob-2025-hubei-07', 'prob-2026-guangdong-04', 'prob-2025-jiangsu-01'],
     prerequisites: ['mechanics-1-4'],
   },
   {
@@ -118,7 +118,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'gaokao',
     animationIds: ['anim-friction'],
-    problemIds: ['prob-2023-hubei-09', 'prob-2023-hubei-11', 'prob-2026-shandong-13', 'prob-2025-shandong-08'],
+    problemIds: ['prob-2023-hubei-09', 'prob-2023-hubei-11', 'prob-2026-shandong-13', 'prob-2025-shandong-08', 'prob-2025-jiangsu-10'],
     prerequisites: ['mechanics-3-1'],
   },
   {
@@ -138,7 +138,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'core',
     animationIds: ['anim-equilibrium'],
-    problemIds: ['prob-2026-hubei-05', 'prob-2024-hubei-06', 'prob-2023-hubei-13', 'prob-2022-hubei-16', 'prob-2026-hunan-09', 'prob-2026-shandong-08', 'prob-2025-guangdong-10', 'prob-2025-hunan-05', 'prob-2025-hunan-11', 'prob-2025-shandong-11', 'prob-2025-zhejiang-01-03', 'prob-2025-zhejiang-01-05'],
+    problemIds: ['prob-2026-hubei-05', 'prob-2024-hubei-06', 'prob-2023-hubei-13', 'prob-2022-hubei-16', 'prob-2026-hunan-09', 'prob-2026-shandong-08', 'prob-2025-guangdong-10', 'prob-2025-hunan-05', 'prob-2025-hunan-11', 'prob-2025-shandong-11', 'prob-2025-zhejiang-01-03', 'prob-2025-zhejiang-01-05', 'prob-2023-hubei-11'],
     prerequisites: ['mechanics-3-4'],
   },
   {
@@ -228,7 +228,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'hard',
     animationIds: ['anim-block-board'],
-    problemIds: ['prob-2025-hubei-15', 'prob-2025-zhejiang-01-08'],
+    problemIds: ['prob-2025-hubei-15', 'prob-2025-zhejiang-01-08', 'prob-2025-jiangsu-10'],
     prerequisites: ['mechanics-4-2', 'mechanics-3-3'],
   },
   {
@@ -248,7 +248,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'gaokao',
     animationIds: ['anim-system-isolated'],
-    problemIds: ['prob-2026-hunan-09'],
+    problemIds: ['prob-2026-hunan-09', 'prob-2024-hubei-06'],
     prerequisites: ['mechanics-4-5'],
     animationParams: { modelType: 0, analysisView: 0 },
   },
@@ -259,7 +259,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'core',
     animationIds: [],
-    problemIds: ['prob-2025-guangdong-15'],
+    problemIds: ['prob-2025-guangdong-15', 'prob-2025-jiangsu-04', 'prob-2026-hubei-10'],
     prerequisites: ['mechanics-2-1'],
   },
   {
@@ -279,7 +279,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'gaokao',
     animationIds: ['anim-oblique-throw'],
-    problemIds: ['prob-2026-hubei-10', 'prob-2026-hunan-15', 'prob-2025-hubei-06', 'prob-2023-hubei-10', 'prob-2025-hunan-15', 'prob-2025-zhejiang-01-18'],
+    problemIds: ['prob-2026-hubei-10', 'prob-2026-hunan-15', 'prob-2025-hubei-06', 'prob-2023-hubei-10', 'prob-2025-hunan-15', 'prob-2025-zhejiang-01-18', 'prob-2025-jiangsu-13'],
     prerequisites: ['mechanics-5-2'],
   },
   {
@@ -289,7 +289,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'gaokao',
     animationIds: ['anim-circular-motion'],
-    problemIds: ['prob-2026-guangdong-08', 'prob-2026-shandong-17', 'prob-2025-guangdong-14', 'prob-2025-shandong-10'],
+    problemIds: ['prob-2026-guangdong-08', 'prob-2026-shandong-17', 'prob-2025-guangdong-14', 'prob-2025-shandong-10', 'prob-2025-jiangsu-04'],
     prerequisites: ['mechanics-5-1'],
   },
   {
@@ -299,7 +299,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'gaokao',
     animationIds: ['anim-centripetal'],
-    problemIds: ['prob-2026-hunan-10', 'prob-2026-guangdong-08', 'prob-2026-jiangsu-14', 'prob-2025-guangdong-08', 'prob-2025-shandong-04'],
+    problemIds: ['prob-2026-hunan-10', 'prob-2026-guangdong-08', 'prob-2026-jiangsu-14', 'prob-2025-guangdong-08', 'prob-2025-shandong-04', 'prob-2026-hubei-09'],
     prerequisites: ['mechanics-5-4'],
   },
   {
@@ -399,7 +399,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'basic',
     animationIds: ['anim-work'],
-    problemIds: ['prob-2025-guangdong-14', 'prob-2025-guangdong-15', 'prob-2025-zhejiang-01-01'],
+    problemIds: ['prob-2025-guangdong-14', 'prob-2025-guangdong-15', 'prob-2025-zhejiang-01-01', 'prob-2023-hubei-09'],
     prerequisites: ['mechanics-5-5'],
   },
   {
@@ -419,7 +419,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'gaokao',
     animationIds: ['anim-kinetic-energy'],
-    problemIds: ['prob-2023-hubei-14', 'prob-2026-shandong-10', 'prob-2025-guangdong-06', 'prob-2025-guangdong-14', 'prob-2025-hunan-10', 'prob-2025-zhejiang-01-18', 'prob-2025-zhejiang-01-19', 'prob-2025-zhejiang-06-06'],
+    problemIds: ['prob-2023-hubei-14', 'prob-2026-shandong-10', 'prob-2025-guangdong-06', 'prob-2025-guangdong-14', 'prob-2025-hunan-10', 'prob-2025-zhejiang-01-18', 'prob-2025-zhejiang-01-19', 'prob-2025-zhejiang-06-06', 'prob-2024-hubei-10'],
     prerequisites: ['mechanics-7-1'],
   },
   {
@@ -439,7 +439,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'gaokao',
     animationIds: ['anim-energy-conservation'],
-    problemIds: ['prob-2026-hubei-15', 'prob-2024-hubei-15', 'prob-2026-guangdong-15', 'prob-2024-hubei-14', 'prob-2022-hubei-16', 'prob-2021-hubei-15', 'prob-2026-guangdong-14', 'prob-2026-hunan-15', 'prob-2025-hubei-12', 'prob-2025-hunan-15'],
+    problemIds: ['prob-2026-hubei-15', 'prob-2024-hubei-15', 'prob-2026-guangdong-15', 'prob-2024-hubei-14', 'prob-2022-hubei-16', 'prob-2021-hubei-15', 'prob-2026-guangdong-14', 'prob-2026-hunan-15', 'prob-2025-hubei-12', 'prob-2025-hunan-15', 'prob-2025-jiangsu-11', 'prob-2026-hubei-09', 'prob-2026-hubei-10'],
     prerequisites: ['mechanics-7-4'],
   },
   {
@@ -501,7 +501,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'gaokao',
     animationIds: ['anim-impulse'],
-    problemIds: ['prob-2026-hunan-14', 'prob-2026-hunan-10', 'prob-2026-guangdong-11', 'prob-2026-jiangsu-11', 'prob-2025-guangdong-10', 'prob-2025-hunan-09', 'prob-2025-shandong-18', 'prob-2025-zhejiang-06-09', 'prob-2025-zhejiang-06-17'],
+    problemIds: ['prob-2026-hunan-14', 'prob-2026-hunan-10', 'prob-2026-guangdong-11', 'prob-2026-jiangsu-11', 'prob-2025-guangdong-10', 'prob-2025-hunan-09', 'prob-2025-shandong-18', 'prob-2025-zhejiang-06-09', 'prob-2025-zhejiang-06-17', 'prob-2026-hubei-07'],
     prerequisites: ['mechanics-8-2'],
   },
   {
@@ -511,7 +511,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'gaokao',
     animationIds: ['anim-momentum-conservation'],
-    problemIds: ['prob-2023-hubei-15', 'prob-2022-hubei-16', 'prob-2026-guangdong-14', 'prob-2026-hunan-15', 'prob-2026-shandong-17', 'prob-2026-jiangsu-16', 'prob-2025-guangdong-07', 'prob-2025-hunan-10', 'prob-2025-hunan-15', 'prob-2025-shandong-06', 'prob-2025-shandong-17', 'prob-2025-zhejiang-01-08', 'prob-2025-zhejiang-06-17'],
+    problemIds: ['prob-2023-hubei-15', 'prob-2022-hubei-16', 'prob-2026-guangdong-14', 'prob-2026-hunan-15', 'prob-2026-shandong-17', 'prob-2026-jiangsu-16', 'prob-2025-guangdong-07', 'prob-2025-hunan-10', 'prob-2025-hunan-15', 'prob-2025-shandong-06', 'prob-2025-shandong-17', 'prob-2025-zhejiang-01-08', 'prob-2025-zhejiang-06-17', 'prob-2025-jiangsu-14', 'prob-2024-hubei-10'],
     prerequisites: ['mechanics-8-3'],
   },
   {
@@ -521,7 +521,7 @@ export const mechanicsKnowledge: KnowledgeNode[] = [
     module: 'mechanics',
     importance: 'hard',
     animationIds: ['anim-collision'],
-    problemIds: ['prob-2026-hubei-15', 'prob-2025-hubei-15', 'prob-2024-hubei-14', 'prob-2023-hubei-15', 'prob-2021-hubei-15', 'prob-2026-shandong-11', 'prob-2026-jiangsu-16', 'prob-2025-guangdong-07', 'prob-2025-guangdong-11', 'prob-2025-hunan-10', 'prob-2025-zhejiang-01-08', 'prob-2025-zhejiang-01-18'],
+    problemIds: ['prob-2026-hubei-15', 'prob-2025-hubei-15', 'prob-2024-hubei-14', 'prob-2023-hubei-15', 'prob-2021-hubei-15', 'prob-2026-shandong-11', 'prob-2026-jiangsu-16', 'prob-2025-guangdong-07', 'prob-2025-guangdong-11', 'prob-2025-hunan-10', 'prob-2025-zhejiang-01-08', 'prob-2025-zhejiang-01-18', 'prob-2025-jiangsu-14'],
     prerequisites: ['mechanics-8-4'],
   },
   {

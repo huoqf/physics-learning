@@ -38,7 +38,7 @@ export const waveOpticsKnowledge: KnowledgeNode[] = [
     module: 'wave-optics',
     importance: 'gaokao',
     animationIds: ['anim-laser'],
-    problemIds: [],
+    problemIds: ['prob-2025-jiangsu-07'],
     prerequisites: ['wave-optics-1-3'],
   },
   {
