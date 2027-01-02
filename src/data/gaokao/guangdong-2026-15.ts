@@ -17,8 +17,8 @@ export const guangdong2026_15: GaokaoProblem = {
   masterModelId: 'model-circular-critical',
   difficulty: 5,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/广东/2026年高考物理试卷（广东）（解析版）.pdf',
-  sourcePages: 'P10–P12',
+  sourcePdf: '高考真题/广东/2026年高考物理试卷（广东）（教师版）.pdf',
+  sourcePages: 'P12–P15',
   diagramId: 'prob-2026-guangdong-15',
   stem:
     '如图（a）所示，两竖直放置且足够大的平行金属板 $M$、$N$，两板间距为 $d$，在两板正中间竖直平面内固定一水平绝缘横杆，一质量为 $m$、电荷量为 $q$ 的小球通过两根等长且不可伸长的绝缘轻绳悬挂于横杆下方，小球与横杆的距离为 $d$，两绳的夹角为直角，如图（b）。接通电源，使板间电压由 $0$ 开始缓慢增大，小球缓慢向 $N$ 靠近，在此过程中每个时刻小球都受力平衡。当小球接触 $N$ 的瞬间，电荷量变为 $-q$，板间电压停止增大并在此后保持恒定，在此恒定电压下，小球每次与 $M$ 或 $N$ 接触后瞬间，速度均减为 $0$，带电荷量变化满足“电性反转、大小不变”，从而在两板间沿着圆弧往复运动。重力加速度为 $g$，小球可视为质点，每次与板碰撞均不影响两板间电压，忽略空气阻力和电场的边缘效应，忽略小球所带电荷对板间电场的影响。\n' +
@@ -28,7 +28,7 @@ export const guangdong2026_15: GaokaoProblem = {
   officialAnswer:
     '（1）$U = \\frac{\\sqrt{3}mgd}{3q}$；\n' +
     '（2）$T = \\frac{2\\sqrt{6}}{3}mg$；\n' +
-    '（3）$k$ 的取值范围为 $0 < k < 3$；当 $0 < k \\le 1$ 时，$E_k = \\left(\\frac{\\sqrt{3}}{6}k + \\sqrt{1+\\frac{k^2}{3}} - \\frac{\\sqrt{3}}{2}\\right)mgd$；当 $1 < k < 3$ 时，$E_k = \\frac{\\sqrt{3}}{3}kmgd$。',
+    '（3）$k$ 的取值范围为 $0 < k \\le 3$；当 $0 < k \\le 1$ 时，$E_k = \\left(\\frac{\\sqrt{3}}{6}k + \\sqrt{1+\\frac{k^2}{3}} - \\frac{\\sqrt{3}}{2}\\right)mgd$；当 $1 < k \\le 3$ 时，$E_k = \\frac{\\sqrt{3}}{3}kmgd$。',
   answerAnchorStatus: 'official_verified',
   answerAnchorNote: '基于本地网络整理版 PDF 核阅 + 公开原卷交叉核对 + 独立物理验算，全部系数、临界边界与分段公式校验一致。',
   targetAnimation: {
@@ -86,8 +86,8 @@ export const guangdong2026_15: GaokaoProblem = {
       {
         signal: '接触 $M$ 时电压突变为 $kU$，仍沿圆弧往复',
         triggeredModel: '绳模型不松弛临界 + 等效重力场',
-        hiddenTrap: '既要保证释放瞬间 $M$ 处径向拉力大于 0（得 $k<3$），又要分 $\\alpha \\le 30^\\circ$ 与 $\\alpha > 30^\\circ$ 讨论动能最大点在不在板间',
-        firstAction: '列 $M$ 处径向力 $mg\\cos 30^\\circ - kqE\\sin 30^\\circ > 0$，并定义 $\\tan\\alpha = k\\tan 30^\\circ$',
+        hiddenTrap: '既要保证释放瞬间 $M$ 处径向拉力非负（得 $k \\le 3$；$k=3$ 时仅释放瞬时拉力为零、下一瞬立刻拉紧不松弛），又要分 $\\alpha \\le 30^\\circ$ 与 $\\alpha > 30^\\circ$ 讨论动能最大点在不在板间',
+        firstAction: '列 $M$ 处径向力 $mg\\cos 30^\\circ - kqE\\sin 30^\\circ \\ge 0$，并定义 $\\tan\\alpha = k\\tan 30^\\circ$',
       },
     ],
     logicSteps: [
@@ -115,19 +115,19 @@ export const guangdong2026_15: GaokaoProblem = {
       },
       {
         id: 'step-3',
-        title: '第（3）问胜负手：双临界 $k<3$（不松弛）与 $k=1$（极值点出界）',
+        title: '第（3）问胜负手：双临界 $k \\le 3$（不松弛）与 $k=1$（极值点出界）',
         scorePoint: '7 分',
         isDecisiveMove: true,
         motivation:
           '如果不把重力和电场力合成“等效重力”，就得对角 $\\theta$ 求最大动能表达式的极值。换成等效重力场后，几何图像极其直白：动能最大点就是**等效重力方向的最低点 $\\theta = \\alpha$**，唯一需要问的问题是——这个最低点有没有越出右板 $N$（即 $\\alpha$ 有没有超过 $30^\\circ$）？',
         derivation:
-          '① **不松弛条件**：在 $M$ 处刚释放瞬间速度为零，等效合力沿绳方向向外分量必须大于零，即：\n' +
-          '$$mg\\cos 30^\\circ - kqE\\sin 30^\\circ > 0 \\implies k < \\frac{mg\\cos 30^\\circ}{qE\\sin 30^\\circ} = 3$$\n' +
-          '故 $0 < k < 3$。\n' +
+          '① **不松弛条件**：在 $M$ 处刚释放瞬间速度为零，等效合力沿绳方向向外分量必须非负（$k=3$ 时释放瞬时拉力恰为 $0$，下一瞬运动即获得速度并立刻张紧，仍沿圆弧运动）：\n' +
+          '$$mg\\cos 30^\\circ - kqE\\sin 30^\\circ \\ge 0 \\implies k \\le \\frac{mg\\cos 30^\\circ}{qE\\sin 30^\\circ} = 3$$\n' +
+          '故 $0 < k \\le 3$。\n' +
           '② **最大动能分类讨论**：设等效重力方向与竖直方向夹角 $\\tan\\alpha = \\frac{kqE}{mg} = k\\tan 30^\\circ$。\n' +
           '- 当 $0 < k \\le 1$ 时，$\\alpha \\le 30^\\circ$，等效最低点落在两板之间，由动能定理得：\n' +
           '$$E_k = mgd(\\cos\\alpha - \\cos 30^\\circ) + kqEd(\\sin 30^\\circ + \\sin\\alpha) = \\left(\\frac{\\sqrt{3}}{6}k + \\sqrt{1 + \\frac{k^2}{3}} - \\frac{\\sqrt{3}}{2}\\right)mgd$$\n' +
-          '- 当 $1 < k < 3$ 时，$\\alpha > 30^\\circ$，小球在到达等效最低点前已撞上 $N$ 板，故在 $N$ 板处动能最大：\n' +
+          '- 当 $1 < k \\le 3$ 时，$\\alpha > 30^\\circ$，小球在到达等效最低点前已撞上 $N$ 板，故在 $N$ 板处动能最大：\n' +
           '$$E_k = kqU = \\frac{\\sqrt{3}}{3}kmgd$$',
       },
     ],
@@ -182,19 +182,19 @@ export const guangdong2026_15: GaokaoProblem = {
         id: 'cp-2',
         title: '等效重力场与双临界判定',
         prompt: '第（3）问电压变为 $kU$ 后，“仍能沿圆弧往复运动”说明 $M$ 处释放瞬间绳不松弛，求出 $k$ 的上限是多少？',
-        expectedKeywords: ['k<3', '3', '0<k<3'],
+        expectedKeywords: ['k<=3', 'k≤3', '3', '0<k≤3'],
         successFeedback: '抓准了！再以 $k=1$ 为界判断等效最低点在两板内还是板外即可收官。',
         diagnostics: {
           missed_condition: '“仍能沿着圆弧往复运动”意味着轻绳在释放瞬间不能变松，即沿绳方向的径向合力必须大于零。',
           wrong_model: '不要用最高点临界速度 $\\sqrt{gR}$——小球此时释放初速为 $0$，且它还受水平向左/向右的电场力。',
-          tool_conversion_stuck: '在 $M$ 处沿径向（指向横杆）分解 $mg$ 和 $kqE$，列 $mg\\cos 30^\\circ - kqE\\sin 30^\\circ > 0$。',
+          tool_conversion_stuck: '在 $M$ 处沿径向（指向横杆）分解 $mg$ 和 $kqE$，列 $mg\\cos 30^\\circ - kqE\\sin 30^\\circ \\ge 0$。',
           calculation_slip: '把 $qE = \\frac{\\sqrt{3}}{3}mg$ 代入，$\\frac{\\sqrt{3}}{2} - k\\frac{\\sqrt{3}}{6} > 0$ 解出 $k$。',
         },
       },
     ],
     closingSummary: [
       '对称双绳悬挂先降维成平面单摆圆弧，求解时算合力、收尾时再按夹角拆回单绳拉力。',
-      '绳模型在“刚释放静止瞬间”仍沿圆弧运动，等价于等效重力沿绳向外分量大于零（$T_{\\text{合}}>0$）。',
+      '绳模型在“刚释放静止瞬间”仍沿圆弧运动，等价于等效重力沿绳向外分量非负（$T_{\\text{合}} \\ge 0$）。',
       '复合恒力场求最大动能，优先画出等效重力方向角 $\\alpha$，再判别它是否越过物理边界（$k=1$ 分界）。',
     ],
     variantQuestion: '若把两根轻绳夹角从 $90^\\circ$ 改为 $60^\\circ$（垂直距离 $d$ 不变），电压 $U$ 和单绳拉力 $T$ 哪个不变、哪个变了？',

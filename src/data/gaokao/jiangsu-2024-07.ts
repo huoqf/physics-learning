@@ -19,7 +19,7 @@ export const jiangsu2024_07: GaokaoProblem = {
   sourcePdf: "高考真题/江苏/2024年高考物理试卷（江苏）（教师版）.pdf",
   sourcePages: "P3",
   diagramId: "prob-2024-jiangsu-07",
-  stem: "如图所示，水面上有 $O$、$A$、$B$ 三点共线，$OA=2AB$，$t=0$ 时刻在 $O$ 点的水面给一个扰动，$t_1$ 时刻 $A$ 开始振动，则 $B$ 振动的时刻为（  ）\n\nA. $t_1$　　B. $\\dfrac32t_1$　　C. $2t_1$　　D. $\\dfrac52t_1$",
+  stem: "如图所示，水面上有 $O$、$A$、$B$ 三点共线，$OA=2AB$，$t=0$ 时刻在 $O$ 点的水面给一个扰动，$t_1$ 时刻 $A$ 开始振动，则 $B$ 振动的时刻为（  ）\n\nA. $t_1$\nB. $\\dfrac32t_1$\nC. $2t_1$\nD. $\\dfrac52t_1$",
   officialAnswer: "B",
   answerAnchorStatus: "official_verified",
   answerAnchorNote: "基于本地 2024 江苏卷教师版 .pdf 文本层核阅（L1 解析）+ 公开原卷交叉核对 + 独立物理验算；已由本地教师版 .pdf 提取原卷题干配图并逐图核对入库，图像类设问与答案表述经看图复核。",

@@ -18,7 +18,7 @@ export const hubei2025_15: GaokaoProblem = {
   difficulty: 5,
   textbookVersion: '2019人教版新教材',
   sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（教师版）.pdf',
-  sourcePages: 'P18–P21',
+  sourcePages: 'P13–P15',
   diagramId: 'prob-2025-hubei-15',
   stem:
     '如图，一块足够长的木板放置于水平地面上，木板上有 $3n$ 个滑块（$n$ 为大于 $1$ 的整数），从左向右依次编号为 $1, 2, \\cdots, 3n$，每个滑块质量为 $m$，木板质量为 $nm$，相邻滑块之间距离均为 $L$。木板与地面间的动摩擦因数为 $\\mu$，滑块与木板间的动摩擦因数为 $2\\mu$，最大静摩擦力等于滑动摩擦力。初始时木板和滑块均静止。现给滑块 $1$ 一个水平向右的初速度 $v_0 = \\sqrt{\\beta\\mu gL}$（$\\beta$ 为一足够大的常数）。已知滑块间碰撞时间极短，碰后滑块粘在一起运动，求：\n' +

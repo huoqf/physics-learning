@@ -18,13 +18,13 @@ export const hubei2025_03: GaokaoProblem = {
   difficulty: 2,
   textbookVersion: '2019人教版新教材',
   sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（教师版）.pdf',
-  sourcePages: 'P2–P3',
+  sourcePages: 'P1–P2',
   diagramId: 'prob-2025-hubei-03',
   stem:
     '如图所示，内壁光滑的汽缸内用活塞密封一定量理想气体，汽缸和活塞均绝热。用电热丝对密封气体加热，并在活塞上施加一外力 $F$，使气体的热力学温度缓慢增大到初态的 $2$ 倍，同时其体积缓慢减小。关于此过程，下列说法正确的是（　　）\n\n' +
     'A. 外力 $F$ 保持不变\n' +
     'B. 密封气体内能增加\n' +
-    'C. 密封气体对外做功\n' +
+    'C. 密封气体对外做正功\n' +
     'D. 密封气体的末态压强是初态的 $2$ 倍',
   officialAnswer: 'B',
   answerAnchorStatus: 'official_verified',

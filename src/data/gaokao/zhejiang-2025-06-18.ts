@@ -57,7 +57,7 @@ export const zhejiang2025_06_18: GaokaoProblem = {
       { level: 2, stage: '几何求 L', prompt: '大半径打在 $D$ 处满足 $r_2 = R$，算出 $\\tan\\theta = r_1/R$ 即可求 $L = R\\tan\\theta$。' },
       { level: 3, stage: '扣电子静能', prompt: '激发态比基态多出 $6\\text{ MeV}$，衰变生成一个电子需消耗 $0.51\\text{ MeV}$，最终释放多少 MeV？' },
     ],
-    microVariant: { title: '微变式：检查 A, D 两点距离是否直接等于 r₁？', statement: '为什么在第（2）问中，$A, D$ 的间距 $L$ 恰好等于小质子轨道半径 $r_1 = \\frac{\\sqrt{3}}{3}R$？', oralRequirement: '口述几何原因。', referenceApproach: '因探测板在 $A$ 点与圆相切于圆心正左侧、$D$ 在正上方，由 $\\angle DOA = 90^\\circ$ 且 $AD = R\\tan\\theta$ 与 $\\tan\\theta = r_1/R$，约掉 $R$ 后恰得 $L = r_1$！' },
+    microVariant: { title: '微变式：检查 A, D 两点距离是否直接等于 r₁？', statement: '为什么在第（2）问中，$A, D$ 的间距 $L$ 恰好等于小质子轨道半径 $r_1 = \\frac{\\sqrt{3}}{3}R$？', oralRequirement: '口述几何原因。', referenceApproach: '设小质子偏转圆心角对应的半角为 $\\alpha$（满足 $\\tan\\alpha = \\frac{r_1}{R}$），则切点 $A$ 位于 $+y$ 轴偏左 $2\\alpha$ 处，故 $\\angle DOA = 90^\\circ - 2\\alpha$。由直角三角形 $OAD$ 得一般式 $L = R\\tan(90^\\circ - 2\\alpha) = \\frac{R^2 - r_1^2}{2r_1}$。本题中 $\\tan\\alpha = \\frac{\\sqrt{3}}{3}$ 得 $\\alpha = 30^\\circ$，恰使 $\\angle DOA = 90^\\circ - 60^\\circ = 30^\\circ = \\alpha$，因此巧合地退化为 $L = R\\tan 30^\\circ = r_1$。' },
   },
   coachScript: {
     openingMessage: '2025 浙江 6 月压轴第 18 题非常清爽！读准 `3 MeV` 和 `9 MeV` 两个峰，四问轻松通关！',

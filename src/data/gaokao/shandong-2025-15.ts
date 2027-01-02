@@ -45,7 +45,7 @@ export const shandong2025_15: GaokaoProblem = {
         {
           name: '全反射对称路径折线长度计算',
           textbookModule: '选择性必修一 · 全反射',
-          coreIdea: '在 $D$ 点入射角 $\\sin\\theta = \\frac{\\sqrt{2}}{2} > \\frac{1}{\\sqrt{3}}$ 发生全反射！由对称性光线经 $G\\to D\\to B\\to O\\to C\\to D\'\\to H\'$ 垂直射出，总路程为 $2(GE + AF) = \\frac{19}{5}R$。',
+          coreIdea: '在 $D$ 点入射角 $\\sin\\theta = \\frac{\\sqrt{2}}{2} > \\frac{1}{\\sqrt{3}}$ 发生全反射！反射光线在距 $OO\'$ 为 $\\frac{\\sqrt{2}}{2}R$ 处竖直向下射至下圆弧 $45^\\circ$ 点，再水平向右穿过 $O$ 点正下方，由对称性经右侧全反射垂直射出，总路程为 $2(GE + R) = \\frac{19}{5}R$。',
           knowledgeId: 'optics-1-3',
           animId: 'anim-total-reflection',
           animParams: { mode: 0, theta1: 45, depth: 2, n: 1.73 },
@@ -88,7 +88,7 @@ export const shandong2025_15: GaokaoProblem = {
         motivation: '先算临界角 $\\sin C = \\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3} \\approx 0.577$，再看 $D$ 点入射角 $\\sin\\theta = \\frac{\\sqrt{2}}{2} \\approx 0.707 > \\sin C$，一举确认发生全反射！对称画图后每一段都是 $45^\\circ$ 反射！',
         derivation:
           '光线沿 $GE$ 垂直 $AF$ 射入介质后不偏折，第一次射至上圆弧 $D$ 点。因 $O\'E = \\frac{\\sqrt{2}}{2}R$，由 $O\'D = R$ 得 $D$ 点入射角 $\\sin\\theta = \\frac{\\sqrt{2}}{2}$，即 $\\theta = 45^\\circ$。\n' +
-          '又介质全反射临界角满足 $\\sin C = \\frac{1}{n} = \\frac{\\sqrt{3}}{3} < \\frac{\\sqrt{2}}{2}$，故光线在 $D$ 点发生全反射，反射光沿竖直方向向下射至下圆弧 $B$ 点，继而按对称路径经 $B\\to O$（或底部反射点）、右圆弧对称全反射后垂直 $CH$ 射出。\n' +
+          '又介质全反射临界角满足 $\\sin C = \\frac{1}{n} = \\frac{\\sqrt{3}}{3} < \\frac{\\sqrt{2}}{2}$，故光线在 $D$ 点发生全反射，反射光在距 $OO\'$ 为 $\\frac{\\sqrt{2}}{2}R$ 处竖直向下射至下圆弧 $45^\\circ$ 点，再水平向右穿过 $O$ 点正下方（并不经过 $B$、$O$、$C$），继而按对称路径经右圆弧全反射后垂直 $CH$ 射出。\n' +
           '由几何对称性，光在介质中传播的总距离为：\n' +
           '$$L = 2\\left(GE + R\\right) = 2\\left(\\frac{9}{10}R + R\\right) = \\frac{19}{5}R$$\n' +
           '光在介质中的传播速度为 $v = \\frac{c}{n} = \\frac{\\sqrt{3}c}{3}$，故传播时间为：\n' +

@@ -22,8 +22,8 @@ export const hubei2026_14: GaokaoProblem = {
   masterModelId: 'model-combined-fields',
   difficulty: 5,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（解析卷）.docx',
-  sourcePages: 'P7–P8',
+  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（教师版）.pdf',
+  sourcePages: 'P10–P13',
   diagramId: 'prob-2026-hubei-14',
   stem:
     '如图所示，在 $xOy$ 平面内，$y>0$ 区域存在匀强电场，电场强度大小为 $E$、方向沿 $y$ 轴负方向；在 $y<0$ 区域，有一个以 $O$ 为圆心、$r$ 为半径的半圆形区域，半圆形区域内既无电场也无磁场，半圆形区域外存在匀强磁场，磁场方向垂直于 $xOy$ 平面向里。一质量为 $m$、电荷量为 $q$ 的带正电粒子从坐标为 $\\left(0,\\,\\frac{25}{12}r\\right)$ 的 $M$ 点静止释放，之后从坐标为 $(2r,\\,0)$ 的 $N$ 点第一次射出磁场。不计重力，求：\n' +

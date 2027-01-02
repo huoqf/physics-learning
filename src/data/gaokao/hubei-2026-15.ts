@@ -17,8 +17,8 @@ export const hubei2026_15: GaokaoProblem = {
   masterModelId: 'model-momentum-collision',
   difficulty: 5,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（解析卷）.docx',
-  sourcePages: 'P8',
+  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（教师版）.pdf',
+  sourcePages: 'P13–P15',
   diagramId: 'prob-2026-hubei-15',
   stem:
     '在如图所示的竖直平面内，固定在水平地面上的光滑轨道由两倾角均为 $30^\\circ$ 的足够长倾斜轨道与一水平轨道平滑连接而成，连接点分别为 $A$、$B$。质量为 $m$ 的小物块甲放置在左侧倾斜轨道上高 $h$ 处，质量为 $km$ 的小物块乙静止在水平轨道上，乙到 $A$、$B$ 两点的距离均为 $h$。现静止释放甲，所有碰撞均为弹性正碰，重力加速度大小为 $g$，不计空气阻力。\n' +

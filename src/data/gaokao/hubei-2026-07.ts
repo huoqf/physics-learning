@@ -17,8 +17,8 @@ export const hubei2026_07: GaokaoProblem = {
   masterModelId: 'model-induction-single-rod',
   difficulty: 4,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（解析卷）.docx',
-  sourcePages: 'P3',
+  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（教师版）.pdf',
+  sourcePages: 'P4–P5',
   diagramId: 'prob-2026-hubei-07',
   stem:
     '如图所示，固定在水平面内的两足够长平行金属导轨相距 $L$，其左端用导线连接一阻值为 $R$ 的电阻，两导轨间存在垂直于导轨平面向下的匀强磁场，磁感应强度大小为 $B$。质量为 $m$ 的导体棒跨放在两导轨上，导体棒在两导轨间的电阻为 $2R$。导轨上 $a$、$b$、$c$、$d$ 是正方形的四个顶点。导体棒以大小为 $v_0 = \\frac{4B^2L^3}{mR}$ 的初速度从 $ab$ 出发沿导轨向右运动，刚过 $cd$ 后，$abcd$ 区域内磁场的磁感应强度方向不变、大小在极短时间内增大到 $3B$，然后保持不变。导体棒运动过程中始终与导轨垂直，且与导轨接触良好，不计导轨电阻与所有摩擦，导体棒最终静止的位置离初始位置的距离为（　　）\n\n' +
@@ -131,7 +131,7 @@ export const hubei2026_07: GaokaoProblem = {
       {
         level: 1,
         stage: '破冰读题',
-        prompt: '先确认两件基础事：回路总电阻是多少 $R$？导体棒刚过 $cd$ 时，它自己所在的磁场强度变了吗？',
+        prompt: '先确认两件基础事：回路总电阻是多少 $R$？导体棒刚过 $cd$ 时，它自己所在位置的磁感应强度变了吗？',
       },
       {
         level: 2,

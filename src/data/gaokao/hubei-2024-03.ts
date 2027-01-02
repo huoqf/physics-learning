@@ -18,7 +18,7 @@ export const hubei2024_03: GaokaoProblem = {
   difficulty: 2,
   textbookVersion: '2019人教版新教材',
   sourcePdf: '高考真题/湖北/2024年高考物理试卷（湖北）（教师版）.pdf',
-  sourcePages: 'P2–P3',
+  sourcePages: 'P1–P2',
   diagramId: 'prob-2024-hubei-03',
   stem:
     '如图所示，有五片荷叶伸出荷塘水面，一只青蛙要从高处荷叶跳到低处荷叶上。设低处荷叶 $a$、$b$、$c$、$d$ 和青蛙在同一竖直平面内，$a$、$b$ 高度相同，$c$、$d$ 高度相同，$a$、$b$ 分别在 $c$、$d$ 正上方。将青蛙的跳跃视为平抛运动，若以最小的初速度完成跳跃，则它应跳到（ ）\n\nA. 荷叶 $a$\nB. 荷叶 $b$\nC. 荷叶 $c$\nD. 荷叶 $d$',

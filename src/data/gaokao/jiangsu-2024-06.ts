@@ -19,7 +19,7 @@ export const jiangsu2024_06: GaokaoProblem = {
   sourcePdf: "高考真题/江苏/2024年高考物理试卷（江苏）（教师版）.pdf",
   sourcePages: "P2–P3",
   diagramId: "prob-2024-jiangsu-06",
-  stem: "现有一光线以相同的入射角 $\\theta$，打在不同浓度 $\\mathrm{NaCl}$ 的两杯溶液中，折射光线如图甲和图乙所示（$\\beta_1<\\beta_2$），已知折射率随浓度增大而变大。则（  ）\n\nA. 甲折射率大　　B. 甲浓度小　　C. 甲速度大　　D. 甲临界角大",
+  stem: "现有一光线以相同的入射角 $\\theta$，打在不同浓度 $\\mathrm{NaCl}$ 的两杯溶液中，折射光线如图甲和图乙所示（$\\beta_1<\\beta_2$），已知折射率随浓度增大而变大。则（  ）\n\nA. 甲折射率大\nB. 甲浓度小\nC. 甲速度大\nD. 甲临界角大",
   officialAnswer: "A",
   answerAnchorStatus: "official_verified",
   answerAnchorNote: "基于本地 2024 江苏卷教师版 .pdf 文本层核阅（L1 解析）+ 公开原卷交叉核对 + 独立物理验算；已由本地教师版 .pdf 提取原卷题干配图并逐图核对入库，图像类设问与答案表述经看图复核。",
@@ -60,7 +60,7 @@ export const jiangsu2024_06: GaokaoProblem = {
         signal: "入射角 $\\theta$ 相同，$\\beta_1<\\beta_2$",
         triggeredModel: "$n=\\dfrac{\\sin\\theta}{\\sin\\beta}$",
         hiddenTrap: "把折射角当成与法线的夹角之外的角",
-        firstAction: "折射角小者折射率大，故 $n_甲>n_乙$"
+        firstAction: "折射角小者折射率大，故 $n_{\\text{甲}}>n_{\\text{乙}}$"
       },
       {
         signal: "折射率随浓度增大而变大",
@@ -75,7 +75,7 @@ export const jiangsu2024_06: GaokaoProblem = {
         title: "由折射角定折射率并逐项判断",
         isDecisiveMove: true,
         motivation: "同一入射角下折射角越小折射率越大，由此先定出两束光折射率大小，再用折射率与浓度、光速、临界角的关系逐项判断。",
-        derivation: "入射角相同且 $\\beta_1<\\beta_2$，由 $n=\\dfrac{\\sin\\theta}{\\sin\\beta}$ 得 $n_甲>n_乙$，故甲折射率大，A 正确。\n\n折射率随浓度增大而变大，故甲浓度大，B 错；由 $v=\\dfrac cn$ 得甲中光速小，C 错；由 $\\sin C=\\dfrac1n$ 得甲临界角小，D 错。选 A。"
+        derivation: "入射角相同且 $\\beta_1<\\beta_2$，由 $n=\\dfrac{\\sin\\theta}{\\sin\\beta}$ 得 $n_{\\text{甲}}>n_{\\text{乙}}$，故甲折射率大，A 正确。\n\n折射率随浓度增大而变大，故甲浓度大，B 错；由 $v=\\dfrac cn$ 得甲中光速小，C 错；由 $\\sin C=\\dfrac1n$ 得甲临界角小，D 错。选 A。"
       }
     ],
     hintCards: [
@@ -99,7 +99,7 @@ export const jiangsu2024_06: GaokaoProblem = {
       title: "微变式：若入射角从空气射入改为从溶液射入空气",
       statement: "甲、乙两杯的全反射临界角谁大？",
       oralRequirement: "口述 $\\sin C=1/n$ 的比较。",
-      referenceApproach: "仍由 $n_甲>n_乙$ 得 $C_甲<C_乙$，甲临界角更小。"
+      referenceApproach: "仍由 $n_{\\text{甲}}>n_{\\text{乙}}$ 得 $C_{\\text{甲}}<C_{\\text{乙}}$，甲临界角更小。"
     }
   },
   coachScript: {
@@ -114,7 +114,7 @@ export const jiangsu2024_06: GaokaoProblem = {
         diagnostics: {
           missed_condition: "回看条件表：入射角 $\\theta$ 相同，$\\beta_1<\\beta_2$。",
           wrong_model: "本题应调用：$n=\\dfrac{\\sin\\theta}{\\sin\\beta}$。",
-          tool_conversion_stuck: "第一步先做条件转译：折射角小者折射率大，故 $n_甲>n_乙$。",
+          tool_conversion_stuck: "第一步先做条件转译：折射角小者折射率大，故 $n_{\\text{甲}}>n_{\\text{乙}}$。",
           calculation_slip: "对照条件表末行复核：甲浓度大、光速小、临界角小，故 B、C、D 均错。"
         }
       },
@@ -127,7 +127,7 @@ export const jiangsu2024_06: GaokaoProblem = {
         diagnostics: {
           missed_condition: "回看条件表：入射角 $\\theta$ 相同，$\\beta_1<\\beta_2$。",
           wrong_model: "本题应调用：$n=\\dfrac{\\sin\\theta}{\\sin\\beta}$。",
-          tool_conversion_stuck: "第一步先做条件转译：折射角小者折射率大，故 $n_甲>n_乙$。",
+          tool_conversion_stuck: "第一步先做条件转译：折射角小者折射率大，故 $n_{\\text{甲}}>n_{\\text{乙}}$。",
           calculation_slip: "对照条件表末行复核：甲浓度大、光速小、临界角小，故 B、C、D 均错。"
         }
       }

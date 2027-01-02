@@ -18,7 +18,7 @@ export const hubei2025_08: GaokaoProblem = {
   difficulty: 3,
   textbookVersion: '2019人教版新教材',
   sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（教师版）.pdf',
-  sourcePages: 'P6–P8',
+  sourcePages: 'P5–P6',
   diagramId: 'prob-2025-hubei-08',
   stem:
     '在如图所示的输电线路中，交流发电机的输出电压一定，两变压器均为理想变压器，左侧升压变压器的原、副线圈匝数分别为 $n_1$、$n_2$，两变压器间输电线路电阻为 $r$。下列说法正确的是（　　）\n\n' +

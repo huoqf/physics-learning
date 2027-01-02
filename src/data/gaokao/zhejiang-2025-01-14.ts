@@ -7,7 +7,7 @@ export const zhejiang2025_01_14: GaokaoProblem = {
   province: '浙江',
   paper: '浙江卷（1月）',
   questionNumber: 14,
-  totalScore: 7,
+  totalScore: 6,
   category: 'experiment',
   questionFormat: 'experiment',
   title: '探究 a-F 实验：纸带求速、游标卡尺与双光电门算加速度',

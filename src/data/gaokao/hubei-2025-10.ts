@@ -17,7 +17,7 @@ export const hubei2025_10: GaokaoProblem = {
   difficulty: 4,
   textbookVersion: '2019人教版新教材',
   sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（教师版）.pdf',
-  sourcePages: 'P9–P10',
+  sourcePages: 'P7–P8',
   diagramId: 'prob-2025-hubei-10',
   stem:
     '如图所示，在 $xOy$ 平面内有一以 $O$ 点为中心的正五边形，顶点到 $O$ 点的距离为 $R$。在正五边形的顶点上顺时针方向依次固定电荷量为 $q$、$2q$、$3q$、$4q$、$5q$ 的正点电荷，且电荷量为 $3q$ 的电荷在 $y$ 轴正半轴上。静电力常量为 $k$，则 $O$ 点处的电场强度（　　）\n\n' +

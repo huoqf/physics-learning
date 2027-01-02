@@ -17,8 +17,8 @@ export const hubei2026_08: GaokaoProblem = {
   masterModelId: 'model-transformer-transmission',
   difficulty: 3,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（解析卷）.docx',
-  sourcePages: 'P3–P4',
+  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（教师版）.pdf',
+  sourcePages: 'P5',
   diagramId: 'prob-2026-hubei-08',
   stem:
     '如图所示，有一理想变压器，其原线圈输入电压为 $u = 100\\sqrt{2}\\sin 100\\pi t\\text{ (V)}$，在一个副线圈上接额定电压为 $220\\text{ V}$、额定功率为 $10\\text{ W}$ 的灯泡甲，在另一个单匝副线圈上接额定电压为 $2\\text{ V}$、额定功率为 $1\\text{ W}$ 的灯泡乙，两灯泡均能正常发光。下列说法正确的是（　　）\n\n' +

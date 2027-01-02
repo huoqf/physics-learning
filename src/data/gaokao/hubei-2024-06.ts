@@ -17,7 +17,7 @@ export const hubei2024_06: GaokaoProblem = {
   difficulty: 3,
   textbookVersion: '2019人教版新教材',
   sourcePdf: '高考真题/湖北/2024年高考物理试卷（湖北）（教师版）.pdf',
-  sourcePages: 'P4–P5',
+  sourcePages: 'P3–P4',
   diagramId: 'prob-2024-hubei-06',
   stem:
     '如图所示，两拖船 $P$、$Q$ 拉着无动力货船 $S$ 一起在静水中沿图中虚线方向匀速前进，两根水平缆绳与虚线的夹角均保持为 $30^\\circ$。假设水对三艘船在水平方向的作用力大小均为 $f$，方向与船的运动方向相反，则每艘拖船发动机提供的动力大小为（ ）\n\nA. $\\frac{\\sqrt{3}}{3}f$\nB. $\\frac{\\sqrt{21}}{3}f$\nC. $2f$\nD. $3f$',

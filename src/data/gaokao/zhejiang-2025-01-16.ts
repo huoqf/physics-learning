@@ -60,7 +60,7 @@ export const zhejiang2025_01_16: GaokaoProblem = {
       title: '微变式：检查电压表内阻引起的系统误差',
       statement: '由于电压表内阻 $50\\text{ k}\\Omega$ 并非无穷大，用半偏法测得的 $R_1$ 会比真实值 $R_t$ 略大还是略小？',
       oralRequirement: '口述分析。',
-      referenceApproach: '略小！因为电压表与 $R_1$ 并联后的总阻值等于 $R_t$，并联值小于 $R_1$，故 $R_1 > R_t$（实际测得读数略偏大）。',
+      referenceApproach: '略偏大！因为电压表与 $R_1$ 并联后的总阻值等于 $R_t$，并联值小于 $R_1$，故 $R_1 > R_t$（实际测得读数略偏大）。',
     },
   },
   coachScript: {

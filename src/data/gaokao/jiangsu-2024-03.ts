@@ -18,7 +18,7 @@ export const jiangsu2024_03: GaokaoProblem = {
   textbookVersion: "2019人教版新教材",
   sourcePdf: "高考真题/江苏/2024年高考物理试卷（江苏）（教师版）.pdf",
   sourcePages: "P1",
-  stem: "用粒子轰击氮核从原子核中打出了质子，该实验的核反应方程式是 $X+{}^{14}_{7}\\mathrm{N}\\to{}^{1}_{1}\\mathrm{H}+{}^{14}_{6}\\mathrm{C}$，粒子 $X$ 为（  ）\n\nA. 正电子 $ {}^{0}_{1}\\mathrm{e}$　　B. 中子 $ {}^{1}_{0}\\mathrm{n}$　　C. 氘核 $ {}^{2}_{1}\\mathrm{H}$　　D. 氦核 $ {}^{4}_{2}\\mathrm{He}$",
+  stem: "用粒子轰击氮核从原子核中打出了质子，该实验的核反应方程式是 $X+{}^{14}_{7}\\mathrm{N}\\to{}^{1}_{1}\\mathrm{H}+{}^{14}_{6}\\mathrm{C}$，粒子 $X$ 为（  ）\n\nA. 正电子 ${}^{0}_{1}\\mathrm{e}$\nB. 中子 ${}^{1}_{0}\\mathrm{n}$\nC. 氘核 ${}^{2}_{1}\\mathrm{H}$\nD. 氦核 ${}^{4}_{2}\\mathrm{He}$",
   officialAnswer: "B",
   answerAnchorStatus: "official_verified",
   answerAnchorNote: "基于本地 2024 江苏卷教师版 .pdf 文本层核阅（L1 解析）+ 公开原卷交叉核对 + 独立物理验算；本题原卷无题干配图。",
@@ -62,7 +62,7 @@ export const jiangsu2024_03: GaokaoProblem = {
         title: "两守恒方程定 X",
         isDecisiveMove: true,
         motivation: "核反应方程先分别列质量数守恒与电荷数守恒两个独立方程，解出 X 的质量数和电荷数后再对照核素符号，不能只凭记忆猜。",
-        derivation: "质量数守恒：$A_X+14=1+14$，得 $A_X=1$。\n\n电荷数守恒：$Z_X+7=1+6$，得 $Z_X=0$。\n\n故 $X$ 为质量数 1、电荷数 0 的中子 $ {}^{1}_{0}\\mathrm{n}$，选 B。"
+        derivation: "质量数守恒：$A_X+14=1+14$，得 $A_X=1$。\n\n电荷数守恒：$Z_X+7=1+6$，得 $Z_X=0$。\n\n故 $X$ 为质量数 1、电荷数 0 的中子 ${}^{1}_{0}\\mathrm{n}$，选 B。"
       }
     ],
     hintCards: [

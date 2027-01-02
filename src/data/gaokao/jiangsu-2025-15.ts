@@ -59,7 +59,7 @@ export const jiangsu2025_15: GaokaoProblem = {
     },
     conditionTable: [
       {
-        signal: '内转子固定，外转子半径 $r_1$、角速度 $\\omega_0$，径向磁场强度均为 $B$',
+        signal: '内转子固定，外转子半径 $r_1$、角速度 $\\omega_0$，径向磁感应强度大小均为 $B$',
         triggeredModel: '$E = BLv = BL\\omega_0 r_1$',
         hiddenTrap: '误把半径写成内转子半径 $r_2$，或误乘 $\\sin\\theta$',
         firstAction: '确认直边 $ab$ 运动处半径为 $r_1$ 且始终垂直切割，得 $E = BL\\omega_0 r_1$',

@@ -39,15 +39,15 @@ export const hunan2024_07: GaokaoProblem = {
           knowledgeId: "mechanics-6-3"
         }
       ],
-      stitchingPoints: ["先由 $v=\\sqrt{gR}$ 得 $v_月/v_地=\\sqrt{1/24}$，再由 $T=2\\pi R/v$ 得 $T_月/T_地=\\sqrt{3/2}$。"],
+      stitchingPoints: ["先由 $v=\\sqrt{gR}$ 得 $v_{\\text{月}}/v_{\\text{地}}=\\sqrt{1/24}$，再由 $T=2\\pi R/v$ 得 $T_{\\text{月}}/T_{\\text{地}}=\\sqrt{3/2}$。"],
       disguises: ["周期比较同时含 $R$ 与 $g$ 两个比例，不可只看半径。"]
     },
     conditionTable: [
       {
-        signal: "$g_月=g_地/6$，$R_月=R_地/4$",
+        signal: "$g_{\\text{月}}=g_{\\text{地}}/6$，$R_{\\text{月}}=R_{\\text{地}}/4$",
         triggeredModel: "$v=\\sqrt{gR}$，$T=2\\pi\\sqrt{R/g}$",
         hiddenTrap: "把周期比算成半径比的平方根而漏掉 $g$",
-        firstAction: "$v_月/v_地=\\sqrt{1/24}<1$；$T_月/T_地=\\sqrt{(1/4)/(1/6)}=\\sqrt{3/2}$"
+        firstAction: "$v_{\\text{月}}/v_{\\text{地}}=\\sqrt{1/24}<1$；$T_{\\text{月}}/T_{\\text{地}}=\\sqrt{(1/4)/(1/6)}=\\sqrt{3/2}$"
       }
     ],
     logicSteps: [
@@ -56,14 +56,14 @@ export const hunan2024_07: GaokaoProblem = {
         title: "比例法求环绕速度与周期",
         isDecisiveMove: true,
         motivation: "忽略自转时星球表面重力等于向心力，先写出 v=√(gR) 与 T=2π√(R/g) 的比例式，直接代入半径与重力加速度的比值，不必求天体质量。",
-        derivation: "贴近星球表面做圆周运动：$mg=m\\frac{v^2}{R}$，得 $v=\\sqrt{gR}$。\n$$\\frac{v_月}{v_地}=\\sqrt{\\frac{g_月R_月}{g_地R_地}}=\\sqrt{\\frac{1}{6}\\times\\frac{1}{4}}=\\sqrt{\\frac{1}{24}}<1$$\n故 B 正确、A 错误。\n\n由 $T=\\frac{2\\pi R}{v}=2\\pi\\sqrt{\\frac{R}{g}}$：\n$$\\frac{T_月}{T_地}=\\sqrt{\\frac{R_月/g_月}{R_地/g_地}}=\\sqrt{\\frac{1/4}{1/6}}=\\sqrt{\\frac{3}{2}}$$\n故 D 正确、C 错误。选 BD。"
+        derivation: "贴近星球表面做圆周运动：$mg=m\\frac{v^2}{R}$，得 $v=\\sqrt{gR}$。\n$$\\frac{v_{\\text{月}}}{v_{\\text{地}}}=\\sqrt{\\frac{g_{\\text{月}}R_{\\text{月}}}{g_{\\text{地}}R_{\\text{地}}}}=\\sqrt{\\frac{1}{6}\\times\\frac{1}{4}}=\\sqrt{\\frac{1}{24}}<1$$\n故 B 正确、A 错误。\n\n由 $T=\\frac{2\\pi R}{v}=2\\pi\\sqrt{\\frac{R}{g}}$：\n$$\\frac{T_{\\text{月}}}{T_{\\text{地}}}=\\sqrt{\\frac{R_{\\text{月}}/g_{\\text{月}}}{R_{\\text{地}}/g_{\\text{地}}}}=\\sqrt{\\frac{1/4}{1/6}}=\\sqrt{\\frac{3}{2}}$$\n故 D 正确、C 错误。选 BD。"
       }
     ],
     hintCards: [
       {
         level: 1,
         stage: "环绕速度",
-        prompt: "由 $mg=mv^2/R$ 写出 $v$ 的表达式，代入 $g_月/g_地$ 与 $R_月/R_地$。"
+        prompt: "由 $mg=mv^2/R$ 写出 $v$ 的表达式，代入 $g_{\\text{月}}/g_{\\text{地}}$ 与 $R_{\\text{月}}/R_{\\text{地}}$。"
       },
       {
         level: 2,
@@ -78,9 +78,9 @@ export const hunan2024_07: GaokaoProblem = {
     ],
     microVariant: {
       title: "微变式：若月球半径是地球的 $1/3$",
-      statement: "其余条件不变，$T_月/T_地$ 变为多少？",
+      statement: "其余条件不变，$T_{\\text{月}}/T_{\\text{地}}$ 变为多少？",
       oralRequirement: "口述比例式。",
-      referenceApproach: "$T_月/T_地=\\sqrt{(1/3)/(1/6)}=\\sqrt2$。"
+      referenceApproach: "$T_{\\text{月}}/T_{\\text{地}}=\\sqrt{(1/3)/(1/6)}=\\sqrt2$。"
     }
   },
   coachScript: {
@@ -89,7 +89,7 @@ export const hunan2024_07: GaokaoProblem = {
       {
         id: "cp-1",
         title: "速度比与周期比",
-        prompt: "求 $v_月/v_地$ 与 $T_月/T_地$，判断选项。",
+        prompt: "求 $v_{\\text{月}}/v_{\\text{地}}$ 与 $T_{\\text{月}}/T_{\\text{地}}$，判断选项。",
         expectedKeywords: ["√(1/24)", "√(3/2)", "BD"],
         successFeedback: "满分！速度小于地球第一宇宙速度，周期为 $\\sqrt{3/2}$ 倍，选 BD。",
         diagnostics: {
@@ -100,7 +100,7 @@ export const hunan2024_07: GaokaoProblem = {
         }
       }
     ],
-    closingSummary: ["第一，贴近星球表面的圆轨道满足 $v=\\sqrt{gR}$、$T=2\\pi\\sqrt{R/g}$。", "第二，代入 $g$ 与 $R$ 的比例得 $v_月/v_地=\\sqrt{1/24}<1$。", "第三，$T_月/T_地=\\sqrt{3/2}$，故选 BD。"],
+    closingSummary: ["第一，贴近星球表面的圆轨道满足 $v=\\sqrt{gR}$、$T=2\\pi\\sqrt{R/g}$。", "第二，代入 $g$ 与 $R$ 的比例得 $v_{\\text{月}}/v_{\\text{地}}=\\sqrt{1/24}<1$。", "第三，$T_{\\text{月}}/T_{\\text{地}}=\\sqrt{3/2}$，故选 BD。"],
     variantQuestion: "若返回舱变轨到更高的绕月圆轨道，其周期会变大还是变小？"
   }
 }

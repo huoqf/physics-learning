@@ -18,7 +18,7 @@ export const hubei2024_10: GaokaoProblem = {
   difficulty: 5,
   textbookVersion: '2019人教版新教材',
   sourcePdf: '高考真题/湖北/2024年高考物理试卷（湖北）（教师版）.pdf',
-  sourcePages: 'P8–P10',
+  sourcePages: 'P6–P7',
   diagramId: 'prob-2024-hubei-10',
   stem:
     '如图所示，在光滑水平面上静止放置一质量为 $M$、长为 $L$ 的木块，质量为 $m$ 的子弹水平射入木块。设子弹在木块内运动过程中受到的阻力不变，其大小 $f$ 与射入初速度大小 $v_0$ 成正比，即 $f = kv_0$（$k$ 为已知常数）。改变子弹的初速度大小 $v_0$，若木块获得的速度最大，则（ ）\n\nA. 子弹的初速度大小为 $\\frac{2kL(m + M)}{mM}$\nB. 子弹在木块中运动的时间为 $\\frac{2mM}{k(m + M)}$\nC. 木块和子弹损失的总动能为 $\\frac{k^2 L^2 (m + M)}{mM}$\nD. 木块在加速过程中运动的距离为 $\\frac{mL}{m + M}$',

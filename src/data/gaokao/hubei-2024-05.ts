@@ -17,7 +17,7 @@ export const hubei2024_05: GaokaoProblem = {
   difficulty: 3,
   textbookVersion: '2019人教版新教材',
   sourcePdf: '高考真题/湖北/2024年高考物理试卷（湖北）（教师版）.pdf',
-  sourcePages: 'P3–P4',
+  sourcePages: 'P2–P3',
   diagramId: 'prob-2024-hubei-05',
   stem:
     '在如图所示电路中接入正弦交流电，灯泡 $\\mathrm{L}_1$ 的电阻是灯泡 $\\mathrm{L}_2$ 的 $2$ 倍。假设两个二极管正向电阻为 $0$、反向电阻无穷大。闭合开关 $\\mathrm{S}$，灯泡 $\\mathrm{L}_1$、$\\mathrm{L}_2$ 的电功率之比 $P_1 : P_2$ 为（ ）\n\nA. $2 : 1$\nB. $1 : 1$\nC. $1 : 2$\nD. $1 : 4$',

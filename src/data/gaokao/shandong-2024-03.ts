@@ -19,7 +19,7 @@ export const shandong2024_03: GaokaoProblem = {
   sourcePdf: "高考真题/山东/2024年高考物理试卷（山东）（教师版）.pdf",
   sourcePages: "P2",
   diagramId: "prob-2024-shandong-03",
-  stem: "如图所示，固定的光滑斜面上有一木板，其下端与斜面上 $A$ 点距离为 $L$。木板由静止释放，若木板长度 $L$，通过 $A$ 点的时间间隔为 $\\Delta t_1$；若木板长度为 $2L$，通过 $A$ 点的时间间隔为 $\\Delta t_2$。$\\Delta t_2:\\Delta t_1$ 为（  ）\n\nA. $(\\sqrt3-1):(\\sqrt2-1)$　　B. $(\\sqrt3-\\sqrt2):(\\sqrt2-1)$\n\nC. $(\\sqrt3+1):(\\sqrt2+1)$　　D. $(\\sqrt3+\\sqrt2):(\\sqrt2+1)$",
+  stem: "如图所示，固定的光滑斜面上有一木板，其下端与斜面上 $A$ 点距离为 $L$。木板由静止释放，若木板长度 $L$，通过 $A$ 点的时间间隔为 $\\Delta t_1$；若木板长度为 $2L$，通过 $A$ 点的时间间隔为 $\\Delta t_2$。$\\Delta t_2:\\Delta t_1$ 为（  ）\n\nA. $(\\sqrt3-1):(\\sqrt2-1)$\nB. $(\\sqrt3-\\sqrt2):(\\sqrt2-1)$\n\nC. $(\\sqrt3+1):(\\sqrt2+1)$\nD. $(\\sqrt3+\\sqrt2):(\\sqrt2+1)$",
   officialAnswer: "A",
   answerAnchorStatus: "official_verified",
   answerAnchorNote: "基于本地 2024 山东卷教师版 .pdf 文本层核阅（L1 解析）+ 公开原卷交叉核对 + 独立物理验算；已由本地教师版 .pdf 提取原卷题干配图并逐图核对入库，图像类设问与答案表述经看图复核。",

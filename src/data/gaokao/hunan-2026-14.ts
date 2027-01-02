@@ -17,8 +17,8 @@ export const hunan2026_14: GaokaoProblem = {
   masterModelId: 'model-induction-single-rod',
   difficulty: 4,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖南/2026年高考物理试卷（湖南）（解析卷）.docx',
-  sourcePages: 'P7–P8, P12',
+  sourcePdf: '高考真题/湖南/2026年高考物理试卷（湖南）（教师版）.pdf',
+  sourcePages: 'P11–P13',
   diagramId: 'prob-2026-hunan-14',
   stem:
     '某小组制作了一储能器，其两端电压 $U$ 与其储存的电荷量 $q$ 间的函数关系近似为 $U = kq$（$k$ 为常量）。将该储能器接入如图所示电路，$a$、$b$、$c$ 为固定的三个触点。两足够长的平行金属导轨固定于水平面上，电阻不计，间距为 $L$。导轨间有竖直向下的匀强磁场，磁感应强度为 $B$。质量为 $m$ 的导体棒垂直导轨放置，接入电路的阻值为 $r$。电源电动势为 $E$，内阻不计。定值电阻阻值为 $R$。$t_0$ 时刻开关 $S$ 与 $a$ 连接，直到导体棒做匀速运动，再于 $t_1$ 时刻切换开关与 $b$ 或 $c$ 连接。运动过程中导体棒与导轨始终垂直且接触良好，忽略摩擦。\n' +

@@ -24,11 +24,14 @@ type Token =
 const TOKEN_PATTERN =
   /(\$\$[\s\S]+?\$\$|\$(?!\$)[^$\n]+?\$|\*\*[^*\n]+?\*\*|`[^`\n]+?`)/g
 
-function tokenize(raw: string): Token[] {
+function tokenize(raw: string, allowBold = true): Token[] {
   const tokens: Token[] = []
   let lastIndex = 0
+  const pattern = allowBold
+    ? TOKEN_PATTERN
+    : /(\$\$[\s\S]+?\$\$|\$(?!\$)[^$\n]+?\$|`[^`\n]+?`)/g
 
-  for (const match of raw.matchAll(TOKEN_PATTERN)) {
+  for (const match of raw.matchAll(pattern)) {
     const start = match.index ?? 0
     if (start > lastIndex) {
       tokens.push({ kind: 'text', value: raw.slice(lastIndex, start) })
@@ -38,7 +41,7 @@ function tokenize(raw: string): Token[] {
       tokens.push({ kind: 'display', value: segment.slice(2, -2) })
     } else if (segment.startsWith('$') && segment.endsWith('$')) {
       tokens.push({ kind: 'inline', value: segment.slice(1, -1) })
-    } else if (segment.startsWith('**') && segment.endsWith('**')) {
+    } else if (allowBold && segment.startsWith('**') && segment.endsWith('**')) {
       tokens.push({ kind: 'bold', value: segment.slice(2, -2) })
     } else if (segment.startsWith('`') && segment.endsWith('`')) {
       tokens.push({ kind: 'code', value: segment.slice(1, -1) })
@@ -93,7 +96,7 @@ function renderTokens(tokens: readonly Token[]) {
     if (tok.kind === 'bold') {
       return (
         <strong key={tokIdx} className="font-semibold text-neutral-900">
-          {tok.value}
+          {renderTokens(tokenize(tok.value, false))}
         </strong>
       )
     }

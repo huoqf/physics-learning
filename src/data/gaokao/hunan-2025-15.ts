@@ -124,7 +124,7 @@ export const hunan2025_15: GaokaoProblem = {
           '系统水平方向不受外力，动量守恒：$mv_x = kmv_2 \\implies v_2 = \\frac{v_x}{k}$。\n' +
           '由相对速度垂直轻绳（沿绳方向速度相等）：\n' +
           '$$\\frac{v_x + v_2}{v_y} = \\tan 37^\\circ = \\frac{3}{4} \\implies \\frac{v_x}{v_y} = \\frac{3k}{4(k+1)}$$\n' +
-          '由人船模型水平位移守恒：$mx_1 = kmx_2$，且 $x_1 + x_2 = L + L\\cos 37^\\circ = 1.8L$，得滑杆向左移动距离 $x_2 = \\frac{1.8L}{k+1}$，因此松手点到 $A$ 点的水平距离为：\n' +
+          '由人船模型水平位移守恒：$mx_1 = kmx_2$，且 $x_1 + x_2 = L + L\\cos 37^\\circ = 1.8L$，得滑杆向右移动距离 $x_2 = \\frac{1.8L}{k+1}$，因此松手点到 $A$ 点的水平距离为：\n' +
           '$$x = 1.8L - x_2 = \\frac{1.8kL}{k+1}$$\n' +
           '斜抛阶段水平方向 $x = v_x t$，故：\n' +
           '$$\\frac{v_y t}{1} = \\frac{4(k+1)}{3k} \\cdot \\frac{1.8kL}{k+1} = 2.4L$$\n' +
@@ -193,7 +193,7 @@ export const hunan2025_15: GaokaoProblem = {
         expectedKeywords: ['2.4', '1.6'],
         successFeedback: '漂亮！$v_y t = 2.4L$、$v_y^2 = 1.6gL$，完全与 $k$ 无关！',
         diagnostics: {
-          missed_condition: '松手点到 $A$ 的水平距离被滑杆向左移动缩短为 $x = \\frac{1.8kL}{k+1}$。',
+          missed_condition: '松手点到 $A$ 的水平距离因滑杆向右移动而缩短为 $x = \\frac{1.8kL}{k+1}$。',
           wrong_model: '机器人相对滑杆的水平速度是 $v_x + v_2$（同向远离），不是 $v_x - v_2$。',
           tool_conversion_stuck: '由 $\\frac{v_x}{v_y} = \\frac{3k}{4(k+1)}$ 得 $v_y t = \\frac{4(k+1)}{3k} \\cdot \\frac{1.8kL}{k+1}$。',
           calculation_slip: '约分后得 $v_y t = 2.4L$，$t^2 = 3.6L/g$，$v_y^2 = 1.6gL$。',

@@ -17,8 +17,8 @@ export const hunan2026_13: GaokaoProblem = {
   masterModelId: 'model-optics-refraction',
   difficulty: 3,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖南/2026年高考物理试卷（湖南）（解析卷）.docx',
-  sourcePages: 'P7, P11',
+  sourcePdf: '高考真题/湖南/2026年高考物理试卷（湖南）（教师版）.pdf',
+  sourcePages: 'P10–P11',
   diagramId: 'prob-2026-hunan-13',
   stem:
     '车载摄像头需要有较大的拍摄角度。一摄像头由于结构限制，拍摄角度为 $120^\\circ$。如图，将摄像头嵌入均匀透明介质，介质截面为矩形。只考虑该截面内光线传播情况，通过空气与介质间界面的折射，可将实际拍摄角度扩大。\n' +

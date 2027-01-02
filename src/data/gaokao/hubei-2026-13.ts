@@ -17,8 +17,8 @@ export const hubei2026_13: GaokaoProblem = {
   masterModelId: 'model-harmonic-wave',
   difficulty: 3,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（解析卷）.docx',
-  sourcePages: 'P7',
+  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（教师版）.pdf',
+  sourcePages: 'P10',
   diagramId: 'prob-2026-hubei-13',
   stem:
     '一列简谐横波沿 $x$ 轴传播，波速为 $v = 2\\text{ m/s}$。$t = 0$ 时刻的波形图如图所示，此时 $x = 3\\text{ m}$ 处的质点 $P$ 的振动方向沿 $y$ 轴负方向，$x = 5\\text{ m}$ 和 $x = 11\\text{ m}$ 处的质点均处于平衡位置。\n' +

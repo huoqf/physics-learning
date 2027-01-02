@@ -16,8 +16,8 @@ export const hubei2026_12: GaokaoProblem = {
   knowledgeIds: ['experiment-2-1', 'experiment-1-1', 'mechanics-4-2'],
   difficulty: 3,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（解析卷）.docx',
-  sourcePages: 'P6–P7',
+  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（教师版）.pdf',
+  sourcePages: 'P9–P10',
   diagramId: 'prob-2026-hubei-12',
   stem:
     '某同学设计了一个验证牛顿第二定律的实验，使用的器材有：直导轨、小车、光电门、数字毫秒计、遮光条、天平、钩码、刻度尺、游标卡尺、定滑轮、细绳等。实验装置如图所示，光电门 1、2 分别固定在导轨 $A$、$B$ 处，遮光条安装在小车上，连接小车两端的细绳分别跨过左右定滑轮，各悬挂 $10$ 个质量均为 $m_0$ 的钩码，定滑轮间的细绳与导轨平行。重力加速度大小为 $g$。实验步骤如下：\n' +

@@ -17,7 +17,7 @@ export const hubei2024_01: GaokaoProblem = {
   difficulty: 2,
   textbookVersion: '2019人教版新教材',
   sourcePdf: '高考真题/湖北/2024年高考物理试卷（湖北）（教师版）.pdf',
-  sourcePages: 'P1–P2',
+  sourcePages: 'P1',
   stem:
     '《梦溪笔谈》中记录了一次罕见的雷击事件：房屋被雷击后，屋内的银饰、宝刀等金属熔化了，但是漆器、刀鞘等非金属却完好（原文为：“有一木格，其中杂贮诸器，其漆器银扣者，银悉熔流在地，漆器曾不焦灼。有一宝刀，极坚钢，就刀室中熔为汁，而室亦俨然”）。导致金属熔化而非金属完好的原因可能为（ ）\n\nA. 摩擦\nB. 声波\nC. 涡流\nD. 光照',
   officialAnswer: 'C. 涡流',

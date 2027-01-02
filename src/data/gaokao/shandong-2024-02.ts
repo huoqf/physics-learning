@@ -19,7 +19,7 @@ export const shandong2024_02: GaokaoProblem = {
   sourcePdf: "高考真题/山东/2024年高考物理试卷（山东）（教师版）.pdf",
   sourcePages: "P1–P2",
   diagramId: "prob-2024-shandong-02",
-  stem: "如图所示，国产人形机器人“天工”能平稳通过斜坡。若它可以在倾角不大于 $30^\\circ$ 的斜坡上稳定地站立和行走，且最大静摩擦力等于滑动摩擦力，则它的脚和斜面间的动摩擦因数不能小于（  ）\n\nA. $\\dfrac12$　　B. $\\dfrac{\\sqrt3}{3}$　　C. $\\dfrac{\\sqrt2}{2}$　　D. $\\dfrac{\\sqrt3}{2}$",
+  stem: "如图所示，国产人形机器人“天工”能平稳通过斜坡。若它可以在倾角不大于 $30^\\circ$ 的斜坡上稳定地站立和行走，且最大静摩擦力等于滑动摩擦力，则它的脚和斜面间的动摩擦因数不能小于（  ）\n\nA. $\\dfrac12$\nB. $\\dfrac{\\sqrt3}{3}$\nC. $\\dfrac{\\sqrt2}{2}$\nD. $\\dfrac{\\sqrt3}{2}$",
   officialAnswer: "B",
   answerAnchorStatus: "official_verified",
   answerAnchorNote: "基于本地 2024 山东卷教师版 .pdf 文本层核阅（L1 解析）+ 公开原卷交叉核对 + 独立物理验算；已由本地教师版 .pdf 提取原卷题干配图并逐图核对入库，图像类设问与答案表述经看图复核。",

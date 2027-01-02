@@ -19,7 +19,7 @@ export const jiangsu2024_05: GaokaoProblem = {
   sourcePdf: "高考真题/江苏/2024年高考物理试卷（江苏）（教师版）.pdf",
   sourcePages: "P2",
   diagramId: "prob-2024-jiangsu-05",
-  stem: "在原子跃迁中，辐射如图所示的 4 种光子，其中只有一种光子可使某金属发生光电效应，是哪一种（  ）\n\nA. $\\lambda_1$　　B. $\\lambda_2$　　C. $\\lambda_3$　　D. $\\lambda_4$",
+  stem: "在原子跃迁中，辐射如图所示的 4 种光子，其中只有一种光子可使某金属发生光电效应，是哪一种（  ）\n\nA. $\\lambda_1$\nB. $\\lambda_2$\nC. $\\lambda_3$\nD. $\\lambda_4$",
   officialAnswer: "C",
   answerAnchorStatus: "official_verified",
   answerAnchorNote: "基于本地 2024 江苏卷教师版 .pdf 文本层核阅（L1 解析）+ 公开原卷交叉核对 + 独立物理验算；已由本地教师版 .pdf 提取原卷题干配图并逐图核对入库，图像类设问与答案表述经看图复核。",

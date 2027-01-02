@@ -17,7 +17,7 @@ export const hubei2025_04: GaokaoProblem = {
   difficulty: 2,
   textbookVersion: '2019人教版新教材',
   sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（教师版）.pdf',
-  sourcePages: 'P3',
+  sourcePages: 'P2–P3',
   diagramId: 'prob-2025-hubei-04',
   stem:
     '如图所示，在磁感应强度大小为 $B$ 的匀强磁场中，放置一通电圆线圈，圆心为 $O$ 点，线圈平面与磁场垂直。在圆线圈的轴线上有 $M$ 和 $N$ 两点，它们到 $O$ 点的距离相等。已知 $M$ 点的总磁感应强度大小为零，则 $N$ 点的总磁感应强度大小为（　　）\n\n' +

@@ -17,7 +17,7 @@ export const hubei2025_11: GaokaoProblem = {
   difficulty: 3,
   textbookVersion: '2019人教版新教材',
   sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（教师版）.pdf',
-  sourcePages: 'P10–P12',
+  sourcePages: 'P8–P9',
   diagramId: 'prob-2025-hubei-11',
   stem:
     '某实验小组为测量一节干电池的电动势 $E$ 和内阻 $r$，设计了如图（a）所示电路，所用器材如下：干电池、智能手机、电流传感器、定值电阻 $R_0$、电阻箱、开关、导线等。按电路图连接电路，将智能手机与电流传感器通过蓝牙无线连接，闭合开关 $\\text{S}$，逐次改变电阻箱的阻值 $R$，用智能手机记录对应的电流传感器测得的电流 $I$。回答下列问题：\n' +

@@ -19,7 +19,7 @@ export const jiangsu2024_01: GaokaoProblem = {
   sourcePdf: "高考真题/江苏/2024年高考物理试卷（江苏）（教师版）.pdf",
   sourcePages: "P1",
   diagramId: "prob-2024-jiangsu-01",
-  stem: "在静电场中有 $a$、$b$ 两点，试探电荷在两点的静电力 $F$ 与电荷量 $q$ 满足如图所示的关系，请问 $a$、$b$ 两点的场强大小之比 $E_a:E_b$ 为（  ）\n\nA. $1:1$　　B. $2:1$　　C. $3:1$　　D. $4:1$",
+  stem: "在静电场中有 $a$、$b$ 两点，试探电荷在两点的静电力 $F$ 与电荷量 $q$ 满足如图所示的关系，请问 $a$、$b$ 两点的场强大小之比 $E_a:E_b$ 为（  ）\n\nA. $1:1$\nB. $2:1$\nC. $3:1$\nD. $4:1$",
   officialAnswer: "D",
   answerAnchorStatus: "official_verified",
   answerAnchorNote: "基于本地 2024 江苏卷教师版 .pdf 文本层核阅（L1 解析）+ 公开原卷交叉核对 + 独立物理验算；已由本地教师版 .pdf 提取原卷题干配图并逐图核对入库，图像类设问与答案表述经看图复核。",

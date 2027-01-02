@@ -19,7 +19,7 @@ export const jiangsu2024_11: GaokaoProblem = {
   sourcePdf: "高考真题/江苏/2024年高考物理试卷（江苏）（教师版）.pdf",
   sourcePages: "P5",
   diagramId: "prob-2024-jiangsu-11",
-  stem: "如图所示，细绳穿过竖直的管子拴住一个小球，让小球在 $A$ 高度处作水平面内的匀速圆周运动，现用力将细绳缓慢下拉，使小球在 $B$ 高度处作水平面内的匀速圆周运动，$A$、$B$ 在同一竖直线上，不计一切摩擦，则（  ）\n\nA. 线速度 $v_A>v_B$　　B. 角速度 $\\omega_A>\\omega_B$\n\nC. 向心加速度 $a_A<a_B$　　D. 向心力 $F_A>F_B$",
+  stem: "如图所示，细绳穿过竖直的管子拴住一个小球，让小球在 $A$ 高度处作水平面内的匀速圆周运动，现用力将细绳缓慢下拉，使小球在 $B$ 高度处作水平面内的匀速圆周运动，$A$、$B$ 在同一竖直线上，不计一切摩擦，则（  ）\n\nA. 线速度 $v_A>v_B$\nB. 角速度 $\\omega_A>\\omega_B$\n\nC. 向心加速度 $a_A<a_B$\nD. 向心力 $F_A>F_B$",
   officialAnswer: "C",
   answerAnchorStatus: "official_verified",
   answerAnchorNote: "基于本地 2024 江苏卷教师版 .pdf 文本层核阅（L1 解析）+ 公开原卷交叉核对 + 独立物理验算；已由本地教师版 .pdf 提取原卷题干配图并逐图核对入库，图像类设问与答案表述经看图复核。",

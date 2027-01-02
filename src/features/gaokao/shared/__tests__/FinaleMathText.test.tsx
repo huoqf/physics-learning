@@ -45,4 +45,21 @@ describe('FinaleMathText Markdown 表格渲染', () => {
     expect(container.querySelectorAll('thead th')).toHaveLength(2)
     expect(container.querySelectorAll('tbody td')).toHaveLength(2)
   })
+
+  it('粗体 **...** 内部嵌套 $...$ 公式时正确渲染 KaTeX，不裸露源码', () => {
+    const sample = '**刚过 $cd$ 后**，单位为 **$\\text{cm}$**，且 **半径 $R = \\frac{10}{3}L$**。'
+    const { container } = render(<FinaleMathText text={sample} />)
+
+    const strongs = Array.from(container.querySelectorAll('strong'))
+    expect(strongs).toHaveLength(3)
+    for (const s of strongs) {
+      expect(s.querySelector('.katex')).not.toBeNull()
+    }
+    const clone = container.cloneNode(true) as HTMLElement
+    clone.querySelectorAll('.katex-mathml').forEach((el) => el.remove())
+    const visibleText = clone.textContent ?? ''
+    expect(visibleText).not.toContain('$')
+    expect(visibleText).not.toContain('\\text')
+    expect(visibleText).not.toContain('\\frac')
+  })
 })

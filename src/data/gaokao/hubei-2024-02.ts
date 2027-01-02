@@ -17,7 +17,7 @@ export const hubei2024_02: GaokaoProblem = {
   difficulty: 1,
   textbookVersion: '2019人教版新教材',
   sourcePdf: '高考真题/湖北/2024年高考物理试卷（湖北）（教师版）.pdf',
-  sourcePages: 'P2',
+  sourcePages: 'P1',
   stem:
     '硼中子俘获疗法是目前治疗癌症最先进的手段之一，$_{5}^{10}\\mathrm{B} + _{0}^{1}\\mathrm{n} \\to _{3}^{a}\\mathrm{X} + _{b}^{4}\\mathrm{Y}$ 是该疗法中一种核反应的方程，其中 $\\mathrm{X}$、$\\mathrm{Y}$ 代表两种不同的原子核，则（ ）\n\nA. $a = 7$，$b = 1$\nB. $a = 7$，$b = 2$\nC. $a = 6$，$b = 1$\nD. $a = 6$，$b = 2$',
   officialAnswer: 'B. a = 7，b = 2',

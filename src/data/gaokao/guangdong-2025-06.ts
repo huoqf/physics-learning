@@ -50,7 +50,7 @@ export const guangdong2025_06: GaokaoProblem = {
         {
           name: '动能定理累计加速与半径锁定 B',
           textbookModule: '必修二 · 动能定理 + 选必二 · 磁偏转半径',
-          coreIdea: '每加速一次动能增加 $qU$，加速 $k$ 次后 $\\frac{1}{2}mv^2 - \\frac{1}{2}mv_0^2 = kqU$；再代入 $B = \\frac{mv}{qR}$ 得同步磁场强度。',
+          coreIdea: '每加速一次动能增加 $qU$，加速 $k$ 次后 $\\frac{1}{2}mv^2 - \\frac{1}{2}mv_0^2 = kqU$；再代入 $B = \\frac{mv}{qR}$ 得同步磁感应强度。',
           knowledgeId: 'electricity-3-3',
         },
       ],

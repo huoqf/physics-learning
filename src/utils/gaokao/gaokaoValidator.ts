@@ -14,7 +14,7 @@ export const FORBIDDEN_LEGACY_TOPIC_RULES: ReadonlyArray<{
 }> = [
   { label: '相对论质量', pattern: /相对论质量/ },
   { label: '质速关系', pattern: /质速关系/ },
-  { label: '磁场强度B', pattern: /磁场强度\s*B/ },
+  { label: '磁场强度', pattern: /(?<!并非|不是|称作|误称)磁场强度/ },
   { label: '惯性力', pattern: /(?<!无|非|不(?:存在|是)|并(?:非|无))惯性力/ },
   { label: '离心力', pattern: /(?<!无|非|不(?:存在|是)|并(?:非|无))离心力/ },
 ]

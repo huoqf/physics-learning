@@ -18,7 +18,7 @@ export const hubei2025_06: GaokaoProblem = {
   difficulty: 3,
   textbookVersion: '2019人教版新教材',
   sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（教师版）.pdf',
-  sourcePages: 'P4–P5',
+  sourcePages: 'P3–P4',
   stem:
     '某网球运动员两次击球时，击球点离网的水平距离均为 $L$，离地高度分别为 $\\frac{L}{2}$、$L$，网球离开球拍瞬间的速度大小相等，方向分别斜向上、斜向下，且与水平方向夹角均为 $\\theta$。击球后网球均刚好直接掠过球网，运动轨迹平面与球网垂直，忽略空气阻力，$\\tan\\theta$ 的值为（　　）\n\n' +
     'A. $\\frac{1}{2}$\n' +

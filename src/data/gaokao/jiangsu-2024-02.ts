@@ -18,7 +18,7 @@ export const jiangsu2024_02: GaokaoProblem = {
   textbookVersion: "2019人教版新教材",
   sourcePdf: "高考真题/江苏/2024年高考物理试卷（江苏）（教师版）.pdf",
   sourcePages: "P1",
-  stem: "用立体影院的特殊眼镜去观看手机液晶屏幕，左镜片明亮，右镜片暗，现在将手机屏幕旋转 $90^\\circ$，会观察到（  ）\n\nA. 两镜片都变亮　　B. 两镜片都变暗\n\nC. 两镜片没有任何变化　　D. 左镜片变暗，右镜片变亮",
+  stem: "用立体影院的特殊眼镜去观看手机液晶屏幕，左镜片明亮，右镜片暗，现在将手机屏幕旋转 $90^\\circ$，会观察到（  ）\n\nA. 两镜片都变亮\nB. 两镜片都变暗\n\nC. 两镜片没有任何变化\nD. 左镜片变暗，右镜片变亮",
   officialAnswer: "D",
   answerAnchorStatus: "official_verified",
   answerAnchorNote: "基于本地 2024 江苏卷教师版 .pdf 文本层核阅（L1 解析）+ 公开原卷交叉核对 + 独立物理验算；本题原卷无题干配图。",

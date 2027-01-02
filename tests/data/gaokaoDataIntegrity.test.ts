@@ -1,3 +1,5 @@
+import fs from 'node:fs'
+import path from 'node:path'
 import katex from 'katex'
 import { describe, expect, it } from 'vitest'
 import {
@@ -352,6 +354,43 @@ describe('高考物理真题库数据完整性与新课标红线守卫', () => {
       if (!usedBy.has(key)) {
         bad.push(`problemDiagramRegistry["${key}"] 无任何题目引用（僵尸条目或串号）`)
       }
+    }
+    expect(bad).toEqual([])
+  })
+
+  it('公式内中文下标须包裹 \\text{}，题干禁止误写「上方配图」且本地原卷路径有效', () => {
+    const bad: string[] = []
+    const mathRe = /\$\$([\s\S]*?)\$\$|\$(?!\$)([^$\n]*?)\$/g
+    const hasRawExamDir = fs.existsSync(path.resolve('高考真题'))
+
+    for (const p of GAOKAO_PROBLEMS) {
+      if (/上方配图|上图/.test(p.stem)) {
+        bad.push(`${p.id}.stem: 含相反图注指向「上方配图/上图」（示意图始终渲染在题干下方）`)
+      }
+      if (hasRawExamDir && p.sourcePdf && !fs.existsSync(path.resolve(p.sourcePdf))) {
+        bad.push(`${p.id}.sourcePdf: 本地原卷不存在 -> "${p.sourcePdf}"`)
+      }
+      const walk = (v: unknown, loc: string) => {
+        if (typeof v === 'string') {
+          for (const m of v.matchAll(mathRe)) {
+            let expr = m[1] ?? m[2] ?? ''
+            for (let i = 0; i < 4; i++) {
+              expr = expr.replace(
+                /\\(?:text|mathrm|textbf|mathbf|operatorname)\{[^{}]*\}/g,
+                '',
+              )
+            }
+            if (/[\u4e00-\u9fa5]/.test(expr)) {
+              bad.push(`${loc}: 公式内含未包裹 \\text{} 的裸汉字 -> ${JSON.stringify((m[0] ?? '').slice(0, 50))}`)
+            }
+          }
+        } else if (Array.isArray(v)) {
+          v.forEach((x, i) => walk(x, `${loc}[${i}]`))
+        } else if (v && typeof v === 'object') {
+          for (const [k, x] of Object.entries(v)) walk(x, `${loc}.${k}`)
+        }
+      }
+      walk(p, p.id)
     }
     expect(bad).toEqual([])
   })

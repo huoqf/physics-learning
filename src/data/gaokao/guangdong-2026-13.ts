@@ -17,8 +17,8 @@ export const guangdong2026_13: GaokaoProblem = {
   masterModelId: 'model-gas-thermodynamics',
   difficulty: 3,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/广东/2026年高考物理试卷（广东）（解析版）.pdf',
-  sourcePages: 'P8–P9',
+  sourcePdf: '高考真题/广东/2026年高考物理试卷（广东）（教师版）.pdf',
+  sourcePages: 'P10–P11',
   diagramId: 'prob-2026-guangdong-13',
   stem:
     '图（a）所示的空气垫是由多个相连的独立气室构成的包装材料，其简化模型如图（b）。充气前气室内均没有气体，在室温 $T_0$ 下，将压强 $p_0$、体积 $V_0$ 的气体通过单向阀充入 $10$ 个气室（忽略气道内气体），此时每个气室均为圆柱体，横截面半径为 $r$，长度为 $h$。当充气后的气室受到挤压变形时，其横截面变成图（c）所示的“跑道”形（两端是直径为 $d$ 的半圆），且气室长度、横截面周长均保持不变，气室内气体可视为理想气体，充气及挤压变形过程中气体温度始终与室温相同。\n' +

@@ -1,15 +1,13 @@
 /**
  * @file src/components/Physics/ProblemDiagrams/Gaokao2024ExtractedDiagrams.tsx
- * @description 2024 江苏/广东/湖南/山东真题题干配图(直接取自教师版 PDF 原图提取的
- * 矢量 SVG 与位图, 由 scripts/extract-pdf-diagrams.py 提取、人工逐图核对归属后入库)。
- * 本文件由 scripts/migrate-diagrams-2024.py 生成, 请勿手工编辑生成段;
- * 调整布局请改脚本中的 ROWS/LABELS 后重新生成。
- * 严格遵守项目规范: 组件内零硬编码 hex 颜色(使用 theme TOKENS)。
+ * @description 2024 江苏/广东/湖南/山东/湖北五省真题题干配图（全部取自零水印教师版 PDF 原图提取件）。
+ * 本文件由 scripts/migrate-diagrams-2024-2026.py 生成，请勿手工编辑生成段。
+ * 严格遵守项目规范：零硬编码 hex 颜色（公共工厂使用 theme TOKENS）。
  */
 
 import React from 'react'
-import { colors } from '@/theme'
 import type { ProblemDiagramProps } from './GaokaoProblemDiagrams'
+import { makeExtractedDiagram } from './extractedDiagramFactory'
 
 import prob_2024_guangdong_01_src from '@/assets/gaokao-diagrams/prob-2024-guangdong-01.svg'
 import prob_2024_guangdong_03_src from '@/assets/gaokao-diagrams/prob-2024-guangdong-03.svg'
@@ -33,6 +31,20 @@ import prob_2024_guangdong_13_src from '@/assets/gaokao-diagrams/prob-2024-guang
 import prob_2024_guangdong_14_a from '@/assets/gaokao-diagrams/prob-2024-guangdong-14-a.svg'
 import prob_2024_guangdong_14_b from '@/assets/gaokao-diagrams/prob-2024-guangdong-14-b.png'
 import prob_2024_guangdong_15_src from '@/assets/gaokao-diagrams/prob-2024-guangdong-15.png'
+import prob_2024_hubei_03_src from '@/assets/gaokao-diagrams/prob-2024-hubei-03.png'
+import prob_2024_hubei_04_src from '@/assets/gaokao-diagrams/prob-2024-hubei-04.png'
+import prob_2024_hubei_05_src from '@/assets/gaokao-diagrams/prob-2024-hubei-05.png'
+import prob_2024_hubei_06_src from '@/assets/gaokao-diagrams/prob-2024-hubei-06.png'
+import prob_2024_hubei_07_src from '@/assets/gaokao-diagrams/prob-2024-hubei-07.png'
+import prob_2024_hubei_09_src from '@/assets/gaokao-diagrams/prob-2024-hubei-09.png'
+import prob_2024_hubei_10_src from '@/assets/gaokao-diagrams/prob-2024-hubei-10.png'
+import prob_2024_hubei_11_a from '@/assets/gaokao-diagrams/prob-2024-hubei-11-a.png'
+import prob_2024_hubei_11_b from '@/assets/gaokao-diagrams/prob-2024-hubei-11-b.png'
+import prob_2024_hubei_12_a from '@/assets/gaokao-diagrams/prob-2024-hubei-12-a.png'
+import prob_2024_hubei_12_b from '@/assets/gaokao-diagrams/prob-2024-hubei-12-b.png'
+import prob_2024_hubei_13_src from '@/assets/gaokao-diagrams/prob-2024-hubei-13.png'
+import prob_2024_hubei_14_src from '@/assets/gaokao-diagrams/prob-2024-hubei-14.png'
+import prob_2024_hubei_15_src from '@/assets/gaokao-diagrams/prob-2024-hubei-15.png'
 import prob_2024_hunan_02_src from '@/assets/gaokao-diagrams/prob-2024-hunan-02.svg'
 import prob_2024_hunan_03_src from '@/assets/gaokao-diagrams/prob-2024-hunan-03.svg'
 import prob_2024_hunan_04_src from '@/assets/gaokao-diagrams/prob-2024-hunan-04.svg'
@@ -90,73 +102,6 @@ import prob_2024_shandong_16_src from '@/assets/gaokao-diagrams/prob-2024-shando
 import prob_2024_shandong_17_src from '@/assets/gaokao-diagrams/prob-2024-shandong-17.png'
 import prob_2024_shandong_18_src from '@/assets/gaokao-diagrams/prob-2024-shandong-18.svg'
 
-interface ExtractedSpec {
-  title: string
-  items: { src: string; w: number; h: number; label?: string }[]
-  rows: number[][]
-}
-
-const W = 560
-const GAP = 14
-const LABEL_H = 20
-const MAX_ROW_H = 300
-
-function makeExtractedDiagram(spec: ExtractedSpec): React.FC<ProblemDiagramProps> {
-  return function ExtractedDiagram() {
-    const rowHeights = spec.rows.map(idxs => {
-      const aspect = idxs.reduce((s, i) => s + spec.items[i].w / spec.items[i].h, 0)
-      return Math.min(MAX_ROW_H, (W - GAP * (idxs.length - 1)) / aspect)
-    })
-    const rowLabelPad = spec.rows.map(idxs => (idxs.some(i => spec.items[i].label) ? LABEL_H : 0))
-    const heights = spec.rows.map((_, r) => rowHeights[r] + rowLabelPad[r])
-    const H = heights.reduce((a, b) => a + b, 0) + GAP * (spec.rows.length - 1)
-    let y = 0
-    return (
-      <svg
-        role="img"
-        aria-label={spec.title}
-        viewBox={`0 0 ${W} ${H}`}
-        className="mx-auto block w-full max-w-[560px] select-none"
-      >
-        <title>{spec.title}</title>
-        {spec.rows.map((idxs, r) => {
-          const rh = rowHeights[r]
-          const totalW = idxs.reduce((s, i) => s + spec.items[i].w * (rh / spec.items[i].h), 0) + GAP * (idxs.length - 1)
-          let x = (W - totalW) / 2
-          const top = y + rowLabelPad[r]
-          const nodes = idxs.map((i, k) => {
-            const it = spec.items[i]
-            const w = it.w * (rh / it.h)
-            const node = (
-              <g key={`${r}-${k}`}>
-                {it.label && (
-                  <text
-                    x={x + w / 2}
-                    y={top - 6}
-                    textAnchor="middle"
-                    fontSize={13}
-                    fill={colors.neutral[700]}
-                  >
-                    {it.label}
-                  </text>
-                )}
-                <image href={it.src} x={x} y={top} width={w} height={rh} />
-              </g>
-            )
-            x += w + GAP
-            return node
-          })
-          y += heights[r] + GAP
-          return <g key={r}>{nodes}</g>
-        })}
-      </svg>
-    )
-  }
-}
-
-/**
- * 2024 四省真题题干配图注册表(覆盖手写 TSX 同名 diagramId)。
- */
 export const prob2024ExtractedRegistry: Record<string, React.FC<ProblemDiagramProps>> = {
   'prob-2024-jiangsu-01': makeExtractedDiagram({ title: "2024 江苏第 1 题题干示意图", items: [{ src: prob_2024_jiangsu_01_src, w: 110.0, h: 85.0 }], rows: [[0]] }),
   'prob-2024-jiangsu-04': makeExtractedDiagram({ title: "2024 江苏第 4 题题干示意图", items: [{ src: prob_2024_jiangsu_04_src, w: 124.0, h: 44.0 }], rows: [[0]] }),
@@ -180,7 +125,7 @@ export const prob2024ExtractedRegistry: Record<string, React.FC<ProblemDiagramPr
   'prob-2024-guangdong-09': makeExtractedDiagram({ title: "2024 广东第 9 题题干示意图", items: [{ src: prob_2024_guangdong_09_src, w: 95.0, h: 95.0 }], rows: [[0]] }),
   'prob-2024-guangdong-10': makeExtractedDiagram({ title: "2024 广东第 10 题题干示意图", items: [{ src: prob_2024_guangdong_10_src, w: 156.0, h: 77.0 }], rows: [[0]] }),
   'prob-2024-guangdong-11': makeExtractedDiagram({ title: "2024 广东第 11 题题干示意图", items: [{ src: prob_2024_guangdong_11_a, w: 460.6, h: 120.9 }, { src: prob_2024_guangdong_11_b, w: 240.0, h: 124.0 }], rows: [[0],[1]] }),
-  'prob-2024-guangdong-12': makeExtractedDiagram({ title: "2024 广东第 12 题题干示意图", items: [{ src: prob_2024_guangdong_12_a, w: 95.0, h: 97.0 }, { src: prob_2024_guangdong_12_b, w: 238.0, h: 109.0 }, { src: prob_2024_guangdong_12_c, w: 108.0, h: 72.0 }], rows: [[0,2],[1]] }),
+  'prob-2024-guangdong-12': makeExtractedDiagram({ title: "2024 广东第 12 题题干示意图", items: [{ src: prob_2024_guangdong_12_a, w: 95.0, h: 97.0 }, { src: prob_2024_guangdong_12_b, w: 238.0, h: 109.0 }, { src: prob_2024_guangdong_12_c, w: 108.0, h: 72.0 }], rows: [[0,1],[2]] }),
   'prob-2024-guangdong-13': makeExtractedDiagram({ title: "2024 广东第 13 题题干示意图", items: [{ src: prob_2024_guangdong_13_src, w: 124.0, h: 92.0 }], rows: [[0]] }),
   'prob-2024-guangdong-14': makeExtractedDiagram({ title: "2024 广东第 14 题题干示意图", items: [{ src: prob_2024_guangdong_14_a, w: 135.0, h: 127.0 }, { src: prob_2024_guangdong_14_b, w: 226.8, h: 126.3 }], rows: [[0,1]] }),
   'prob-2024-guangdong-15': makeExtractedDiagram({ title: "2024 广东第 15 题题干示意图", items: [{ src: prob_2024_guangdong_15_src, w: 226.8, h: 74.3 }], rows: [[0]] }),
@@ -201,7 +146,7 @@ export const prob2024ExtractedRegistry: Record<string, React.FC<ProblemDiagramPr
   'prob-2024-shandong-04': makeExtractedDiagram({ title: "2024 山东第 4 题题干示意图", items: [{ src: prob_2024_shandong_04_src, w: 212.6, h: 91.1 }], rows: [[0]] }),
   'prob-2024-shandong-06': makeExtractedDiagram({ title: "2024 山东第 6 题题干示意图", items: [{ src: prob_2024_shandong_06_src, w: 118.0, h: 88.0 }], rows: [[0]] }),
   'prob-2024-shandong-07': makeExtractedDiagram({ title: "2024 山东第 7 题题干示意图", items: [{ src: prob_2024_shandong_07_src, w: 164.0, h: 34.0 }], rows: [[0]] }),
-  'prob-2024-shandong-08': makeExtractedDiagram({ title: "2024 山东第 8 题题干示意图", items: [{ src: prob_2024_shandong_08_a, w: 241.0, h: 80.6 }, { src: prob_2024_shandong_08_b, w: 106.0, h: 111.0, label: "A" }, { src: prob_2024_shandong_08_c, w: 107.0, h: 111.0, label: "B" }, { src: prob_2024_shandong_08_d, w: 107.0, h: 111.0, label: "C" }, { src: prob_2024_shandong_08_e, w: 108.0, h: 111.0, label: "D" }], rows: [[0],[1,2,3,4]] }),
+  'prob-2024-shandong-08': makeExtractedDiagram({ title: "2024 山东第 8 题题干示意图", items: [{ src: prob_2024_shandong_08_a, w: 241.0, h: 80.6 }, { src: prob_2024_shandong_08_b, w: 106.0, h: 111.0, label: "A" }, { src: prob_2024_shandong_08_c, w: 107.0, h: 111.0, label: "B" }, { src: prob_2024_shandong_08_d, w: 107.0, h: 111.0, label: "C" }, { src: prob_2024_shandong_08_e, w: 108.0, h: 111.0, label: "D" }], rows: [[0],[1,2],[3,4]] }),
   'prob-2024-shandong-09': makeExtractedDiagram({ title: "2024 山东第 9 题题干示意图", items: [{ src: prob_2024_shandong_09_src, w: 171.0, h: 86.0 }], rows: [[0]] }),
   'prob-2024-shandong-10': makeExtractedDiagram({ title: "2024 山东第 10 题题干示意图", items: [{ src: prob_2024_shandong_10_src, w: 115.0, h: 74.0 }], rows: [[0]] }),
   'prob-2024-shandong-11': makeExtractedDiagram({ title: "2024 山东第 11 题题干示意图", items: [{ src: prob_2024_shandong_11_src, w: 145.0, h: 78.0 }], rows: [[0]] }),
@@ -212,4 +157,16 @@ export const prob2024ExtractedRegistry: Record<string, React.FC<ProblemDiagramPr
   'prob-2024-shandong-16': makeExtractedDiagram({ title: "2024 山东第 16 题题干示意图", items: [{ src: prob_2024_shandong_16_src, w: 116.2, h: 111.4 }], rows: [[0]] }),
   'prob-2024-shandong-17': makeExtractedDiagram({ title: "2024 山东第 17 题题干示意图", items: [{ src: prob_2024_shandong_17_src, w: 255.1, h: 87.2 }], rows: [[0]] }),
   'prob-2024-shandong-18': makeExtractedDiagram({ title: "2024 山东第 18 题题干示意图", items: [{ src: prob_2024_shandong_18_src, w: 183.0, h: 117.0 }], rows: [[0]] }),
+  'prob-2024-hubei-03': makeExtractedDiagram({ title: "2024 湖北第 3 题题干示意图", items: [{ src: prob_2024_hubei_03_src, w: 459, h: 294 }], rows: [[0]] }),
+  'prob-2024-hubei-04': makeExtractedDiagram({ title: "2024 湖北第 4 题题干示意图", items: [{ src: prob_2024_hubei_04_src, w: 225, h: 261 }], rows: [[0]] }),
+  'prob-2024-hubei-05': makeExtractedDiagram({ title: "2024 湖北第 5 题题干示意图", items: [{ src: prob_2024_hubei_05_src, w: 324, h: 210 }], rows: [[0]] }),
+  'prob-2024-hubei-06': makeExtractedDiagram({ title: "2024 湖北第 6 题题干示意图", items: [{ src: prob_2024_hubei_06_src, w: 261, h: 207 }], rows: [[0]] }),
+  'prob-2024-hubei-07': makeExtractedDiagram({ title: "2024 湖北第 7 题题干示意图", items: [{ src: prob_2024_hubei_07_src, w: 417, h: 300 }], rows: [[0]] }),
+  'prob-2024-hubei-09': makeExtractedDiagram({ title: "2024 湖北第 9 题题干示意图", items: [{ src: prob_2024_hubei_09_src, w: 417, h: 225 }], rows: [[0]] }),
+  'prob-2024-hubei-10': makeExtractedDiagram({ title: "2024 湖北第 10 题题干示意图", items: [{ src: prob_2024_hubei_10_src, w: 462, h: 126 }], rows: [[0]] }),
+  'prob-2024-hubei-11': makeExtractedDiagram({ title: "2024 湖北第 11 题题干示意图", items: [{ src: prob_2024_hubei_11_a, w: 439, h: 423, label: "图 a" }, { src: prob_2024_hubei_11_b, w: 740, h: 905, label: "图 b" }], rows: [[0,1]] }),
+  'prob-2024-hubei-12': makeExtractedDiagram({ title: "2024 湖北第 12 题题干示意图", items: [{ src: prob_2024_hubei_12_a, w: 395, h: 582, label: "图 a" }, { src: prob_2024_hubei_12_b, w: 776, h: 835, label: "图 b" }], rows: [[0,1]] }),
+  'prob-2024-hubei-13': makeExtractedDiagram({ title: "2024 湖北第 13 题题干示意图", items: [{ src: prob_2024_hubei_13_src, w: 291, h: 300 }], rows: [[0]] }),
+  'prob-2024-hubei-14': makeExtractedDiagram({ title: "2024 湖北第 14 题题干示意图", items: [{ src: prob_2024_hubei_14_src, w: 456, h: 216 }], rows: [[0]] }),
+  'prob-2024-hubei-15': makeExtractedDiagram({ title: "2024 湖北第 15 题题干示意图", items: [{ src: prob_2024_hubei_15_src, w: 744, h: 234 }], rows: [[0]] }),
 }

@@ -40,7 +40,7 @@ export const jiangsu2025_04: GaokaoProblem = {
         {
           name: '匀速圆周运动与速度合成',
           textbookModule: '必修第二册 · 圆周运动',
-          coreIdea: '相对地面，$O\'$ 固连底盘做匀速圆周运动；$A$ 点的速度是底盘圆周运动牵连速度与转杯自转相对速度的矢量和。',
+          coreIdea: '相对地面，$O\'$ 固连底盘做匀速圆周运动；$A$ 点的速度是底盘圆周运动与转杯自转的矢量和：$\\vec{v}_A = \\vec{v}_{O\'} + \\vec{v}_{A\\text{绕}O\'}$。',
           knowledgeId: 'mechanics-5-4',
           animId: 'anim-circular-motion',
           animParams: { r: 5, omega: 1, t: 0 },
@@ -81,9 +81,9 @@ export const jiangsu2025_04: GaokaoProblem = {
         motivation: '在 $O, O\', A$ 自上而下共线的图示时刻，切线方向都水平向左，速度大小可直接比较。',
         derivation:
           '底盘与转杯均沿顺时针转动。图示时刻 $A$ 在 $OO\'$ 延长线（最下端）：\n' +
-          '1. 随底盘转动时，$A$ 点的转动半径 $OA > OO\'$，因此牵连速度向左且大于 $v_{O\'}$；\n' +
-          '2. 相对转杯自转时，$A$ 点的相对速度同样水平向左。\n' +
-          '两速度同向叠加，故此时 $v_A > v_{O\'}$，C、D 错误。选 B。',
+          '1. 随平动参考系平移时，$O\'$ 的速度 $v_{O\'}$ 水平向左；\n' +
+          '2. 在随 $O\'$ 平动但方向不变的参考系中，$A$ 绕 $O\'$ 的线速度 $v_{A\\text{绕}O\'}$ 同样水平向左。\n' +
+          '两速度同向叠加（$\\vec{v}_A = \\vec{v}_{O\'} + \\vec{v}_{A\\text{绕}O\'}$），故此时 $v_A > v_{O\'}$，C、D 错误。选 B。',
       },
     ],
     hintCards: [

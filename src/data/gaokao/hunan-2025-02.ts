@@ -23,7 +23,7 @@ export const hunan2025_02: GaokaoProblem = {
     '如图，物块以某一初速度滑上足够长的固定光滑斜面，物块的水平位移、竖直位移、水平速度、竖直速度分别用 $x$、$y$、$v_x$、$v_y$ 表示。物块向上运动过程中，下列图像可能正确的是（　　）\n\n' +
     'A. $v_x\\text{-}x$ 图像为向下倾斜的直线\n' +
     'B. $v_x\\text{-}x$ 图像为过原点向上倾斜的直线\n' +
-    'C. $v_y\\text{-}y$ 图像为向下凹（开口向左/下凸向外侧）减小的曲线\n' +
+    'C. $v_y\\text{-}y$ 图像为上凸递减的曲线\n' +
     'D. $v_y\\text{-}y$ 图像为向下倾斜的直线',
   officialAnswer: 'C',
   answerAnchorStatus: 'official_verified',
@@ -149,7 +149,7 @@ export const hunan2025_02: GaokaoProblem = {
         diagnostics: {
           missed_condition: '选项 A、D 都是直线，只有 C 是递减的抛物线一支。',
           wrong_model: '开口向左的抛物线在接近 $y$ 轴截距时变陡，不是变缓。',
-          tool_conversion_stuck: '在 $v^2 = c - ky$ 中，当 $v \\to 0$ 时 $\\frac{dv}{dy} = -\\frac{k}{2v} \\to -\\infty$，说明越靠右越陡。',
+          tool_conversion_stuck: '在 $v_y^2 = v_{0y}^2 - 2a_y y$ 中，抛物线开口向左，靠近最高点（$v_y = 0$）时曲线越来越陡，故为上凸递减。',
           calculation_slip: '核对选项字母为 C。',
         },
       },

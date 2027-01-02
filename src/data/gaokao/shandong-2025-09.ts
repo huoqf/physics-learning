@@ -94,10 +94,10 @@ export const shandong2025_09: GaokaoProblem = {
       { level: 3, stage: '同侧法', prompt: '$6\\text{ s}$ 分别是 $T_{\\text{甲}}$ 的 $1.5$ 倍和 $T_{\\text{乙}}$ 的 $1$ 倍，用同侧法判断 $t = 0$ 时的方向再翻转/保持。' },
     ],
     microVariant: {
-      title: '微变式：检查两列波在 x = 0 处相遇时刻',
-      statement: '在 $t = 0$ 时刻，甲波波前在 $x = -2\\text{ m}$，乙波波前在 $x = 2\\text{ m}$，两波波速均为 $1\\text{ m/s}$，它们最早在什么时刻相遇？',
+      title: '微变式：两列波改为相向传播时在 x = 0 处相遇时刻',
+      statement: '在 $t = 0$ 时刻，甲波波前在 $x = -2\\text{ m}$，乙波波前在 $x = 2\\text{ m}$，两波波速均为 $1\\text{ m/s}$。若改为甲波沿 $+x$ 方向、乙波沿 $-x$ 方向相向传播，它们最早在什么时刻相遇？',
       oralRequirement: '口述相遇时刻与位置。',
-      referenceApproach: '两波相向传播，相对速度为 $2\\text{ m/s}$，间距 $4\\text{ m}$，故在 $t = 2\\text{ s}$ 时相遇于原点 $x = 0$ 处！',
+      referenceApproach: '改为相向传播后，相对速度为 $2\\text{ m/s}$，间距 $4\\text{ m}$，故在 $t = 2\\text{ s}$ 时相遇于原点 $x = 0$ 处！（原题中甲向左、乙向右，两波背向远离永不相遇。）',
     },
   },
   coachScript: {

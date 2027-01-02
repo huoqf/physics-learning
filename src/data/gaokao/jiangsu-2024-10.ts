@@ -19,7 +19,7 @@ export const jiangsu2024_10: GaokaoProblem = {
   sourcePdf: "高考真题/江苏/2024年高考物理试卷（江苏）（教师版）.pdf",
   sourcePages: "P4–P5",
   diagramId: "prob-2024-jiangsu-10",
-  stem: "如图所示，在绝缘的水平面上，有闭合的两个线圈 $a$、$b$，线圈 $a$ 处在匀强磁场中，现将线圈 $a$ 从磁场中匀速拉出，线圈 $a$、$b$ 中产生的感应电流方向分别是（  ）\n\nA. 顺时针，顺时针　　B. 顺时针，逆时针\n\nC. 逆时针，顺时针　　D. 逆时针，逆时针",
+  stem: "如图所示，在绝缘的水平面上，有闭合的两个线圈 $a$、$b$，线圈 $a$ 处在匀强磁场中，现将线圈 $a$ 从磁场中匀速拉出，线圈 $a$、$b$ 中产生的感应电流方向分别是（  ）\n\nA. 顺时针，顺时针\nB. 顺时针，逆时针\n\nC. 逆时针，顺时针\nD. 逆时针，逆时针",
   officialAnswer: "A",
   answerAnchorStatus: "official_verified",
   answerAnchorNote: "基于本地 2024 江苏卷教师版 .pdf 文本层核阅（L1 解析）+ 公开原卷交叉核对 + 独立物理验算；已由本地教师版 .pdf 提取原卷题干配图并逐图核对入库，图像类设问与答案表述经看图复核。",

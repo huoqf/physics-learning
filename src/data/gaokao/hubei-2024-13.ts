@@ -18,7 +18,7 @@ export const hubei2024_13: GaokaoProblem = {
   difficulty: 2,
   textbookVersion: '2019人教版新教材',
   sourcePdf: '高考真题/湖北/2024年高考物理试卷（湖北）（教师版）.pdf',
-  sourcePages: 'P14–P16',
+  sourcePages: 'P11',
   diagramId: 'prob-2024-hubei-13',
   stem:
     '如图所示，在竖直放置、开口向上的圆柱形容器内用质量为 $m$ 的活塞密封一部分理想气体，活塞横截面积为 $S$，能无摩擦地滑动。初始时容器内气体的温度为 $T_0$，气柱的高度为 $h$。当容器内气体从外界吸收一定热量后，活塞缓慢上升 $\\frac{1}{5}h$ 再次平衡。已知容器内气体内能变化量 $\\Delta U$ 与温度变化量 $\\Delta T$ 的关系式为 $\\Delta U = C\\Delta T$，$C$ 为已知常数，大气压强恒为 $p_0$，重力加速度大小为 $g$，所有温度为热力学温度。求：\n' +

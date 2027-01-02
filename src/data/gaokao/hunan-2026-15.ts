@@ -17,8 +17,8 @@ export const hunan2026_15: GaokaoProblem = {
   masterModelId: 'model-projectile-motion',
   difficulty: 5,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖南/2026年高考物理试卷（湖南）（解析卷）.docx',
-  sourcePages: 'P8, P12–P13',
+  sourcePdf: '高考真题/湖南/2026年高考物理试卷（湖南）（教师版）.pdf',
+  sourcePages: 'P13–P14',
   diagramId: 'prob-2026-hunan-15',
   stem:
     '如图，长为 $L$ 的轻杆竖直放置，上端固定一质量为 $m$ 的小球，下端连接于水平地面上某固定点，杆可绕该点无摩擦转动。小球内部安装了质量不计的智能弹射装置。受轻微扰动后，小球和杆从静止开始一起运动，当两者间弹力为 $0$ 时，小球脱离轻杆，重力加速度为 $g$，不计空气阻力。\n' +

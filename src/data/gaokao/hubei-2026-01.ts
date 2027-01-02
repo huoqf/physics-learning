@@ -16,7 +16,7 @@ export const hubei2026_01: GaokaoProblem = {
   knowledgeIds: ['nuclear-1-4'],
   difficulty: 1,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（解析卷）.docx',
+  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（教师版）.pdf',
   sourcePages: 'P1',
   stem:
     '2025 年 6 月，我国成功掌握商用堆生产钇 90（${}_{39}^{90}\\text{Y}$）玻璃微球的技术，可实现批量化生产。在核反应堆中，${}_{39}^{90}\\text{Y}$ 由核反应 ${}_{39}^{a}\\text{Y} + {}_{b}^{1}\\text{X} \\to {}_{39}^{90}\\text{Y}$ 生成，则（　　）\n\n' +

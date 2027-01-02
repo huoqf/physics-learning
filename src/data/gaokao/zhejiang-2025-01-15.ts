@@ -7,7 +7,7 @@ export const zhejiang2025_01_15: GaokaoProblem = {
   province: '浙江',
   paper: '浙江卷（1月）',
   questionNumber: 15,
-  totalScore: 2,
+  totalScore: 3,
   category: 'experiment',
   questionFormat: 'experiment',
   title: '探究影响感应电流方向的因素：楞次定律与电流计偏转',

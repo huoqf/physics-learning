@@ -107,7 +107,7 @@ export const shandong2025_18: GaokaoProblem = {
     hintCards: [
       { level: 1, stage: '两次 cosα', prompt: '区域Ⅰ磁场是**竖直向上**的，算出有效切割速度与安培力沿斜面的分力各要乘什么三角函数？' },
       { level: 2, stage: '总电动势', prompt: '磁场 $B_1 = k_1 t + k_2 x$ 同时随时间和位置线性增加，写出总感应电动势 $E\'$。' },
-      { level: 3, stage: '净安培力', prompt: '前后两条边磁场强度差恒为 $\\Delta B = k_2 L$，写出 $F_{\\text{安}}$ 并代入 $k_1$！' },
+      { level: 3, stage: '净安培力', prompt: '前后两条边磁感应强度差恒为 $\\Delta B = k_2 L$，写出 $F_{\\text{安}}$ 并代入 $k_1$！' },
       { level: 4, stage: '微元累加', prompt: '化简后 $mg\\sin\\alpha$ 刚好抵消！只剩 $-\\frac{k_2^2 L^4}{R}v\\Delta t = m\\Delta v$，累加即得 $d$。' },
     ],
     microVariant: {

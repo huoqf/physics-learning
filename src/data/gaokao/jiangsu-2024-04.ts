@@ -19,7 +19,7 @@ export const jiangsu2024_04: GaokaoProblem = {
   sourcePdf: "高考真题/江苏/2024年高考物理试卷（江苏）（教师版）.pdf",
   sourcePages: "P1–P2",
   diagramId: "prob-2024-jiangsu-04",
-  stem: "喷泉 $a$、$b$ 形成如图所示的形状，不计空气阻力，则喷泉 $a$、$b$ 的（  ）\n\nA. 加速度相同　　B. 初速度相同\n\nC. 最高点的速度相同　　D. 在空中的时间相同",
+  stem: "喷泉 $a$、$b$ 形成如图所示的形状，不计空气阻力，则喷泉 $a$、$b$ 的（  ）\n\nA. 加速度相同\nB. 初速度相同\n\nC. 最高点的速度相同\nD. 在空中的时间相同",
   officialAnswer: "A",
   answerAnchorStatus: "official_verified",
   answerAnchorNote: "基于本地 2024 江苏卷教师版 .pdf 文本层核阅（L1 解析）+ 公开原卷交叉核对 + 独立物理验算；已由本地教师版 .pdf 提取原卷题干配图并逐图核对入库，图像类设问与答案表述经看图复核。",

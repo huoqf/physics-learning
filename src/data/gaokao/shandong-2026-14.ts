@@ -52,7 +52,7 @@ export const shandong2026_14: GaokaoProblem = {
         },
         {
           name: '激光特性与电磁波谱波段',
-          textbookModule: '选择性必修一 · 激光的特性 / 电磁波谱',
+          textbookModule: '选择性必修一 · 激光 / 选择性必修二 · 电磁波谱',
           coreIdea: '激光能量高度集中（亮度高）会灼伤视网膜；可见光波长范围约为 $400 \\sim 760\\text{ nm}$，$640\\text{ nm}$ 为红光（可见光）。',
           knowledgeId: 'wave-optics-1-1',
         },

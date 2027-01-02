@@ -16,8 +16,8 @@ export const hubei2026_05: GaokaoProblem = {
   knowledgeIds: ['mechanics-3-2', 'mechanics-3-5'],
   difficulty: 3,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（解析卷）.docx',
-  sourcePages: 'P2',
+  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（教师版）.pdf',
+  sourcePages: 'P3–P4',
   diagramId: 'prob-2026-hubei-05',
   stem:
     '如图所示，半径为 $R$ 的光滑圆环固定在竖直平面内，原长为 $2\\sqrt{3}R$ 的轻质弹簧一端固定在圆环上与圆心 $O$ 等高的位置，另一端连接一个套在圆环上质量为 $m$ 的小球，平衡时弹簧与水平方向的夹角为 $30^\\circ$。弹簧在弹性限度内，重力加速度大小为 $g$，弹簧的劲度系数为（　　）\n\n' +

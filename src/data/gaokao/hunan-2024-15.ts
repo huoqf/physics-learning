@@ -87,7 +87,7 @@ export const hunan2024_15: GaokaoProblem = {
         title: "非弹性碰撞相对速度衰减与等比路程和",
         isDecisiveMove: true,
         motivation: "每次碰撞系统切向总动量 $m_Av_0$ 守恒，而相对速度按 $e$ 倍衰减；写出第 $k$ 段 $B$ 的路程 $s_k$，即可把复杂的多次追及化为一个等比级数。",
-        derivation: "第 1 次碰后相对速度 $v_{1相}=ev_0$，由动量守恒与 $v_{B1}-v_{A1}=ev_0$ 得 $v_{B1}=\\frac{m_A}{m_A+m_B}(1+e)v_0$。$B$ 比 $A$ 多跑一圈所需时间 $t_1=\\frac{2\\pi R}{ev_0}$，故\n$$s_1=v_{B1}t_1=\\frac{2\\pi Rm_A}{m_A+m_B}\\left(\\frac{1}{e}+1\\right)$$\n\n第 2 次碰后相对速度 $v_{2相}=e^2v_0$（方向反转），同理\n$$s_2=\\frac{2\\pi Rm_A}{m_A+m_B}\\left(\\frac{1}{e^2}-1\\right)$$\n\n依此到第 $2n$ 段，累加：\n$$s=\\sum_{k=1}^{2n}s_k=\\frac{2\\pi Rm_A}{m_A+m_B}\\left(\\frac{1}{e}+\\frac{1}{e^2}+\\cdots+\\frac{1}{e^{2n}}\\right)=\\frac{2\\pi Rm_A}{m_A+m_B}\\cdot\\frac{e^{2n}-1}{e^{2n}(e-1)}$$"
+        derivation: "第 1 次碰后相对速度 $v_{1\\text{相}}=ev_0$，由动量守恒与 $v_{B1}-v_{A1}=ev_0$ 得 $v_{B1}=\\frac{m_A}{m_A+m_B}(1+e)v_0$。$B$ 比 $A$ 多跑一圈所需时间 $t_1=\\frac{2\\pi R}{ev_0}$，故\n$$s_1=v_{B1}t_1=\\frac{2\\pi Rm_A}{m_A+m_B}\\left(\\frac{1}{e}+1\\right)$$\n\n第 2 次碰后相对速度 $v_{2\\text{相}}=e^2v_0$（方向反转），同理\n$$s_2=\\frac{2\\pi Rm_A}{m_A+m_B}\\left(\\frac{1}{e^2}-1\\right)$$\n\n依此到第 $2n$ 段，累加：\n$$s=\\sum_{k=1}^{2n}s_k=\\frac{2\\pi Rm_A}{m_A+m_B}\\left(\\frac{1}{e}+\\frac{1}{e^2}+\\cdots+\\frac{1}{e^{2n}}\\right)=\\frac{2\\pi Rm_A}{m_A+m_B}\\cdot\\frac{e^{2n}-1}{e^{2n}(e-1)}$$"
       }
     ],
     hintCards: [

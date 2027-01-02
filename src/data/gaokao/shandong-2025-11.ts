@@ -38,7 +38,7 @@ export const shandong2025_11: GaokaoProblem = {
     onion: {
       baseModels: [
         {
-          name: '拉密（正弦）定理判质量大小',
+          name: '矢量三角形正弦定理判质量大小',
           textbookModule: '必修一 · 共点力的平衡',
           coreIdea: '在等腰 $\\triangle OAB$ 中，弦长 $AB = \\sqrt{3}R$ 得底角 $\\angle OAB = \\angle OBA = 30^\\circ$；甲偏离竖直 $45^\\circ$、乙偏离竖直 $75^\\circ$，库仑力等大，由 $\\frac{mg}{\\sin 30^\\circ} = \\frac{F_{\\text{库}}}{\\sin\\theta}$ 知 $m_\\text{甲} > m_\\text{乙}$。',
           knowledgeId: 'mechanics-3-5',
@@ -73,7 +73,7 @@ export const shandong2025_11: GaokaoProblem = {
     logicSteps: [
       {
         id: 'step-1',
-        title: '判 A：拉密定理（矢量三角形正弦定理）比较质量',
+        title: '判 A：矢量三角形正弦定理比较质量',
         scorePoint: '2 分',
         derivation:
           '由 $OA = OB = R$ 及 $AB = \\sqrt{3}R$ 可知 $\\angle OAB = \\angle OBA = 30^\\circ$，$\\angle AOB = 120^\\circ$。\n' +

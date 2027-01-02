@@ -24,7 +24,7 @@ export const shandong2026_11: GaokaoProblem = {
     '如图所示，质量相等的两个小物块 $\\text{M}$ 和 $\\text{N}$，$\\text{M}$ 恰好静止于倾角为 $\\theta$ 的固定斜面上，$\\text{N}$ 从斜面上某位置由静止释放，$t_0$ 时刻以速度 $v$ 与 $\\text{M}$ 发生弹性碰撞。已知 $\\text{M}$ 与斜面间动摩擦因数为 $\\tan\\theta$，最大静摩擦力等于滑动摩擦力，$\\text{N}$ 与斜面间无摩擦，碰撞时间极短，斜面足够长，下列描述 $\\text{M}$、$\\text{N}$ 速度规律的 $v_{\\text{M}}\\text{-}t$、$v_{\\text{N}}\\text{-}t$ 图像正确的是（　　）\n\n' +
     'A. $v_{\\text{M}}\\text{-}t$ 图：在 $t_0, 3t_0, 5t_0$ 时刻阶梯跳变，依次为 $0 \\to v \\to 2v$\n' +
     'B. $v_{\\text{M}}\\text{-}t$ 图：在 $t_0, 4t_0, 5t_0$ 时刻阶梯跳变，依次为 $0 \\to v \\to 3v$\n' +
-    'C. $v_{\\text{N}}\\text{-}t$ 图：在 $t_0, 4t_0, 5t_0$ 时刻骤降，末段从 $v$ 增至 $3v$\n' +
+    'C. $v_{\\text{N}}\\text{-}t$ 图：在 $t_0, 4t_0, 5t_0$ 时刻骤降，末段从 $v$ 增至 $2v$\n' +
     'D. $v_{\\text{N}}\\text{-}t$ 图：在 $t_0, 3t_0, 5t_0$ 时刻骤降，依次呈现 $0\\to v$、$0\\to 2v$、$v\\to 3v$',
   officialAnswer: 'AD',
   answerAnchorStatus: 'official_verified',

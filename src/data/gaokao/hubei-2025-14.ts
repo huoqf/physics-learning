@@ -18,7 +18,7 @@ export const hubei2025_14: GaokaoProblem = {
   difficulty: 4,
   textbookVersion: '2019人教版新教材',
   sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（教师版）.pdf',
-  sourcePages: 'P16–P18',
+  sourcePages: 'P11–P13',
   diagramId: 'prob-2025-hubei-14',
   stem:
     '如图，两平行虚线 $MN$、$PQ$ 之间无磁场；$MN$ 左侧存在垂直纸面向外的匀强磁场，磁感应强度大小为 $B$；$PQ$ 右侧存在垂直纸面向外的匀强磁场，磁感应强度大小为 $2B$。$O$ 点位于 $MN$ 左侧，到 $MN$ 的距离 $d = \\frac{3mv_0}{2qB}$。一质量为 $m$、电荷量为 $q$ 的带正电粒子从 $O$ 点以大小为 $v_0$ 的初速度射出，方向平行于 $MN$ 向上，粒子能回到 $O$ 点，并在纸面内做周期性运动。不计粒子重力，求：\n' +

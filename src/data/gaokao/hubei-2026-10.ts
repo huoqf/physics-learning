@@ -17,8 +17,8 @@ export const hubei2026_10: GaokaoProblem = {
   masterModelId: 'model-projectile-motion',
   difficulty: 5,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（解析卷）.docx',
-  sourcePages: 'P4–P5',
+  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（教师版）.pdf',
+  sourcePages: 'P7',
   diagramId: 'prob-2026-hubei-10',
   stem:
     '某山沟竖直截面图如图所示，山沟的一侧竖直，另一侧是以 $O$ 点为圆心、$R$ 为半径的 $\\frac{1}{4}$ 圆弧，圆弧最高点与 $O$ 点等高。救援队从 $O$ 点以大小为 $v_0 = \\frac{\\sqrt{2gR}}{2}$ 的初速度向该山沟投掷救援物资，其中 $g$ 是重力加速度大小。物资可视为质点，不计空气阻力。为避免损坏救援物资，要求物资落到圆弧上的速率最小，则物资（　　）\n\n' +

@@ -47,7 +47,7 @@ export const shandong2025_12: GaokaoProblem = {
         {
           name: '正弦 y-t 图像读圆周半径与圆心坐标',
           textbookModule: '选择性必修二 · 带电粒子在匀强磁场中的运动',
-          coreIdea: '粒子在磁场中做匀速圆周运动，$y(t)$ 振幅即为半径 $R = \\frac{10}{3}L$，正弦中心值为 $y_c = 0$；结合入口速度角 $\\tan\\theta = \\frac{v_x}{v_y} = \\frac{3}{4}$ 得圆心横坐标 $x_c = 3L + R\\sin 37^\\circ = \\frac{17}{3}L$！',
+          coreIdea: '粒子在磁场中做匀速圆周运动，$y(t)$ 振幅即为半径 $R = \\frac{10}{3}L$，正弦中心值为 $y_c = 0$；结合入口速度角 $\\tan\\theta = \\frac{v_x}{v_y} = \\frac{3}{4}$ 得圆心横坐标 $x_c = 3L + R\\cos 37^\\circ = \\frac{17}{3}L$！',
           knowledgeId: 'electricity-3-3',
           animId: 'anim-combined-fields',
           animParams: { mode: 0, electricE: 300, magneticB1: 0.2, vParticle: 1500 },

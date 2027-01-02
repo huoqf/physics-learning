@@ -17,8 +17,8 @@ export const hubei2026_06: GaokaoProblem = {
   masterModelId: 'model-gravitational-orbit',
   difficulty: 3,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（解析卷）.docx',
-  sourcePages: 'P2–P3',
+  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（教师版）.pdf',
+  sourcePages: 'P4',
   stem:
     '已知某卫星绕地球做椭圆运动，在近地点所受的地球引力为其在地面附近的 $\\frac{1}{4}$，在远地点所受的地球引力为其在地面附近的 $\\frac{1}{16}$。地面附近的重力加速度大小为 $g$，地球半径为 $R$，该卫星的运动周期为（　　）\n\n' +
     'A. $4\\pi\\sqrt{\\frac{2R}{g}}$\n' +

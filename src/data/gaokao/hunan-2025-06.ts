@@ -25,7 +25,7 @@ export const hunan2025_06: GaokaoProblem = {
     'A. $S$ 与 $a$ 相连，灯泡的电功率最大\n' +
     'B. $S$ 与 $a$ 相连，灯泡两端的电压为 $\\frac{kU}{k^2 + 3}$\n' +
     'C. $S$ 与 $b$ 相连，流过灯泡的电流为 $\\frac{U}{(k^2 + 2)R}$\n' +
-    'D. $S$ 与 $c$ 相连，灯泡的电功率为 $\\frac{U^2}{(k^2 + 1)R}$',
+    'D. $S$ 与 $c$ 相连，灯泡的电功率为 $\\frac{U^2}{(k^2 + 1)^2 R}$',
   officialAnswer: 'B',
   answerAnchorStatus: 'official_verified',
   answerAnchorNote:

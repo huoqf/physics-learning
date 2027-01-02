@@ -18,7 +18,7 @@ export const shandong2024_05: GaokaoProblem = {
   textbookVersion: "2019人教版新教材",
   sourcePdf: "高考真题/山东/2024年高考物理试卷（山东）（教师版）.pdf",
   sourcePages: "P3",
-  stem: "“鹊桥二号”中继星环绕月球运行，其 24 小时椭圆轨道的半长轴为 $a$。已知地球同步卫星的轨道半径为 $r$，则月球与地球质量之比可表示为（  ）\n\nA. $\\sqrt{\\dfrac{r^3}{a^3}}$　　B. $\\sqrt{\\dfrac{a^3}{r^3}}$　　C. $\\dfrac{r^3}{a^3}$　　D. $\\dfrac{a^3}{r^3}$",
+  stem: "“鹊桥二号”中继星环绕月球运行，其 24 小时椭圆轨道的半长轴为 $a$。已知地球同步卫星的轨道半径为 $r$，则月球与地球质量之比可表示为（  ）\n\nA. $\\sqrt{\\dfrac{r^3}{a^3}}$\nB. $\\sqrt{\\dfrac{a^3}{r^3}}$\nC. $\\dfrac{r^3}{a^3}$\nD. $\\dfrac{a^3}{r^3}$",
   officialAnswer: "D",
   answerAnchorStatus: "official_verified",
   answerAnchorNote: "基于本地 2024 山东卷教师版 .pdf 文本层核阅（L1 解析）+ 公开原卷交叉核对 + 独立物理验算；本题原卷无题干配图。 本地文本层把选项 A、B 的根号误识为 $q$，已按公开原卷交叉核对修正为根式。",
@@ -122,7 +122,7 @@ export const shandong2024_05: GaokaoProblem = {
         title: "相除得质量比",
         prompt: "把两式相除，月球与地球质量之比是多少，选哪个？",
         expectedKeywords: ["a3", "r3", "D"],
-        successFeedback: "正确！$\\frac{M_月}{M_地}=\\frac{a^3}{r^3}$，选 D。",
+        successFeedback: "正确！$\\frac{M_{\\text{月}}}{M_{\\text{地}}}=\\frac{a^3}{r^3}$，选 D。",
         diagnostics: {
           missed_condition: "回看条件表：“鹊桥二号”24 小时椭圆轨道，半长轴 $a$。",
           wrong_model: "本题应调用：$\\dfrac{a^3}{T^2}=\\dfrac{GM_{\\text{月}}}{4\\pi^2}$。",

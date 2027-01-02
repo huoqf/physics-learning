@@ -16,8 +16,8 @@ export const hubei2026_11: GaokaoProblem = {
   knowledgeIds: ['experiment-3-1', 'electricity-2-1'],
   difficulty: 3,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（解析卷）.docx',
-  sourcePages: 'P5–P6',
+  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（教师版）.pdf',
+  sourcePages: 'P7–P9',
   diagramId: 'prob-2026-hubei-11',
   stem:
     '在测量铅笔芯电阻率的实验中，实验器材有：待测圆柱形铅笔芯、电压表 $\\text{V}$、电流表 $\\text{A}$、电阻箱 $R_0$、干电池、刻度尺、螺旋测微器、开关 $\\text{S}$、滑片 $P$ 及导线等。实验电路图如图（a）所示，$B$、$C$ 为铅笔芯的两端，滑片 $P$ 在 $B$、$C$ 间左右滑动。\n' +

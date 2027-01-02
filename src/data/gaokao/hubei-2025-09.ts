@@ -18,7 +18,7 @@ export const hubei2025_09: GaokaoProblem = {
   difficulty: 4,
   textbookVersion: '2019人教版新教材',
   sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（教师版）.pdf',
-  sourcePages: 'P8–P9',
+  sourcePages: 'P6–P7',
   diagramId: 'prob-2025-hubei-09',
   stem:
     '质量均为 $m$ 的小球 $a$ 和 $b$ 由劲度系数为 $k$ 的轻质弹簧连接，小球 $a$ 由不可伸长的细线悬挂在 $O$ 点，系统处于静止状态，如图所示。将小球 $b$ 竖直下拉长度 $l$ 后由静止释放。重力加速度大小为 $g$，忽略空气阻力，弹簧始终在弹性限度内。释放小球 $b$ 后（　　）\n\n' +

@@ -18,7 +18,7 @@ export const hubei2025_05: GaokaoProblem = {
   difficulty: 3,
   textbookVersion: '2019人教版新教材',
   sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（教师版）.pdf',
-  sourcePages: 'P3–P4',
+  sourcePages: 'P3',
   diagramId: 'prob-2025-hubei-05',
   stem:
     '如图（a）所示，相距 $L$ 的两足够长平行金属导轨放在同一水平面内，两长度均为 $L$、电阻均为 $R$ 的金属棒 $ab$、$cd$ 垂直跨放在两导轨上，金属棒与导轨接触良好。导轨电阻忽略不计。导轨间存在与导轨平面垂直的匀强磁场，其磁感应强度大小 $B$ 随时间变化的图像如图（b）所示，$t = T$ 时刻，$B = 0$。$t = 0$ 时刻，两棒相距 $x_0$，$ab$ 棒速度为零，$cd$ 棒速度方向水平向右，并与棒垂直，则 $0 \\sim T$ 时间内流过回路的电荷量为（　　）\n\n' +

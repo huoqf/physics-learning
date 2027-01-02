@@ -17,8 +17,8 @@ export const hubei2026_09: GaokaoProblem = {
   masterModelId: 'model-circular-critical',
   difficulty: 4,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（解析卷）.docx',
-  sourcePages: 'P4',
+  sourcePdf: '高考真题/湖北/2026年高考物理试卷（湖北）（教师版）.pdf',
+  sourcePages: 'P5–P7',
   diagramId: 'prob-2026-hubei-09',
   stem:
     '如图所示，半径为 $R$、内壁光滑的圆环轨道固定在竖直平面内。初始时刻，质量为 $m$ 的小球甲从圆环内表面最高处以大小为 $v_0 = \\sqrt{2gR}$（$g$ 为重力加速度大小）的水平初速度向右运动，同时质量为 $2m$ 的小球乙从圆环内表面最低处以某一水平初速度向左运动。当甲第一次运动到圆环最低点时，乙恰好第一次运动到圆环最高点。不计空气阻力，下列说法正确的是（　　）\n\n' +

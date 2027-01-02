@@ -18,7 +18,7 @@ export const hubei2025_13: GaokaoProblem = {
   difficulty: 3,
   textbookVersion: '2019人教版新教材',
   sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（教师版）.pdf',
-  sourcePages: 'P14–P16',
+  sourcePages: 'P10–P11',
   diagramId: 'prob-2025-hubei-13',
   stem:
     '如图所示，三角形 $ABC$ 是三棱镜的横截面，$AC = BC$，$\\angle C = 30^\\circ$，三棱镜放在平面镜上，$AC$ 边紧贴镜面。在纸面内，一光线入射到镜面 $O$ 点，入射角为 $\\alpha$，$O$ 点离 $A$ 点足够近。已知三棱镜的折射率为 $\\sqrt{2}$。\n' +

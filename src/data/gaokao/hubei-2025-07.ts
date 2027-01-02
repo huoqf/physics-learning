@@ -17,7 +17,7 @@ export const hubei2025_07: GaokaoProblem = {
   difficulty: 4,
   textbookVersion: '2019人教版新教材',
   sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（教师版）.pdf',
-  sourcePages: 'P5–P6',
+  sourcePages: 'P4–P5',
   diagramId: 'prob-2025-hubei-07',
   stem:
     '一个宽为 $L$ 的双轨推拉门由两扇宽为 $\\frac{L}{2}$ 的门板组成。门处于关闭状态，其俯视图如图（a）所示。某同学用与门板平行的水平恒定拉力作用在一门板上，一段时间后撤去拉力，该门板完全运动到另一边，且恰好不与门框发生碰撞，其俯视图如图（b）所示。门板在运动过程中受到的阻力与其重力大小之比为 $\\mu$，重力加速度大小为 $g$。若要门板的整个运动过程用时尽量短，则所用时间趋近于（　　）\n\n' +

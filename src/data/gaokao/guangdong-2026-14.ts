@@ -17,8 +17,8 @@ export const guangdong2026_14: GaokaoProblem = {
   masterModelId: 'model-momentum-collision',
   difficulty: 4,
   textbookVersion: '2019人教版新教材',
-  sourcePdf: '高考真题/广东/2026年高考物理试卷（广东）（解析版）.pdf',
-  sourcePages: 'P9–P10',
+  sourcePdf: '高考真题/广东/2026年高考物理试卷（广东）（教师版）.pdf',
+  sourcePages: 'P11–P12',
   diagramId: 'prob-2026-guangdong-14',
   stem:
     '如图是一种球形机器人跳跃原理的示意图，水平横轴过球心 $O$ 点与外壳固定，外壳上的两挡板位于过 $O$ 点的水平线上，两质量均为 $m$ 的摆锤，由长均为 $R$ 的不可伸长轻绳悬挂于轴上的 $O$ 点。初始时刻，两摆锤同时以水平初速度 $v_0$ 从最低点向相反方向摆动，直至与两挡板发生碰撞，碰撞时间极短，随后带动外壳以共同速度竖直向上运动，机器人到达最高点后落回地面瞬间，外壳立即静止，两摆锤速度不变，与挡板分离，继续向下运动。已知机器人（含摆锤）总质量为 $M = 4\\text{ kg}$，$m = 1\\text{ kg}$，$R = 0.4\\text{ m}$，$v_0 = 4\\text{ m/s}$。重力加速度取 $g = 10\\text{ m/s}^2$，忽略空气阻力，摆锤可视为质点，求：\n' +

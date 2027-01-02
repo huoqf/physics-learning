@@ -17,7 +17,7 @@ export const hubei2025_12: GaokaoProblem = {
   difficulty: 4,
   textbookVersion: '2019人教版新教材',
   sourcePdf: '高考真题/湖北/2025年高考物理试卷（湖北）（教师版）.pdf',
-  sourcePages: 'P12–P14',
+  sourcePages: 'P9–P10',
   diagramId: 'prob-2025-hubei-12',
   stem:
     '某同学利用如图（a）所示的实验装置来测量重力加速度大小 $g$。细绳跨过固定在铁架台上不可转动的小圆柱体，两端各悬挂一个重锤。实验步骤如下：\n' +
