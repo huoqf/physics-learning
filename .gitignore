@@ -65,3 +65,6 @@ release/
 
 # Local gaokao exam binaries (130MB+, .docx/.doc/.pdf, tracked via archiveCatalog.ts)
 高考真题/
+
+# Temporary PDF diagram extraction scratch output
+scripts/extracted/
