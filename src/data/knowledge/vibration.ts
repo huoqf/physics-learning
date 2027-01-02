@@ -19,7 +19,7 @@ export const vibrationKnowledge: KnowledgeNode[] = [
     module: 'vibration',
     importance: 'gaokao',
     animationIds: ['anim-simple-pendulum'],
-    problemIds: ['prob-2026-hunan-11'],
+    problemIds: ['prob-2026-hunan-11', 'prob-2024-hunan-12'],
     prerequisites: ['vibration-1-1'],
   },
   {
@@ -39,7 +39,7 @@ export const vibrationKnowledge: KnowledgeNode[] = [
     module: 'vibration',
     importance: 'gaokao',
     animationIds: ['anim-mechanical-wave'],
-    problemIds: ['prob-2026-hubei-13', 'prob-2023-hubei-07', 'prob-2026-hunan-04', 'prob-2026-shandong-09', 'prob-2025-hunan-07', 'prob-2025-shandong-09', 'prob-2025-zhejiang-01-12', 'prob-2025-zhejiang-06-10'],
+    problemIds: ['prob-2026-hubei-13', 'prob-2023-hubei-07', 'prob-2026-hunan-04', 'prob-2026-shandong-09', 'prob-2025-hunan-07', 'prob-2025-shandong-09', 'prob-2025-zhejiang-01-12', 'prob-2025-zhejiang-06-10', 'prob-2024-jiangsu-07', 'prob-2024-shandong-09'],
     prerequisites: ['vibration-1-1'],
   },
   {
@@ -49,7 +49,7 @@ export const vibrationKnowledge: KnowledgeNode[] = [
     module: 'vibration',
     importance: 'gaokao',
     animationIds: ['anim-wave-diffraction', 'anim-wave-interference'],
-    problemIds: ['prob-2025-hunan-07', 'prob-2025-zhejiang-01-12'],
+    problemIds: ['prob-2025-hunan-07', 'prob-2025-zhejiang-01-12', 'prob-2024-shandong-09'],
     prerequisites: ['vibration-2-1'],
   },
   {

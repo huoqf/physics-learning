@@ -1,3 +1,4 @@
+import katex from 'katex'
 import { describe, expect, it } from 'vitest'
 import {
   GAOKAO_PROBLEMS,
@@ -6,7 +7,10 @@ import {
 } from '@/data/gaokao'
 import { knowledgeIndex } from '@/data/knowledgeTree'
 import { masterModels } from '@/data/masterModels'
-import { getProblemDiagram } from '@/components/Physics/ProblemDiagrams'
+import {
+  getProblemDiagram,
+  problemDiagramRegistry,
+} from '@/components/Physics/ProblemDiagrams'
 import {
   ensureExtendedRegistry,
   getAnimationConfigAsync,
@@ -169,6 +173,184 @@ describe('高考物理真题库数据完整性与新课标红线守卫', () => {
       }
       for (const cp of p.coachScript.checkpoints) {
         checkText(`${p.id}.coach[${cp.id}]`, cp.prompt)
+      }
+    }
+    expect(bad).toEqual([])
+  })
+
+  it('每套完整录入的试卷 totalScore 合计为 100 分', () => {
+    const bad: string[] = []
+    for (const item of PDF_ARCHIVE_CATALOG) {
+      if (item.ingestedProblemIds.length === 0) continue
+      let sum = 0
+      for (const pid of item.ingestedProblemIds) {
+        const p = gaokaoProblemIndex[pid]
+        if (!p) {
+          bad.push(`${item.filename}: 已录入题 ${pid} 不存在`)
+          continue
+        }
+        if (!Number.isInteger(p.totalScore) || p.totalScore <= 0) {
+          bad.push(`${pid}: totalScore=${p.totalScore} 非法`)
+        }
+        sum += p.totalScore
+      }
+      if (item.status === 'complete' && sum !== 100) {
+        bad.push(`${item.filename}: 完整卷总分应为 100，实际 ${sum}`)
+      }
+      if (item.status === 'partial' && sum >= 100) {
+        bad.push(`${item.filename}: 部分录入卷总分不应达到 100，实际 ${sum}`)
+      }
+    }
+    expect(bad).toEqual([])
+  })
+
+  it('真题所有字符串解码后不含控制字符，公式片段通过 KaTeX 严格解析且无粘连/双反斜杠损坏', () => {
+    const bad: string[] = []
+    const mathRe = /\$\$([\s\S]*?)\$\$|\$(?!\$)([^$\n]*?)\$/g
+    const hasControlChar = (text: string): boolean => {
+      for (let i = 0; i < text.length; i++) {
+        const code = text.charCodeAt(i)
+        if (code <= 9 || (code >= 11 && code <= 31)) return true
+      }
+      return false
+    }
+    const gluedCommands = [
+      'dfrac', 'frac', 'sqrt', 'sin', 'cos', 'tan', 'cot', 'theta', 'alpha', 'beta',
+      'gamma', 'delta', 'Delta', 'Omega', 'omega', 'lambda', 'mathrm', 'text', 'left',
+      'right', 'circ', 'times', 'cdot', 'rho', 'sigma', 'varphi', 'phi', 'approx', 'leq',
+      'geq', 'implies', 'propto', 'triangle', 'angle', 'vec', 'hat', 'bar', 'overline',
+      'underline', 'displaystyle', 'mathbf', 'boldsymbol', 'partial', 'infty', 'Phi',
+      'Psi', 'Gamma', 'Lambda', 'Sigma', 'Theta',
+    ]
+    const collectStrings = (v: unknown, path: string, out: Array<[string, string]>) => {
+      if (typeof v === 'string') {
+        out.push([path, v])
+      } else if (Array.isArray(v)) {
+        v.forEach((x, i) => collectStrings(x, `${path}[${i}]`, out))
+      } else if (v && typeof v === 'object') {
+        for (const [k, x] of Object.entries(v)) collectStrings(x, `${path}.${k}`, out)
+      }
+    }
+    for (const p of GAOKAO_PROBLEMS) {
+      const strings: Array<[string, string]> = []
+      collectStrings(p, p.id, strings)
+      for (const [where, text] of strings) {
+        if (hasControlChar(text)) {
+          bad.push(`${where}: 含控制字符 ${JSON.stringify(text.slice(0, 40))}`)
+        }
+        if (text.replace(/\$\$[\s\S]*?\$\$|\$(?!\$)[^$\n]*?\$/g, '').includes('$')) {
+          bad.push(`${where}: 存在未配对的 $ 符号`)
+        }
+        for (const m of text.matchAll(mathRe)) {
+          const expr = (m[1] ?? m[2] ?? '').trim()
+          if (!expr) continue
+          if (expr.includes('\\\\') && !/\\begin\{/.test(expr)) {
+            bad.push(`${where}: 公式含双反斜杠 ${JSON.stringify(expr.slice(0, 60))}`)
+          }
+          let cleaned = expr
+          for (let i = 0; i < 4; i++) {
+            cleaned = cleaned.replace(
+              /\\(?:text|mathrm|mathbf|operatorname|textbf|mathit)\{[^{}]*\}/g,
+              ' ',
+            )
+          }
+          cleaned = cleaned.replace(/\\[A-Za-z]+/g, ' ')
+          for (const run of cleaned.match(/[A-Za-z]{3,}/g) ?? []) {
+            const hit = gluedCommands.find((cmd) => run.includes(cmd))
+            if (hit) bad.push(`${where}: 疑似粘连命令 "${run}"（含 ${hit}）`)
+          }
+          try {
+            katex.renderToString(expr, { throwOnError: true, strict: 'ignore' })
+          } catch (e) {
+            bad.push(
+              `${where}: KaTeX 解析失败 ${JSON.stringify(expr.slice(0, 60))} => ${String((e as Error).message).slice(0, 80)}`,
+            )
+          }
+        }
+      }
+    }
+    expect(bad).toEqual([])
+  }, 30_000)
+
+  it('知识树与主模型回指和题目声明双向对账', () => {
+    const bad: string[] = []
+    for (const p of GAOKAO_PROBLEMS) {
+      for (const kid of p.knowledgeIds) {
+        const node = knowledgeIndex[kid]
+        if (!node) {
+          bad.push(`${p.id}.knowledgeIds -> "${kid}" 不存在`)
+          continue
+        }
+        if (!node.problemIds.includes(p.id)) {
+          bad.push(`${p.id} 声明知识节点 "${kid}"，但该节点 problemIds 未回指`)
+        }
+      }
+      if (p.masterModelId) {
+        const model = masterModels.find((m) => m.id === p.masterModelId)
+        if (!model) {
+          bad.push(`${p.id}.masterModelId -> "${p.masterModelId}" 不存在`)
+          continue
+        }
+        if (!model.relatedProblemIds.includes(p.id)) {
+          bad.push(`${p.id} 声明主模型 "${p.masterModelId}"，但该模型 relatedProblemIds 未回指`)
+        }
+      }
+    }
+    for (const node of Object.values(knowledgeIndex)) {
+      for (const pid of node.problemIds) {
+        const p = gaokaoProblemIndex[pid]
+        if (!p) {
+          bad.push(`knowledgeTree[${node.id}].problemIds -> "${pid}" 不存在`)
+          continue
+        }
+        if (!p.knowledgeIds.includes(node.id)) {
+          bad.push(`knowledgeTree[${node.id}] 列出 ${pid}，但该题 knowledgeIds 未声明此节点`)
+        }
+      }
+    }
+    // masterModels.relatedProblemIds 允许收录非 masterModelId 的关联题，仅作存在性校验
+    for (const model of masterModels) {
+      for (const pid of model.relatedProblemIds) {
+        if (!gaokaoProblemIndex[pid]) {
+          bad.push(`masterModels[${model.id}].relatedProblemIds -> "${pid}" 不存在`)
+        }
+      }
+    }
+    expect(bad).toEqual([])
+  })
+
+  it('diagramId 与 ProblemDiagrams 组件注册表一一对应，无重复绑定与僵尸组件', () => {
+    const bad: string[] = []
+    const registryKeys = Object.keys(problemDiagramRegistry)
+    const registryKeySet = new Set(registryKeys)
+    for (const key of registryKeys) {
+      if (typeof problemDiagramRegistry[key] !== 'function') {
+        bad.push(`problemDiagramRegistry["${key}"] 不是组件函数`)
+      }
+    }
+    const problemIdSet = new Set(GAOKAO_PROBLEMS.map((p) => p.id))
+    const usedBy = new Map<string, string[]>()
+    for (const p of GAOKAO_PROBLEMS) {
+      if (p.diagramId && !registryKeySet.has(p.diagramId)) {
+        bad.push(`${p.id}.diagramId -> "${p.diagramId}" 未注册`)
+      }
+      if (p.diagramId && p.diagramId !== p.id && problemIdSet.has(p.diagramId)) {
+        bad.push(`${p.id}.diagramId 与另一题 ID 冲突: "${p.diagramId}"`)
+      }
+      const key = p.diagramId ?? p.id
+      if (!registryKeySet.has(key)) continue
+      const owners = usedBy.get(key) ?? []
+      owners.push(p.id)
+      usedBy.set(key, owners)
+    }
+    for (const [key, owners] of usedBy) {
+      if (owners.length > 1) {
+        bad.push(`注册表键 "${key}" 被多题共用: ${owners.join(', ')}`)
+      }
+    }
+    for (const key of registryKeys) {
+      if (!usedBy.has(key)) {
+        bad.push(`problemDiagramRegistry["${key}"] 无任何题目引用（僵尸条目或串号）`)
       }
     }
     expect(bad).toEqual([])

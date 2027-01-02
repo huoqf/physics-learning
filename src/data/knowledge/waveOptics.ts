@@ -8,7 +8,7 @@ export const waveOpticsKnowledge: KnowledgeNode[] = [
     module: 'wave-optics',
     importance: 'gaokao',
     animationIds: ['anim-double-slit-interference'],
-    problemIds: ['prob-2026-shandong-14', 'prob-2025-shandong-03'],
+    problemIds: ['prob-2026-shandong-14', 'prob-2025-shandong-03', 'prob-2024-shandong-04'],
     prerequisites: ['optics-1-2'], // 依赖光的折射定律
   },
   {
@@ -18,7 +18,7 @@ export const waveOpticsKnowledge: KnowledgeNode[] = [
     module: 'wave-optics',
     importance: 'gaokao',
     animationIds: ['anim-diffraction'],
-    problemIds: [],
+    problemIds: ['prob-2024-guangdong-03', 'prob-2024-hunan-02'],
     prerequisites: ['wave-optics-1-1'],
   },
   {
@@ -28,7 +28,7 @@ export const waveOpticsKnowledge: KnowledgeNode[] = [
     module: 'wave-optics',
     importance: 'gaokao',
     animationIds: ['anim-polarization'],
-    problemIds: ['prob-2026-jiangsu-09', 'prob-2025-shandong-03'],
+    problemIds: ['prob-2026-jiangsu-09', 'prob-2025-shandong-03', 'prob-2024-guangdong-03', 'prob-2024-hunan-02', 'prob-2024-jiangsu-02'],
     prerequisites: ['wave-optics-1-2'],
   },
   {
@@ -48,7 +48,7 @@ export const waveOpticsKnowledge: KnowledgeNode[] = [
     module: 'wave-optics',
     importance: 'gaokao',
     animationIds: ['anim-thin-film-interference'],
-    problemIds: ['prob-2026-jiangsu-08', 'prob-2025-zhejiang-06-12'],
+    problemIds: ['prob-2026-jiangsu-08', 'prob-2025-zhejiang-06-12', 'prob-2024-hunan-09', 'prob-2024-shandong-04'],
     prerequisites: ['wave-optics-1-1'],
   },
   {
@@ -58,7 +58,7 @@ export const waveOpticsKnowledge: KnowledgeNode[] = [
     module: 'wave-optics',
     importance: 'gaokao',
     animationIds: ['anim-dispersion'],
-    problemIds: [],
+    problemIds: ['prob-2024-hunan-09'],
     prerequisites: ['optics-1-2', 'wave-optics-1-1'],
   },
 ]

@@ -9,7 +9,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-mechanics-experiment-base'],
-    problemIds: ['prob-2026-hubei-12', 'prob-2025-hubei-12', 'prob-2024-hubei-12', 'prob-2023-hubei-11', 'prob-2026-guangdong-11', 'prob-2026-shandong-13', 'prob-2025-guangdong-11', 'prob-2025-hunan-11', 'prob-2025-zhejiang-01-14', 'prob-2025-jiangsu-11'],
+    problemIds: ['prob-2026-hubei-12', 'prob-2025-hubei-12', 'prob-2024-hubei-12', 'prob-2023-hubei-11', 'prob-2026-guangdong-11', 'prob-2026-shandong-13', 'prob-2025-guangdong-11', 'prob-2025-hunan-11', 'prob-2025-zhejiang-01-14', 'prob-2025-jiangsu-11', 'prob-2024-guangdong-11'],
     prerequisites: [],
   },
   {
@@ -39,7 +39,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-experiment-momentum'],
-    problemIds: ['prob-2025-guangdong-11'],
+    problemIds: ['prob-2025-guangdong-11', 'prob-2024-shandong-13'],
     prerequisites: ['experiment-1-1'],
   },
   {
@@ -61,7 +61,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-experiment-er'],
-    problemIds: ['prob-2025-hubei-11', 'prob-2023-hubei-12', 'prob-2025-zhejiang-06-14'],
+    problemIds: ['prob-2025-hubei-11', 'prob-2023-hubei-12', 'prob-2025-zhejiang-06-14', 'prob-2024-hunan-12'],
     prerequisites: [],
   },
   {
@@ -71,7 +71,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-experiment-resistivity'],
-    problemIds: ['prob-2026-hubei-11', 'prob-2026-guangdong-12', 'prob-2025-hunan-12'],
+    problemIds: ['prob-2026-hubei-11', 'prob-2026-guangdong-12', 'prob-2025-hunan-12', 'prob-2024-guangdong-11', 'prob-2024-jiangsu-12', 'prob-2024-shandong-14'],
     prerequisites: ['experiment-1-2'],
   },
   {
@@ -81,7 +81,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-experiment-bulb-va'],
-    problemIds: [],
+    problemIds: ['prob-2024-hunan-11'],
     prerequisites: ['experiment-1-2'],
   },
   {
@@ -91,7 +91,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-multimeter'],
-    problemIds: ['prob-2025-hunan-12'],
+    problemIds: ['prob-2025-hunan-12', 'prob-2024-jiangsu-12', 'prob-2024-shandong-14'],
     prerequisites: ['experiment-1-2'],
   },
 
@@ -103,7 +103,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-experiment-refraction', 'anim-refraction'],
-    problemIds: ['prob-2024-hubei-11'],
+    problemIds: ['prob-2024-hubei-11', 'prob-2024-guangdong-11'],
     prerequisites: [],
   },
   {
@@ -125,7 +125,7 @@ export const experimentKnowledge: KnowledgeNode[] = [
     module: 'experiment',
     importance: 'gaokao',
     animationIds: ['anim-oil-film-experiment'],
-    problemIds: [],
+    problemIds: ['prob-2024-guangdong-12'],
     prerequisites: [],
   },
 ]
