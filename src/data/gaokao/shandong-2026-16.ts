@@ -55,7 +55,7 @@ export const shandong2026_16: GaokaoProblem = {
         {
           name: '安培力改变正压力与滑动摩擦力',
           textbookModule: '选择性必修二 · 磁场对通电导线的作用力',
-          coreIdea: '磁场平行导轨向下，电流垂直导轨方向，故安培力**垂直于导轨平面**（压紧或抬起）：$\text{S}_1$ 闭合时压紧导轨，增大最大静摩擦力；$\text{S}_2$ 闭合电流反向时抬起杆，减小摩擦力从而下滑！',
+          coreIdea: '磁场平行导轨向下，电流垂直导轨方向，故安培力**垂直于导轨平面**（压紧或抬起）：$\\text{S}_1$ 闭合时压紧导轨，增大最大静摩擦力；$\\text{S}_2$ 闭合电流反向时抬起杆，减小摩擦力从而下滑！',
           knowledgeId: 'electricity-3-1',
           animId: 'anim-ampere-force',
           animParams: {
@@ -136,7 +136,7 @@ export const shandong2026_16: GaokaoProblem = {
       {
         level: 2,
         stage: '安培力方向',
-        prompt: '用左手定则判断：$\text{S}_1$ 闭合与 $\\text{S}_2$ 闭合时，金属杆受到的安培力分别指向导轨平面的哪一侧？',
+        prompt: '用左手定则判断：$\\text{S}_1$ 闭合与 $\\text{S}_2$ 闭合时，金属杆受到的安培力分别指向导轨平面的哪一侧？',
       },
       {
         level: 3,

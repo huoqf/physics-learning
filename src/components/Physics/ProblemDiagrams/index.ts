@@ -212,6 +212,7 @@ import {
   Prob2025Jiangsu14Diagram,
   Prob2025Jiangsu15Diagram,
 } from './Gaokao2025JiangsuDiagrams'
+import { prob2024ExtractedRegistry } from './Gaokao2024ExtractedDiagrams'
 
 export type { ProblemDiagramProps }
 
@@ -414,6 +415,8 @@ export const problemDiagramRegistry: Record<string, React.FC<ProblemDiagramProps
   'prob-2025-jiangsu-13': Prob2025Jiangsu13Diagram,
   'prob-2025-jiangsu-14': Prob2025Jiangsu14Diagram,
   'prob-2025-jiangsu-15': Prob2025Jiangsu15Diagram,
+  // 2024 江苏/广东/湖南/山东：题干配图改为教师版 PDF 原图提取件（见 Gaokao2024ExtractedDiagrams.tsx）
+  ...prob2024ExtractedRegistry,
 }
 
 export function getProblemDiagram(

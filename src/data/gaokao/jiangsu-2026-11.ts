@@ -49,7 +49,7 @@ export const jiangsu2026_11: GaokaoProblem = {
         {
           name: '内接与外切正方形几何比值',
           textbookModule: '平面几何工具',
-          coreIdea: '$\triangle afb$ 为等腰直角三角形（$\\angle afb = 90^\\circ$，$af = bf$），故斜边与直角边之比 $\\frac{ab}{bf} = \\sqrt{2}$！',
+          coreIdea: '$\\triangle afb$ 为等腰直角三角形（$\\angle afb = 90^\\circ$，$af = bf$），故斜边与直角边之比 $\\frac{ab}{bf} = \\sqrt{2}$！',
           knowledgeId: 'mechanics-8-1',
         },
       ],
